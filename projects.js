@@ -1,5 +1,35 @@
 const rows = [
  [
+  "SEA-06",
+  "Dutch voyage chronology",
+  "Ready",
+  "24 voyages have dates out of order. Two alternative dates match the Dutch National Archives."
+ ],
+ [
+  "SEA-05",
+  "Searching magnetic survey tracks",
+  "Ready",
+  "188,184 readings, but the two reference wrecks were far from the tracks."
+ ],
+ [
+  "INV-05",
+  "Asian shore crab record quality",
+  "Closed",
+  "All 600 linked observations retained Research Grade status."
+ ],
+ [
+  "ART-07",
+  "Two Cleveland swords",
+  "Ready",
+  "The 1924 blade length matches the modern overall length exactly for 1923.1069. Two records also raise a material question."
+ ],
+ [
+  "AST-07",
+  "Subaru · two further five-night links",
+  "Ready",
+  "U002 and U004 predicted each missing night within one arcsecond. All 60 observations remain isolated. 24 known objects remain to check within the search area."
+ ],
+ [
   "AST-03",
   "W133 · Submitted to the MPC",
   "Waiting",
@@ -43,9 +73,9 @@ const rows = [
  ],
  [
   "BIO-05",
-  "A Scottish stingray and two angelsharks",
+  "Sharks in Scottish fisheries reports",
   "Ready",
-  "A 1904 paper records a Scottish catch in 1903. Searches in three databases found no Scottish match."
+  "An 1885 angelshark account and two 1886 Greenland sharks surfaced in historical reports. A museum register supports a possible 1904 specimen link."
  ],
  [
   "AST-05",
@@ -68,8 +98,8 @@ const rows = [
  [
   "ARC-02",
   "Archaeology in terrain maps",
-  "Ready",
-  "I compared ways to detect the same terrain features in repeat surveys. The leading method varied by site."
+  "Parked",
+  "17 of 20 known Dutch mounds appeared among the five highest peaks. Even the strictest height threshold flagged 9 of 20 comparison areas."
  ],
  [
   "ART-06",
@@ -105,7 +135,7 @@ const rows = [
   "LEN-02",
   "Euclid arc candidates",
   "Ready",
-  "234 of 1,000 fields reviewed. Rank 194 has a curved feature in three bands."
+  "316 of 1,000 fields reviewed. The latest 82 yielded no new strong lead."
  ],
  [
   "AST-01",
@@ -292,5 +322,17 @@ const rows = [
   "Medieval settlement records",
   "Parked",
   "A historical pilot examined doubtful English settlements and Irish maritime records."
+ ],
+ [
+  "GEO-02",
+  "Small earthquakes and working hours",
+  "Ready",
+  "Small earthquakes appeared more often at night in two US regions. Daytime noise could affect which events get recorded."
+ ],
+ [
+  "SKY-03",
+  "Solar flares and magnetic signals",
+  "Ready",
+  "For ten large flares the daylight station showed a larger magnetic change than the nighttime station. The pattern weakened for smaller flares."
  ]
 ]
