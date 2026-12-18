@@ -1,5 +1,11 @@
 const rows = [
  [
+  "SEA-07",
+  "Ships that recorded each other",
+  "Ready",
+  "Dutch and British logs describe the same encounter in 1814. Separately, 254 HMS Badger dates appear 11 days early in CLIWOC 2.1."
+ ],
+ [
   "SEA-06",
   "Dutch voyage chronology",
   "Ready",
@@ -8,8 +14,8 @@ const rows = [
  [
   "SEA-05",
   "Searching magnetic survey tracks",
-  "Ready",
-  "188,184 readings, but the two reference wrecks were far from the tracks."
+  "Parked",
+  "Of 1,870 chart features checked, none came within 1 km of a sampled magnetic track."
  ],
  [
   "INV-05",
@@ -27,7 +33,7 @@ const rows = [
   "AST-07",
   "Subaru · two further five-night links",
   "Ready",
-  "U002 and U004 predicted each missing night within one arcsecond. All 60 observations remain isolated. 24 known objects remain to check within the search area."
+  "Both Subaru links predict omitted nights within one arcsecond. Of 289 comparisons, 28 involving 21 possible known objects remain open."
  ],
  [
   "AST-03",
@@ -133,9 +139,9 @@ const rows = [
  ],
  [
   "LEN-02",
-  "Euclid arc candidates",
+  "Gravitational lens search",
   "Ready",
-  "316 of 1,000 fields reviewed. The latest 82 yielded no new strong lead."
+  "All 1,000 fields screened. Euclid supplied 892 and the Legacy Surveys covered 108 at lower resolution. No new lens confirmed."
  ],
  [
   "AST-01",
@@ -231,7 +237,7 @@ const rows = [
   "LUN-01",
   "Lunar cave entrances",
   "Parked",
-  "An oblique view favors a crater for F1. No strong pit candidate survived."
+  "Three views recovered a known pit. None of 65 flags in a 1.28 km² search warranted a new pit claim."
  ],
  [
   "ARC-01",
@@ -327,12 +333,12 @@ const rows = [
   "GEO-02",
   "Small earthquakes and working hours",
   "Ready",
-  "Small earthquakes appeared more often at night in two US regions. Daytime noise could affect which events get recorded."
+  "In two US regions, 48% more small earthquakes were recorded at night. Daytime ground noise was higher on 173 of 177 station-days."
  ],
  [
   "SKY-03",
   "Solar flares and magnetic signals",
   "Ready",
-  "For ten large flares the daylight station showed a larger magnetic change than the nighttime station. The pattern weakened for smaller flares."
+  "The daytime station showed a larger magnetic change on 9 of 11 large flare dates. Only 5 of 8 beat both comparison weeks."
  ]
 ]
