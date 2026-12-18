@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>John Enevoldsen · Field notes</title><meta name="description" content="An independent research notebook. Explore telescope images, old auction catalogues and maritime records with John Enevoldsen.">
+<link rel="stylesheet" href="home.css">
+<header><a class="brand" href="./"><i></i>John Enevoldsen</a><nav><a href="#projects">Projects</a><a href="https://john463212.substack.com/">Substack ↗</a><a href="https://huggingface.co/JohnEnev">Hugging Face ↗</a><a href="https://github.com/JohnEnev">GitHub ↗</a></nav></header>
+<main><section class="intro"><small>Independent research &nbsp; / &nbsp; Field notes</small><h1>What did we miss<span>?</span></h1><p>I’m John. I use code and AI to look for overlooked clues in public archives, from old ship logs to telescope images. Here’s what I found and where I got it wrong.</p></section>
+<a href="fieldnotes/index.html" class="feature"><div><small>01 &nbsp; / &nbsp; Astronomy</small><h2>Two dots, 23 years of sky</h2><p>Can a handful of observations taken years apart belong to the same asteroid? Step through six telescope exposures and follow the moving speck.</p><b>Explore the images &nbsp; →</b></div><figure><img src="fieldnotes/W120-0.png" alt="Filtered telescope image of the sky around W120"><figcaption>DECam &nbsp; / &nbsp; 20 Feb 2021 &nbsp; · &nbsp; W120</figcaption></figure></a>
+<section id="projects"><small>Research dashboard &nbsp; / &nbsp; 18 Dec 2026</small><h2>Project notebook <sup id="total"></sup></h2>
+<p>Several projects test the same question from different angles. A submission is a request for review. All candidate identifications are provisional.</p>
+<div class="filters"><input id="query" type="search" placeholder="Search projects…" aria-label="Search projects"><select id="area" aria-label="Field"><option value="">All fields</option></select><select id="status" aria-label="Status"><option value="">All statuses</option><option value="Ready">Ready for more work</option><option value="Waiting">Awaiting a reply</option><option value="Blocked">Missing evidence</option><option value="Parked">On hold</option><option value="Closed">Closed</option></select><button id="reset">Reset</button></div>
+<div id="list"></div><noscript>Turn on JavaScript to filter the notebook.</noscript></section></main>
+<footer>John Enevoldsen &nbsp; · &nbsp; 2026 <a href="#">Back to top ↑</a></footer>
+<script src="projects.js"></script><script>
+const $=id=>document.getElementById(id),fields={'Sky & space':'AST LEN LUN EXO MET SKY MAR','Oceans & wildlife':'OCE BIO INV AUD','History & art':'SEA ART ARC','Earth & atmosphere':'GEO RAD'}
+for(const f in fields)$('area').add(new Option(f,f))
+function display(){
+const r=rows.filter(([i,t,s,d])=>(!$('area').value||fields[$('area').value].split(' ').includes(i.split('-')[0]))&&(!$('status').value||s===$('status').value)&&[i,t,d].join(' ').toLowerCase().includes($('query').value.trim().toLowerCase()))
+$('total').textContent=r.length
+$('list').replaceChildren()
+for(const [i,t,s,d] of r){let e=document.createElement('article')
+for(const [tag,v] of [['small',i],['h3',t],['em',s],['p',d]]){let a=document.createElement(tag);a.textContent=v;e.append(a)}
+e.className=s
+if(['AST-03','AST-04'].includes(i)){let link=document.createElement('a');link.href="fieldnotes/index.html";link.textContent=' Read the story ↗';e.lastChild.append(link)}
+$('list').append(e)}
+if(!r.length)$('list').textContent='No matches. Try another word or reset the filters.'}
+for(let id of ['query','status','area'])$(id).oninput=display
+$('reset').onclick=()=>{for(let id of ['query','status','area'])$(id).value='';display()};display()</script></html>
