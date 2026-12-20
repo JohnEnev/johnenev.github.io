@@ -1,6 +1,7 @@
 """Build the static field notes with Python 3. No network or dependencies."""
 from pathlib import Path
 from html import escape as h
+from gallery import gallery
 import csv,json,statistics,math,re
 from collections import defaultdict
 root=Path(__file__).resolve().parent
@@ -13,7 +14,7 @@ fields={'Sky & space':'AST LEN LUN EXO MET MAR SKY','History & art':'HIS ART SEA
 def area(i):return next(k for k,a in fields.items() if i[:3] in a.split())
 def shell(title,s,sub=False,desc='John Enevoldsen’s independent research notebook.'):
  p='../' if sub else ''
- return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} · John Enevoldsen</title><meta name="description" content="{h(desc)}"><link rel="stylesheet" href="{p}home.css?v=20b"><link rel="stylesheet" href="{p}notes.css?v=20b"></head>
+ return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} · John Enevoldsen</title><meta name="description" content="{h(desc)}"><link rel="stylesheet" href="{p}home.css?v=20b"><link rel="stylesheet" href="{p}notes.css?v=20b"><link rel="stylesheet" href="{p}gallery.css"></head>
 <body><header><a class="brand" href="{p}index.html"><i></i>John Enevoldsen</a><nav><a href="{p}index.html#projects">Projects</a><a href="{p}ideas.html">20 ideas</a><a href="{p}about.html">About & contact</a><a href="https://github.com/JohnEnev">GitHub ↗</a></nav></header>
 <main>{s}</main><footer><a href="{p}index.html">John Enevoldsen · Field notes</a><a href="{p}about.html#sources">Source guide</a><a href="#">Back to top ↑</a></footer></body></html>"""
 def pub(v,p):
@@ -80,10 +81,13 @@ for i,v in data.items():
  logs=''.join(f'<li><small>{h(date)}</small><div>{h(log)}</div></li>' for date,log in v['log'])
  links=''.join(f'<li><a href="{h(u)}">{h(name)} ↗</a></li>' for name,u in v['sources'])
  extra=chart(i)
+ plate=gallery(i)
+ if plate:plate='<section id="evidence" class="plate"><small>Examine the evidence</small>'+plate+'</section><script src="../gallery.js" defer></script>'
  more=pub(v,True) if 'pub' in v else ''
  title=h(v['title'])
  shtml=f"""<section class="intro note {s}"><a class="number" href="../index.html#{i}">← All projects</a><div class="kicker"><small>{i} &nbsp; / &nbsp; {h(area(i))}</small><em>{labels[s]}</em></div><h1>{title}</h1><div class="stamp">{meta}</div>{more}</section>
 <div class="layout"><div><section><small>In plain English</small><p class="lead">{h(v['intro'])}</p><p>{h(v['result'])}</p></section>
+{plate}
 {('<section class="exhibit">'+extra+'</section>') if extra else ''}
 <section id="method"><h2>How I tested it</h2><p>{h(v['method'])}</p></section>
 <section id="log"><h2>Research log</h2><ol>{logs}</ol></section>

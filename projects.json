@@ -1942,7 +1942,7 @@
     "checkpoint": "18 Dec 2026"
   },
   "ARC-02": {
-    "method": "Known mound centres were hidden at random offsets inside terrain tiles, and local relief peaks were ranked with peak suppression so each pick could be scored as a hit within 15 m. Each Dutch mound tile was paired with a nearby background tile free of protected polygons, with thresholds fixed in advance. A separate English test used scheduled barrows in 1 m elevation data to compare a radial detector with simple Gaussian relief.",
+    "method": "Known mound centres were hidden at random offsets inside terrain tiles, and local relief peaks were ranked with peak suppression so each pick could be scored as a hit within 15 m. Each Dutch mound tile was paired with a nearby background tile free of protected polygons, with thresholds fixed in advance. A separate English test used scheduled barrows in 1 m elevation data to compare a radial detector with simple Gaussian relief. In the latest sample I subtracted a smoothed elevation surface, suppressed peaks within 25 metres of each pick and scored against the register position. I tested 24 tiles with known targets. Offsets and tiles were shuffled only after scoring.",
     "log": [
       [
         "18 Dec 2026",
@@ -1955,9 +1955,13 @@
       [
         "19 Dec 2026",
         "Reduced review to three peaks per tile. All 17 targets stayed while background picks fell from 100 to 60."
+      ],
+      [
+        "20 Dec 2026",
+        "Ranked peaks on 24 separately drawn tiles. Randomly reassigning the hidden offsets produced a mean of 3.32 hits in three picks over 5,000 shuffles. Earlier sample membership could not be fully reconstructed."
       ]
     ],
-    "next": "Test the three-peak rule on fresh tiles before considering any wider survey.",
+    "next": "Test how often a fixed threshold triggers on an independent set of empty and modern earthwork tiles before widening the search.",
     "sources": [
       [
         "Archaeoscape benchmark repository",
@@ -1966,26 +1970,30 @@
       [
         "Environment Agency 1 m LiDAR terrain model",
         "https://www.data.gov.uk/dataset/01b3ee39-da3f-47b6-83da-dc98e73a461f/lidar-composite-digital-terrain-model-dtm-1m"
+      ],
+      [
+        "Historical map · Kadaster via Esri Nederland",
+        "https://www.arcgis.com/home/item.html?id=ae9ebc152a41426587fd146ba8b5a70c"
       ]
     ],
     "stats": [
       [
-        "Dutch targets recovered",
-        "17 of 20"
+        "New Dutch tiles",
+        "24"
       ],
       [
-        "English barrows found",
-        "34 of 48"
+        "Found in three picks",
+        "21 of 24"
       ],
       [
-        "Background picks",
-        "60"
+        "Found in five picks",
+        "22 of 24"
       ]
     ],
     "title": "Picking burial mounds out of a landscape",
-    "status": "Parked",
+    "status": "Ready",
     "intro": "I hid the centres of known Dutch burial mounds and asked a computer to pick the most promising bumps in each patch of terrain. Looking at just three peaks in each patch recovered 17 of the 20 known targets.",
-    "result": "The method also saw plenty of bumps in nearby areas with no registered mound. Even a strict height rule flagged nine of 20 comparison areas. It’s useful for narrowing a search around a known site, but a poor reason to declare a new one."
+    "result": "In the latest Dutch test, reviewing the top three peaks located 21 of 24 known mounds. Five picks found one more. On nearby background tiles in an earlier test, the detector also flagged plenty of hills. The best use so far is to narrow a search in an area already known to contain a mound."
   },
   "FAM-01": {
     "method": "The test asks whether archival indexes alone can carry a single person from a rank to a unit and a campaign. A national naturalisation inventory supplied the dated rank, and officer indexes from the French army historical service were checked for matching service files. A second route through Saint Helena medal applications was assessed, since those require proof of service in the period ending in 1815.",

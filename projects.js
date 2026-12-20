@@ -303,9 +303,9 @@ const rows = [
   [
     "ARC-02",
     "Picking burial mounds out of a landscape",
-    "Parked",
+    "Ready",
     "I hid the centres of known Dutch burial mounds and asked a computer to pick the most promising bumps in each patch of terrain. Looking at just three peaks in each patch recovered 17 of the 20 known targets.",
-    "The method also saw plenty of bumps in nearby areas with no registered mound. Even a strict height rule flagged nine of 20 comparison areas. It’s useful for narrowing a search around a known site, but a poor reason to declare a new one."
+    "In the latest Dutch test, reviewing the top three peaks located 21 of 24 known mounds. Five picks found one more. On nearby background tiles in an earlier test, the detector also flagged plenty of hills. The best use so far is to narrow a search in an area already known to contain a mound."
   ],
   [
     "FAM-01",
