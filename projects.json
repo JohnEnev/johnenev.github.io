@@ -310,7 +310,7 @@
     "checkpoint": "18 Dec 2026"
   },
   "AST-07": {
-    "method": "Each test wrote its protocol before new pixels were fetched. Calibrated frames from public archives were stacked along the predicted motion, and displaced control paths were scored with the same pipeline. Artificial trails injected into the real frames measured how faint an object could be and still be recovered. Forward, stationary and reversed motion were compared at the predicted position.",
+    "method": "Calibrated frames from public archives were stacked along the predicted motion, and displaced control paths were scored with the same pipeline. Artificial trails injected into the real frames measured how faint an object could be and still be recovered. Forward, stationary and reversed motion were compared at the predicted position. For the second candidate I used raw OmegaCAM images and recalibrated their positions against Pan-STARRS stars.",
     "log": [
       [
         "19 Dec 2026",
@@ -326,10 +326,14 @@
       ],
       [
         "20 Dec 2026",
-        "A second search of image headers found seven possible exposures across two later nights. Their predicted positions fall on working detector areas. The actual pixels still need checking."
+        "A second search of image headers found seven possible exposures across two later nights. Their predicted positions fall on working detector areas. At this stage I had only the image headers."
+      ],
+      [
+        "20 Dec 2026",
+        "Checked all seven OmegaCAM images against reference stars. The predicted path stayed on the detectors. Just seven of 60 artificial objects at green magnitude 24.5 were recovered, and none at 25. Neither night gave a secure detection."
       ]
     ],
-    "next": "Measure the image depth and search for motion with artificial moving sources as controls.",
+    "next": "Look for deeper images or subtract a separate view of the same background before testing the orbit again.",
     "sources": [
       [
         "NOIRLab Astro Data Archive",
@@ -879,9 +883,13 @@
       [
         "20 Dec 2026",
         "Pan-STARRS separated the faint neighbour 2.85 arcseconds away. A brightness check and the TESS position both favour the brighter source. A still closer companion could remain hidden."
+      ],
+      [
+        "20 Dec 2026",
+        "In all 16 seasons with infrared readings both inside and outside predicted dips, the field was fainter inside. Twelve seasons had just one reading in a dip. The faint neighbour accounts for about 1% of the combined light in the Pan-STARRS y band."
       ]
     ],
-    "next": "Check the system with sharper imaging and spectra taken at different points in the cycle. We still need to distinguish the interval between dips from the orbital period.",
+    "next": "Use sharper images and spectra at different points in the cycle to test for a closer companion and distinguish a 1.356-day orbit from a 2.71-day orbit.",
     "sources": [
       [
         "Zenodo technical note on TIC 39698878",
@@ -3385,6 +3393,10 @@
       [
         "BnF · Le Mercure aptésien",
         "https://presselocaleancienne.bnf.fr/ark%3A/12148/cb32814302q"
+      ],
+      [
+        "Avignon manuscript catalogue · Ms. 4549",
+        "https://archive.org/details/cataloguegnr49fran"
       ]
     ],
     "method": "I searched auction descriptions for named writers alongside newspaper terms and editorial roles. I ignored accents and grouped results with similar openings. The word “journal” caught this entry even though Mercure was missing from my search terms. The catalogue paraphrases a disagreement and cannot establish what the library actually decided.",
@@ -3396,9 +3408,13 @@
       [
         "20 Dec 2026",
         "Checked the national library’s holdings. The run includes 1864, but I couldn’t retrieve the issues."
+      ],
+      [
+        "20 Dec 2026",
+        "The 1896 Charavay catalogue puts 1864 in parentheses. I found an alphabetical index of local newspaper articles in Avignon, manuscript 4549 in the Marc Deydier collection. I haven’t inspected those cards yet."
       ]
     ],
-    "next": "Find the original column and check editions of Dumas’s correspondence for his reply.",
+    "next": "Check the cards under “Bibliothèque” and “Dumas”, then read the corresponding issues of Le Mercure aptésien. The date remains open.",
     "status": "Ready"
   },
   "SEA-10": {
@@ -3442,9 +3458,13 @@
       [
         "20 Dec 2026",
         "Expanded the Laki comparison to 1773–93 after seeing the initial result. The excess persisted at three matching distances."
+      ],
+      [
+        "20 Dec 2026",
+        "After removing rain reports, 27 of 62 matched entries still mention haze, mist or fog. Giving each book equal weight put 1783 about 26 percentage points above its comparisons. Only three books cover both sides of 8 June."
       ]
     ],
-    "next": "Check original logbook pages for dry haze, rain and wind direction. Historical research already documents haze over the Atlantic.",
+    "next": "Read the original pages for 27 June through 3 July and compare winds with the ships’ routes. Ordinary fog remains a possible explanation.",
     "status": "Ready"
   },
   "ART-10": {
@@ -3484,9 +3504,13 @@
       [
         "20 Dec 2026",
         "Saved the suggested rectangles for visual inspection. A catalogue listing alone doesn’t verify the exact position."
+      ],
+      [
+        "20 Dec 2026",
+        "The unchanged test located nine of 36 listed works in Morse’s Louvre and none of 31 in Teniers’s gallery. None of seven comparison pictures passed in the second test. The viewer shows the failed suggestions too."
       ]
     ],
-    "next": "Try the same rules on a different gallery picture with independently marked locations.",
+    "next": "Mark the frames by hand before testing how much perspective correction improves the result. Keep a third gallery aside for an independent test.",
     "status": "Ready"
   },
   "SKY-06": {

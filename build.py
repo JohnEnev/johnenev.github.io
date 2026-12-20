@@ -1,7 +1,9 @@
 """Build the static field notes with Python 3. No network or dependencies."""
 from pathlib import Path
 from html import escape as h
-from gallery import gallery
+from gallery import gallery as original_gallery
+from follow import follow
+def gallery(i):return original_gallery(i)+follow(i)
 import csv,json,statistics,math,re
 from collections import defaultdict
 root=Path(__file__).resolve().parent

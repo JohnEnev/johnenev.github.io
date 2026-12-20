@@ -1,0 +1,39 @@
+q,role,label,sift_inliers,sift_spread,ncc,ncc_mirror,ncc_gain,ncc_box,located
+Q26703458,depicted,Portrait of Francesco Donato,2,0.0,0.761,0.775,-0.014,"[1540, 2242, 1599, 2322]",False
+Q26703465,depicted,Diana and Callisto,0,0.0,0.674,0.676,-0.002,"[964, 151, 1732, 855]",False
+Q20068831,depicted,Nymph and Shepherd,0,0.0,0.822,0.783,0.039,"[1228, 392, 1288, 442]",False
+Q3701422,depicted,Danaë,0,0.0,0.847,0.851,-0.004,"[1779, 2147, 1838, 2199]",False
+Q3464523,depicted,Saint Margaret and the Dragon,0,0.0,0.67,0.661,0.008,"[2386, 2188, 2445, 2280]",False
+Q23922,depicted,Woman with a Mirror,6,0.023,0.795,0.84,-0.046,"[2147, 1902, 2379, 2190]",False
+Q26703809,depicted,Saint Luke painting the Virgin,0,0.0,0.711,0.706,0.005,"[2358, 203, 2417, 283]",False
+Q4013804,depicted,Violante,0,0.0,0.893,0.792,0.102,"[2393, 2065, 2573, 2292]",False
+Q26714945,depicted,Left panel San Cassiano Altarpiece,0,0.0,0.833,0.793,0.04,"[1207, 685, 1266, 756]",False
+Q27981167,depicted,"Infantin Isabella Clara Eugenia, portrait as a widow",0,0.0,0.809,0.747,0.062,"[47, 803, 106, 874]",False
+Q26715011,depicted,Christ and the Adulteress,0,0.0,0.823,0.782,0.041,"[59, 1500, 481, 1753]",False
+Q877191,depicted,The Three Philosophers,0,0.0,0.801,0.795,0.006,"[2854, 1500, 2913, 1550]",False
+Q26718316,depicted,Young Woman in Green Dress,0,0.0,0.856,0.77,0.086,"[550, 1479, 667, 1621]",False
+Q595707,depicted,Laura,0,0.0,0.852,0.817,0.035,"[2861, 1458, 2920, 1528]",False
+Q26722875,depicted,Adoration of the Kings,0,0.0,0.67,0.666,0.005,"[2088, 706, 2589, 1023]",False
+Q3677598,depicted,The Circumcision of Christ,0,0.0,0.715,0.723,-0.009,"[567, 1502, 626, 1606]",False
+Q26772504,depicted,Judith with the head of Holofernes,0,0.0,0.821,0.813,0.008,"[170, 855, 240, 957]",False
+Q26807007,depicted,David with the Head of Goliath,4,0.136,0.769,0.734,0.034,"[1472, 1713, 1536, 1769]",False
+Q27955252,depicted,Penitent St. Peter,0,0.0,0.832,0.782,0.05,"[1474, 1689, 1533, 1767]",False
+Q27980328,depicted,Aeneas called away from Dido,0,0.0,0.909,0.905,0.003,"[1309, 1200, 1368, 1231]",False
+Q27942915,depicted,Aeneas Takes Leave of Dido,0,0.0,0.901,0.914,-0.012,"[1311, 1198, 1370, 1231]",False
+Q27956436,depicted,Descent from the Cross,0,0.0,0.851,0.866,-0.015,"[685, 2216, 744, 2258]",False
+Q20074801,depicted,Raising the Young Man of Nain,0,0.0,0.751,0.729,0.022,"[1550, 1351, 1609, 1396]",False
+Q27950229,depicted,The Good Samaritan,0,0.0,0.743,0.761,-0.018,"[695, 1897, 754, 1940]",False
+Q20810159,depicted,Toilet of Venus,0,0.0,0.821,0.772,0.048,"[2110, 794, 2169, 872]",False
+Q27980329,depicted,Scipio Africanus (?),0,0.0,0.865,0.898,-0.033,"[2549, 567, 2608, 607]",False
+Q19912552,depicted,Shepherds and Sheep,0,0.0,0.736,0.766,-0.031,"[704, 1193, 763, 1238]",False
+Q27919901,depicted,Saint Sebastian,6,0.005,0.811,0.798,0.013,"[258, 1047, 317, 1141]",False
+Q27685684,depicted,Venus and Cupid,0,0.0,0.793,0.77,0.023,"[2299, 201, 2358, 236]",False
+Q28042172,depicted,Tobit and the Dead Israelite (after Domenico Fetti),0,0.0,0.918,0.909,0.009,"[2514, 1954, 2573, 1999]",False
+Q3936368,depicted,Rest on the Flight into Egypt,0,0.0,0.805,0.771,0.034,"[1361, 470, 1420, 513]",False
+Q124671824,decoy,Hunters in the Snow,4,0.002,0.829,0.828,0.001,"[2655, 687, 2714, 730]",False
+Q208758,decoy,Las Meninas,0,0.0,0.817,0.817,-0.0,"[2310, 298, 2369, 366]",False
+Q699319,decoy,Self-portrait in a Convex Mirror,0,0.0,0.707,0.738,-0.03,"[806, 1436, 865, 1495]",False
+Q321303,decoy,The Garden of Earthly Delights,0,0.0,0.878,0.868,0.011,"[1167, 1500, 1226, 1533]",False
+Q1123378,decoy,Equestrian Portrait of Charles V,0,0.0,0.863,0.832,0.031,"[66, 461, 125, 532]",False
+Q6402081,decoy,The Nobleman with his Hand on his Chest,0,0.0,0.684,0.704,-0.02,"[1850, 529, 1909, 605]",False
+Q1133420,decoy,The Surrender of Breda,3,0.005,0.949,0.947,0.003,"[2025, 1994, 2084, 2043]",False
