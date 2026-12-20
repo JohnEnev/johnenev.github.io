@@ -1,0 +1,3294 @@
+{
+  "AST-01": {
+    "method": "Each candidate link joined isolated tracklets from the Minor Planet Center file into one orbit. Fits used the DE440 planetary ephemeris, light-time correction and topocentric observer positions. Every night was withheld in turn and predicted from the rest, and archived DECam image positions served as extra checks that were never added to the upload. Links with weak final-night predictions or loose brightness agreement were held back rather than submitted.",
+    "log": [
+      [
+        "17 Dec 2026",
+        "Six further suggested identifications were uploaded, bringing the total to eight. One link spans 30 positions over almost 39 days from three observatory codes."
+      ],
+      [
+        "17 Dec 2026",
+        "A read-only MPC status query matched all 408 original observation IDs. Every one was still isolated without a designation."
+      ],
+      [
+        "17 Dec 2026",
+        "One further candidate stayed on hold after its first two nights mispredicted the last by 195 arcseconds."
+      ]
+    ],
+    "next": "Wait for MPC decisions on all eight links and refresh the status record. None of these links will be resubmitted.",
+    "sources": [
+      [
+        "Minor Planet Center · identification criteria",
+        "https://docs.minorplanetcenter.net/mpc-ops-docs/identifications/acceptance-criteria/"
+      ],
+      [
+        "MPC WAMO observation status service",
+        "https://docs.minorplanetcenter.net/mpc-ops-docs/apis/wamo/"
+      ]
+    ],
+    "stats": [
+      [
+        "Links submitted",
+        "8"
+      ],
+      [
+        "Observation IDs checked",
+        "408"
+      ],
+      [
+        "Lowest RMS per coordinate",
+        "0.064″"
+      ]
+    ],
+    "review": "Minor Planet Center",
+    "title": "My first eight asteroid submissions",
+    "status": "Waiting",
+    "intro": "Observatories sometimes record an object for just a few minutes before losing track of it. I looked for groups of those sightings that could be different parts of the same journey around the Sun.",
+    "result": "I submitted eight possible connections to the Minor Planet Center. Each is a proposal for the people who maintain the international record to check. An object can already be known and still benefit from observations that extend its history.",
+    "checkpoint": "17 Dec 2026"
+  },
+  "AST-02": {
+    "method": "The search took four-night groups from a single survey station and fitted each with Find_Orb and an independent DE440 model. One reserved night per link was predicted blind before any further fitting. Archived DECam exposures from the skipped night were then measured near the predicted path and tested with header and Gaia-corrected astrometry. Known objects were tested by joint fits that kept every original measurement.",
+    "log": [
+      [
+        "17 Dec 2026",
+        "A search of 633,955 archived rows produced five possible links. Each passed a test that withheld one night at a time."
+      ],
+      [
+        "19 Dec 2026",
+        "Five 40-second DECam frames from 21 May 2015 showed a source moving about 10 arcseconds in 18.65 minutes along the predicted track."
+      ],
+      [
+        "20 Dec 2026",
+        "A joint fit with the leading known-object alternative converged to an RMS of 591.54 arcseconds, which weakens that identification."
+      ]
+    ],
+    "next": "Finish the known-object comparison and confirm the current submission inventory before deciding whether any of the five links should go to the MPC.",
+    "sources": [
+      [
+        "NOIRLab Astro Data Archive",
+        "https://astroarchive.noirlab.edu/"
+      ],
+      [
+        "MPC identification acceptance criteria",
+        "https://docs.minorplanetcenter.net/mpc-ops-docs/identifications/acceptance-criteria/"
+      ],
+      [
+        "MPC get-obs API documentation",
+        "https://docs.minorplanetcenter.net/mpc-ops-docs/apis/get-obs/"
+      ]
+    ],
+    "stats": [
+      [
+        "Proposed links",
+        "5"
+      ],
+      [
+        "Worst omitted-night miss after imaging",
+        "0.340″"
+      ],
+      [
+        "Known-object joint RMS",
+        "591.54″"
+      ]
+    ],
+    "title": "Putting five asteroid paths to the test",
+    "status": "Ready",
+    "intro": "I tested five proposed paths by leaving out one night at a time and asking the remaining observations to predict it. One path stood out because its prediction missed a whole night’s measurements in almost exactly the same direction.",
+    "result": "Five extra photographs from the following night offered a check. Adding preliminary measurements reduced the largest miss from 1.21 to 0.34 arcseconds, a fraction of a thousandth of a degree. I’m keeping those measurements provisional while I check the submission history."
+  },
+  "AST-03": {
+    "method": "The orbit joined ten tracklets from four survey stations into a single solution with a period of about 5.64 years. Find_Orb retained every observation, and a separate solver added the planets and a solar relativistic correction. Each night and each year was omitted in turn to test whether the remaining data still predicted it. Positions from an outside station served as an independent check.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "Before three positions from the MASTER-II station were added, the 36-position orbit predicted all three within 0.57 arcseconds."
+      ],
+      [
+        "18 Dec 2026",
+        "The final fit linked 39 positions over 9 nights across 6,227.88 days with an RMS of 0.239 arcseconds per coordinate."
+      ],
+      [
+        "18 Dec 2026",
+        "The proposed identification was submitted to the MPC together with W120."
+      ],
+      [
+        "18 Dec 2026",
+        "Published the W133 sequence with W120 in the interactive story."
+      ]
+    ],
+    "next": "The story is public. The Minor Planet Center decides whether to accept the proposed identification and how to assign credit.",
+    "sources": [
+      [
+        "MPC identification acceptance criteria",
+        "https://docs.minorplanetcenter.net/mpc-ops-docs/identifications/acceptance-criteria/"
+      ],
+      [
+        "MPC WAMO observation status service",
+        "https://docs.minorplanetcenter.net/mpc-ops-docs/apis/wamo/"
+      ],
+      [
+        "MPC observatory codes",
+        "https://minorplanetcenter.net/iau/lists/ObsCodes.html"
+      ]
+    ],
+    "stats": [
+      [
+        "Positions",
+        "39"
+      ],
+      [
+        "Nights",
+        "9"
+      ],
+      [
+        "Arc",
+        "6,227.88 days"
+      ]
+    ],
+    "pub": [
+      "18 Dec 2026",
+      "Two dots, 23 years of sky",
+      "../fieldnotes/index.html#W133"
+    ],
+    "title": "W133 and the nine-night puzzle",
+    "status": "Published",
+    "intro": "An asteroid can look like an ordinary point of light in a single photograph. The clue is where it goes next. For W133 I tested whether one orbit could explain 39 recorded positions spread across nine nights.",
+    "result": "I sent the proposed identification to the Minor Planet Center for review. W133 is my working label. A successful link can improve the history of a known object, and the official identification still needs to be checked."
+  },
+  "AST-04": {
+    "method": "A four-night 2026 orbit was propagated backwards with a linear uncertainty search through the archive of isolated tracklets. Each candidate match then entered a full refit. Four shifted searches tested how often unrelated tracklets would match by chance. Single seasons were dropped in turn to see whether any one year controlled the solution, and three small starting perturbations confirmed convergence.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "The 30-position fit predicted 18 more positions on five additional nights, including 2003 and 2015. Four shifted control searches returned no hits within 30 arcseconds."
+      ],
+      [
+        "18 Dec 2026",
+        "Removing any single season moved predictions by at most 1.302 arcseconds. All 111 positions in the wider draft were still isolated at the MPC."
+      ],
+      [
+        "18 Dec 2026",
+        "The W120 identification was submitted to the MPC. Two weaker multi-year candidates stayed on hold."
+      ],
+      [
+        "18 Dec 2026",
+        "Published the W120 sequence with W133 in the interactive story."
+      ]
+    ],
+    "next": "The story is public. The Minor Planet Center decides whether to accept the proposed identification and how to assign credit.",
+    "sources": [
+      [
+        "Minor Planet Center · identification criteria",
+        "https://docs.minorplanetcenter.net/mpc-ops-docs/identifications/acceptance-criteria/"
+      ],
+      [
+        "NOIRLab Astro Data Archive",
+        "https://astroarchive.noirlab.edu/"
+      ]
+    ],
+    "stats": [
+      [
+        "Positions",
+        "48"
+      ],
+      [
+        "Nights",
+        "13"
+      ],
+      [
+        "Find_Orb RMS",
+        "0.276″"
+      ]
+    ],
+    "pub": [
+      "18 Dec 2026",
+      "Two dots, 23 years of sky",
+      "../fieldnotes/index.html#W120"
+    ],
+    "title": "Following W120 across the sky",
+    "status": "Published",
+    "intro": "When an orbit fits a handful of observations, I can put it to a harder test. I use it to predict where to look in other photographs, then check whether a speck moves in the expected direction against the background stars.",
+    "result": "Twenty-one additional images support the proposed path of W120. I submitted the identification for review. The image viewer lets you step through six exposures and see the motion that makes this kind of search possible."
+  },
+  "AST-05": {
+    "method": "The multi-station linking procedure was replayed on two earlier intervals of the cached isolated tracklet file. One night in five was set aside by date before fitting so that each three-night seed could be tested on data it had never seen. Candidate fourth nights were then compared with displaced control searches run in the same way.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "1,870,425 rows yielded 530,773 nightly groups. None of 75 and 56 three-night seeds recovered a reserved observation within 2 arcseconds."
+      ],
+      [
+        "18 Dec 2026",
+        "A wider uncertainty scan found 14 to 22 possible extensions per lead, but displaced controls found as many, so none separated from chance."
+      ],
+      [
+        "18 Dec 2026",
+        "A final test of nine real candidates against 36 displaced controls left no fourth night standing."
+      ]
+    ],
+    "next": "All three leads stay on hold until new imaging or a fresh archive supplies an independent fourth night.",
+    "sources": [
+      [
+        "MPC identification acceptance criteria",
+        "https://docs.minorplanetcenter.net/mpc-ops-docs/identifications/acceptance-criteria/"
+      ],
+      [
+        "IMCCE SkyBoT cone search",
+        "https://ssp.imcce.fr/webservices/skybot/"
+      ]
+    ],
+    "stats": [
+      [
+        "Rows searched",
+        "1,870,425"
+      ],
+      [
+        "Nightly groups",
+        "530,773"
+      ],
+      [
+        "Candidates tested",
+        "9"
+      ]
+    ],
+    "title": "Can three nights become four?",
+    "status": "Blocked",
+    "intro": "Three nights of observations can leave several possible paths for an asteroid. A fourth night could narrow the possibilities considerably. I searched older survey records for short trails that might extend three promising tracks.",
+    "result": "Nine candidates looked close enough for a full orbit test. None passed, while the same method recovered observations I deliberately removed from the original tracks. These three objects still have only three nights of support."
+  },
+  "AST-06": {
+    "method": "Nightly groups from six archive batches were linked into three-night solutions, with nights reserved by date as a holdout. Surviving links were refitted with Find_Orb and an independent optimizer. Each night was removed in turn and predicted from the others. One hundred perturbed solutions per link measured how stable the orbit size remained.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "Of 997,633 nightly groups, 715 three-night solutions were tested. Recoveries on reserved nights collapsed to three distinct tracklets."
+      ],
+      [
+        "18 Dec 2026",
+        "Withholding each night still placed every observation within 1.1 arcseconds of its prediction for all three links."
+      ],
+      [
+        "18 Dec 2026",
+        "The three links were submitted to the MPC."
+      ]
+    ],
+    "next": "Wait for the MPC outcome without resubmitting. Then check whether any of the three already has an official identity.",
+    "sources": [
+      [
+        "Minor Planet Center · identification criteria",
+        "https://docs.minorplanetcenter.net/mpc-ops-docs/identifications/acceptance-criteria/"
+      ],
+      [
+        "MPC WAMO observation status service",
+        "https://docs.minorplanetcenter.net/mpc-ops-docs/apis/wamo/"
+      ]
+    ],
+    "stats": [
+      [
+        "Measurements submitted",
+        "86"
+      ],
+      [
+        "Links",
+        "3"
+      ],
+      [
+        "Worst omitted-night miss",
+        "1.070″"
+      ]
+    ],
+    "review": "Minor Planet Center",
+    "title": "Three possible paths through Subaru images",
+    "status": "Waiting",
+    "intro": "A telescope may see the same object on several nights without anyone joining the observations. I looked through measurements made by Subaru in January 2015 and grouped short stretches of motion that might belong together.",
+    "result": "Three proposed links account for 86 measurements. I sent them to the Minor Planet Center, which can compare them with other observations. Whether any of these objects already has an identity is a separate question.",
+    "checkpoint": "18 Dec 2026"
+  },
+  "AST-07": {
+    "method": "Each test wrote its protocol before new pixels were fetched. Calibrated frames from public archives were stacked along the predicted motion, and displaced control paths were scored with the same pipeline. Artificial trails injected into the real frames measured how faint an object could be and still be recovered. Forward, stationary and reversed motion were compared at the predicted position.",
+    "log": [
+      [
+        "19 Dec 2026",
+        "Twenty DECam frames from 3 January 2015 gave a best signal-to-noise of 3.7, below the threshold of 5. Recovery at the expected brightness was only about 10 to 12%."
+      ],
+      [
+        "19 Dec 2026",
+        "A joint scene fit on 13 January 2015 frames gave signal-to-noise 4.96 at the fixed offset, higher than any of 150 controls, but it was not counted as a measured night."
+      ],
+      [
+        "20 Dec 2026",
+        "A revised background model on five OmegaCAM frames ranked the correct image order first among 120 assignments. It could not retroactively pass the original test."
+      ]
+    ],
+    "next": "Keep the extra night out of the orbit and look for independently calibrated imagery deep enough to reach the expected brightness.",
+    "sources": [
+      [
+        "NOIRLab Astro Data Archive",
+        "https://astroarchive.noirlab.edu/"
+      ],
+      [
+        "ESO Science Archive",
+        "https://archive.eso.org/"
+      ],
+      [
+        "Legacy Survey sky viewer",
+        "https://www.legacysurvey.org/viewer/"
+      ]
+    ],
+    "stats": [
+      [
+        "Order tests",
+        "120"
+      ],
+      [
+        "Injection recoveries at expected depth",
+        "1 of 85"
+      ],
+      [
+        "Offset searches as strong",
+        "2 of 65"
+      ]
+    ],
+    "title": "Looking for a faint asteroid on another night",
+    "status": "Ready",
+    "intro": "I used sightings from the Subaru telescope to predict where an asteroid might appear in five images taken in Chile. I shifted each image by the predicted motion so light from the asteroid would add up while the stars moved apart.",
+    "result": "A faint spot appeared close to the prediction. Two of 65 comparison searches produced equally strong or stronger spots, and I couldn’t reliably recover artificial objects as faint as the one I expected. I’m keeping this night out of the orbit calculation."
+  },
+  "LEN-01": {
+    "method": "Euclid VIS, J and H science data were retrieved for the cluster field and compared on a common grid. The curvature of the southern ridge was measured against a circular arc centred on the brightest cluster galaxy. A spherical isothermal lens model then predicted where a counterimage should appear, and the stored VIS data were checked along that predicted path.",
+    "log": [
+      [
+        "17 Dec 2026",
+        "The streak appeared in VIS, J and H, but its ridge bent by roughly half the amount a centred arc would require."
+      ],
+      [
+        "17 Dec 2026",
+        "Of 12 pilot fields, 11 were inspected in VIS. The strongest arc belonged to an already published lens system."
+      ],
+      [
+        "17 Dec 2026",
+        "A predicted northern counterpart spanning 5.44 arcseconds showed no comparable light, so the northern knot was downgraded."
+      ]
+    ],
+    "next": "Obtain a spectroscopic redshift for the streak or independent deeper imaging that could reveal a second image.",
+    "sources": [
+      [
+        "Euclid Q1 and DR1 at IRSA",
+        "https://irsa.ipac.caltech.edu/Missions/euclid.html"
+      ],
+      [
+        "The lens equation, Galaxies book",
+        "https://galaxiesbook.org/chapters/III-04.-Gravitational-Lensing_1-The-lensing-equation.html"
+      ]
+    ],
+    "stats": [
+      [
+        "Cluster redshift",
+        "0.4169"
+      ],
+      [
+        "Predicted counterimage length",
+        "5.44″"
+      ],
+      [
+        "Pilot fields inspected",
+        "11"
+      ]
+    ],
+    "title": "The curved streak beside a galaxy cluster",
+    "status": "Blocked",
+    "intro": "One image of a galaxy cluster contains a faint curved streak. It could be light from a distant galaxy bent by gravity, or a more ordinary object whose shape happens to look like an arc.",
+    "result": "The streak survives checks across the images, but it bends less than a simple circle around the central galaxy would suggest. A second image of the same source, or a measurement of its distance, would help distinguish the explanations."
+  },
+  "LEN-02": {
+    "method": "Cluster fields from the eROSITA catalogue were ranked and screened visually in Euclid VIS where available and in Legacy Surveys images otherwise. Leading fields were joined to Euclid catalogue entries near each candidate. Objects on the opposite side of the cluster centre at a plausible radius were flagged as possible second images and their photometric redshifts were compared with the cluster.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "All 1,000 fields received a visual screen. 892 had Euclid VIS coverage and 108 had only lower-resolution images."
+      ],
+      [
+        "18 Dec 2026",
+        "Catalogue joins covered 452 entries around five lead fields. The 42 opposite-side hits were geometric neighbours and none was a secure second image."
+      ],
+      [
+        "18 Dec 2026",
+        "The best distance evidence came from one field where a source estimate of 0.72 lay well behind the cluster at 0.367."
+      ]
+    ],
+    "next": "Seek spectroscopy of the southern knot in the strongest field before any lens claim.",
+    "sources": [
+      [
+        "Euclid archive at IRSA",
+        "https://irsa.ipac.caltech.edu/Missions/euclid.html"
+      ],
+      [
+        "Legacy Survey sky viewer",
+        "https://www.legacysurvey.org/viewer/"
+      ],
+      [
+        "lenscat lens catalogue",
+        "https://github.com/lenscat/lenscat"
+      ]
+    ],
+    "stats": [
+      [
+        "Fields screened",
+        "1,000"
+      ],
+      [
+        "Catalogue entries checked",
+        "452"
+      ],
+      [
+        "Fields with Euclid VIS",
+        "892"
+      ]
+    ],
+    "title": "A thousand chances to see bent light",
+    "status": "Ready",
+    "intro": "The gravity of a massive group of galaxies can bend light from a more distant galaxy. From Earth we might see a stretched arc or even several images of the same galaxy. I screened 1,000 patches of sky for those patterns.",
+    "result": "Some spectacular arcs were already in catalogues. I checked 452 nearby entries around five promising cases for a second image with matching features. None was convincing enough to confirm a new lens."
+  },
+  "EXO-02": {
+    "method": "The detector compared each candidate window with equal adjacent windows at durations of 6 to 12 hours, after masking catalogued transits and eclipses. Thresholds were frozen in a written protocol before new targets were downloaded. Confirmed long-period planets from the NASA Exoplanet Archive served as independent controls, and injected box-shaped dips measured sensitivity in real light curves.",
+    "log": [
+      [
+        "17 Dec 2026",
+        "Forty stars and 200 sector light curves gave no persuasive new transit. A known 602-day control was missed."
+      ],
+      [
+        "18 Dec 2026",
+        "Under a frozen protocol, 0 of 5 independently chosen confirmed planets were recovered, although all fifteen injected eight-hour dips were found."
+      ],
+      [
+        "18 Dec 2026",
+        "Using two-minute SPOC products, the unchanged detector recovered 4 of 15 additional known transits."
+      ]
+    ],
+    "next": "Test ranking of several peaks per sector on fresh targets and improve the noise model before searching for new events.",
+    "sources": [
+      [
+        "MAST QLP high-level science products",
+        "https://archive.stsci.edu/hlsp/qlp"
+      ],
+      [
+        "NASA Exoplanet Archive column definitions",
+        "https://exoplanetarchive.ipac.caltech.edu/docs/API_PS_columns.html"
+      ],
+      [
+        "MIT Quick-Look Pipeline",
+        "https://tess.mit.edu/qlp/"
+      ]
+    ],
+    "stats": [
+      [
+        "Light curves searched",
+        "200"
+      ],
+      [
+        "Independent recoveries",
+        "0 of 5"
+      ],
+      [
+        "Two-minute recoveries",
+        "4 of 15"
+      ]
+    ],
+    "title": "How many planetary crossings do we miss?",
+    "status": "Blocked",
+    "intro": "A planet with a long orbit may cross its star only once while a telescope is watching. I tested a search for these rare dips by giving it stars with known planets and checking which crossings it could find.",
+    "result": "In the first independent test it missed all five targets. Four had too few usable measurements during the crossing. More frequent observations later recovered four known events, but the misses still make it hard to estimate how many planets the search could overlook."
+  },
+  "EXO-01": {
+    "method": "The sample and decision rules were frozen before any campaign photometry was retrieved. Each host had five sector assignments, three for training and two disjoint sectors for testing the resulting ephemerides. Extended-mission light curves were averaged to a common half-hour cadence. Peaks that passed the numerical gate were compared with published occultations and inverted-flux tests.",
+    "log": [
+      [
+        "17 Dec 2026",
+        "The blind search covered 642 fresh hosts. Two dips and one inverted-flux peak passed the frozen gate."
+      ],
+      [
+        "17 Dec 2026",
+        "One dip matched the published occultation of TOI-1355 b. The other showed two similar dips per cycle and a matching brightening, so neither supported a new planet."
+      ]
+    ],
+    "next": "Keep the validated results as controls for the long-period search rather than reopening this sample.",
+    "sources": [
+      [
+        "MAST QLP high-level science products",
+        "https://archive.stsci.edu/hlsp/qlp"
+      ],
+      [
+        "NASA Exoplanet Archive",
+        "https://exoplanetarchive.ipac.caltech.edu/"
+      ]
+    ],
+    "stats": [
+      [
+        "Hosts screened",
+        "642"
+      ],
+      [
+        "Peaks passing gate",
+        "3"
+      ]
+    ],
+    "title": "Looking for another planet in a known system",
+    "status": "Parked",
+    "intro": "Once a star is known to have a planet, its brightness record is worth a second look. A smaller companion might leave another series of dips at a different interval. I screened 642 planet-hosting stars for that pattern.",
+    "result": "The two most promising signals failed closer checks. Neither gave enough evidence for another planet. The exercise helped identify which apparent dips deserve attention when the search moves to less frequent crossings."
+  },
+  "LUN-01": {
+    "method": "LROC Narrow Angle Camera images of the same terrain under different lighting were registered to one another. Persistent dark regions were flagged automatically and reviewed in comparison sheets. The known Marius Hills Pit served as a positive control and nearby craters as negative controls. An oblique view tested whether a flagged feature showed a sharp wall and exposed floor.",
+    "log": [
+      [
+        "17 Dec 2026",
+        "The pilot recovered the Marius Hills Pit and found no high-priority candidate in a 0.13 square kilometre patch. A later oblique image showed the leading flag was crater-like."
+      ],
+      [
+        "18 Dec 2026",
+        "In Mare Tranquillitatis all 65 automated flags were reviewed across 1.28 square kilometres. The known pit was recovered and no new opening was found."
+      ],
+      [
+        "20 Dec 2026",
+        "Four more strips covering 5.37 square kilometres produced 48 top-ranked thumbnails with no convincing opening."
+      ]
+    ],
+    "next": "Require an independent viewing geometry for any candidate before promoting it.",
+    "sources": [
+      [
+        "LROC lunar pit atlas, Marius Hills",
+        "https://lroc.im-ldi.com/atlases/pits/1"
+      ],
+      [
+        "LROC NAC observation M122584310L",
+        "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M122584310LC"
+      ]
+    ],
+    "stats": [
+      [
+        "Flags reviewed",
+        "65"
+      ],
+      [
+        "Additional area searched",
+        "5.37 km²"
+      ],
+      [
+        "Top thumbnails checked",
+        "48"
+      ]
+    ],
+    "title": "Searching the Moon for cave entrances",
+    "status": "Parked",
+    "intro": "A dark spot on the Moon might be a deep opening, an ordinary crater in shadow or a flaw in the camera. I compared images taken under different lighting and checked whether the method could find a known lunar pit.",
+    "result": "It found the known pit. I then reviewed 65 dark features across about 1.28 square kilometres. None warranted a new pit claim. Even a convincing opening would need more evidence to show whether a cave extends beneath it."
+  },
+  "MAR-01": {
+    "method": "Repeat images from the Context Camera on Mars Reconnaissance Orbiter were paired blind to image content and registered. A multi-scale filter scored brightness changes, and a known impact served as a true positive. The highest responses were examined by eye and compared with relief and shadow boundaries visible in both epochs.",
+    "log": [
+      [
+        "Dec 2026",
+        "All 36 repeat pairs registered, covering 63.9 million scored pixels at the smallest filter scale."
+      ],
+      [
+        "Dec 2026",
+        "The strongest responses followed existing ridges, crater shadows and relief. Several outscored the known impact but none was a new crater."
+      ],
+      [
+        "Dec 2026",
+        "Follow-up images constrained the appearance of three dark streaks, which were not treated as impacts."
+      ]
+    ],
+    "next": "Wait for new independent image pairs. Any candidate must stay in place under changing light.",
+    "sources": [
+      [
+        "MRO CTX archive at the PDS",
+        "https://planetarydata.jpl.nasa.gov/img/data/mro/ctx/"
+      ],
+      [
+        "Daubar et al. 2022 new impact catalogue",
+        "https://zenodo.org/records/6604912"
+      ]
+    ],
+    "stats": [
+      [
+        "Image pairs",
+        "36"
+      ],
+      [
+        "Pixels scored",
+        "63.9 million"
+      ]
+    ],
+    "title": "Spotting fresh craters on Mars",
+    "status": "Parked",
+    "intro": "A new impact can leave a dark splash of material on the Martian surface. I lined up photographs of the same terrain taken at different times and looked for marks that appeared between visits.",
+    "result": "I aligned 36 pairs of images. No change was convincing enough to call a fresh impact. A promising mark would need to stay in the same place in later images, even as the light and shadows changed."
+  },
+  "MET-01": {
+    "method": "Each newspaper report was traced to its source to separate reprints from independent sightings. Accounts in the Comptes rendus de l'Académie des sciences supplied observer locations and bearings. Dates and times were then compared with the Meteoritical Bulletin Database to test whether a report matched a recorded fall.",
+    "log": [
+      [
+        "17 Dec 2026",
+        "Reports of the Orgueil fall on 14 May 1864 agreed on an evening fireball moving broadly eastward with delayed sound at several sites."
+      ],
+      [
+        "17 Dec 2026",
+        "Midday sightings from near Nérac, Gouzon and a ship near the Balearics were matched to 24 September 1864. The database lists Orgueil as the only French fall that year."
+      ]
+    ],
+    "next": "Search for further independent accounts from the Gironde and Périgueux press that could give a usable bearing.",
+    "sources": [
+      [
+        "Meteoritical Bulletin Database, France",
+        "https://www.lpi.usra.edu/meteor/metbull.php?country=France&lrec=200&sea=&sfor=names&srt=year&stype=contains"
+      ],
+      [
+        "Comptes rendus vol. 59 on the Internet Archive",
+        "https://archive.org/details/comptesrendusheb59acad/page/600/mode/2up"
+      ],
+      [
+        "Gironde departmental press archive",
+        "https://archives.gironde.fr/archive/recherche/presseancienne/n:633"
+      ]
+    ],
+    "stats": [
+      [
+        "New falls identified",
+        "0"
+      ],
+      [
+        "Reconstructed trajectories",
+        "0"
+      ]
+    ],
+    "title": "A fireball in the French press of 1864",
+    "status": "Parked",
+    "intro": "Several newspapers describing a bright light can look like several independent witnesses. I followed reports through the regional press, looking for repeated wording and for people who described the direction of the light from different places.",
+    "result": "Two events matched known meteorite falls. A fireball reported on 24 September 1864 remains unexplained. The surviving directions are too vague to reconstruct a reliable path or say whether anything reached the ground."
+  },
+  "MET-02": {
+    "method": "Satellite lightning-mapper fireball locations set the start time and area for each search. NEXRAD sweeps after the event were scanned for compact echoes in the dark-flight window. Candidate echoes were checked against clear-air conditions, dual-polarisation values, wind drift and a second radar where available. Known falls served as positive controls.",
+    "log": [
+      [
+        "Dec 2026",
+        "Sixty-eight events were attempted and 66 had usable radar data. None became a confirmed fall."
+      ],
+      [
+        "Dec 2026",
+        "The leading echo appeared in a single sweep about 695 seconds after the fireball. A second radar showed persistent echoes nearby, so it stayed unresolved and likely weather."
+      ]
+    ],
+    "next": "Require an independently measured trajectory before examining radar echoes for new events.",
+    "sources": [
+      [
+        "NOAA NEXRAD archive",
+        "https://www.ncei.noaa.gov/products/radar/next-generation-weather-radar"
+      ],
+      [
+        "GOES Geostationary Lightning Mapper",
+        "https://www.goes-r.gov/spacesegment/glm.html"
+      ]
+    ],
+    "stats": [
+      [
+        "Events with usable radar",
+        "66"
+      ],
+      [
+        "Confirmed new falls",
+        "0"
+      ]
+    ],
+    "title": "Searching weather radar for falling meteorites",
+    "status": "Parked",
+    "intro": "After a bright meteor fades, fragments may still be falling through the atmosphere. Weather radar can sometimes pick up those pieces. I started with events where people had already found meteorites on the ground.",
+    "result": "The search recovered known falls. No additional event had strong enough support to add to that list. A separately recorded flight path would help narrow down which radar echoes to examine."
+  },
+  "SKY-01": {
+    "method": "Plate detections from the APPLAUSE archive within a small cone were matched to Gaia positions propagated to each plate epoch. A buffer cone allowed for proper motion. Groups seen on at least two plates without a modern counterpart were flagged as possible vanishing stars. Ross 248 was chosen in advance as a positive control and original scan pixels were checked for any surviving group.",
+    "log": [
+      [
+        "17 Dec 2026",
+        "APPLAUSE returned 547 detections from 333 plates. A separate TAP query returned the same detections."
+      ],
+      [
+        "17 Dec 2026",
+        "Ross 248 was recovered by position on two plates. Its 2MASS match lay 0.383 arcseconds from the propagated Gaia position."
+      ],
+      [
+        "17 Dec 2026",
+        "The only screened repeat group already matched a bright Gaia star. A relaxed three-plate group stayed unresolved and outside the candidate count."
+      ]
+    ],
+    "next": "Reopen the search when sharper reference plates or better astrometric registration are available.",
+    "sources": [
+      [
+        "APPLAUSE plate archive",
+        "https://www.plate-archive.org/"
+      ]
+    ],
+    "stats": [
+      [
+        "Detections",
+        "547"
+      ],
+      [
+        "Plates",
+        "333"
+      ],
+      [
+        "Candidates passing",
+        "0"
+      ]
+    ],
+    "title": "Did a star disappear from the sky?",
+    "status": "Parked",
+    "intro": "I compared stars on old photographic plates with modern sky surveys. A nearby star can move far enough over decades to look missing if you search only at its old position.",
+    "result": "Allowing for that motion recovered the fast-moving star Ross 248 on two plates. Across 547 detections on 333 plates, no group passed the strict disappearance test. The less certain cases need sharper reference stars to line the images up."
+  },
+  "SKY-02": {
+    "method": "Harvard plate measurements of V448 Lac were corrected for colour and compared with stars on the same plates. Slopes were calculated in magnitudes per century, with intervals from five-year blocks. The series was split at several years between 1920 and 1935 to test whether any single trend held across the full record.",
+    "log": [
+      [
+        "16 Dec 2026",
+        "A statistical review found the single century-long slope hid a reversal. The brightening was confined to the early plates."
+      ],
+      [
+        "16 Dec 2026",
+        "Splitting at 1928 gave −0.884 magnitudes per century before and +0.644 after. No later interval supported continued brightening."
+      ]
+    ],
+    "next": "Closed. The long-term trend did not survive comparison-star checks and the case is kept as a calibration caution.",
+    "sources": [
+      [
+        "DASCH Harvard plate archive",
+        "https://dasch.cfa.harvard.edu/"
+      ],
+      [
+        "AAVSO Variable Star Index",
+        "https://vsx.aavso.org/"
+      ]
+    ],
+    "stats": [
+      [
+        "Slope before 1928",
+        "−0.884 mag/century"
+      ],
+      [
+        "Slope after 1928",
+        "+0.644 mag/century"
+      ]
+    ],
+    "title": "Did V448 Lac grow brighter over a century?",
+    "status": "Closed",
+    "intro": "A long run of historic observations seemed to show the star V448 Lac getting brighter. Old photographic plates differ in sensitivity, so I checked how other stars in the same pictures behaved over the same period.",
+    "result": "The apparent long-term rise disappeared when I used those stars as references. That settled this particular question about the century-long trend, while leaving shorter variations in the star’s light as a separate subject."
+  },
+  "SKY-03": {
+    "method": "One-minute declination from magnetic observatories was compared in a short window around each flare peak and a baseline before it. The same rule was applied at offsets of one and two hours and on dates one week earlier and later. Two stations had to be in daylight and the background had to be quiet before each test time.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "All 11 X-class peaks changed declination more at the daylight station than at night, with a typical change of about 0.012 degrees."
+      ],
+      [
+        "20 Dec 2026",
+        "A 2010–11 sample passed at both sunlit stations for 4 of 5 X flares and 4 of 7 M flares, against 0 and at most 1 on control weeks."
+      ],
+      [
+        "20 Dec 2026",
+        "A twenty-year sweep passed for 8 of 12 X flares and 6 of 11 M flares with complete data."
+      ]
+    ],
+    "next": "Expand the control dates and check geomagnetic storm activity around each event.",
+    "sources": [
+      [
+        "USGS · Geomagnetism program",
+        "https://www.usgs.gov/programs/geomagnetism"
+      ],
+      [
+        "INTERMAGNET data via BGS",
+        "https://imag-data.bgs.ac.uk/"
+      ],
+      [
+        "Heliophysics Event Knowledgebase",
+        "https://www.lmsal.com/hek/her"
+      ]
+    ],
+    "stats": [
+      [
+        "X flares passing",
+        "8 of 12"
+      ],
+      [
+        "M flares passing",
+        "6 of 11"
+      ],
+      [
+        "Months searched",
+        "240"
+      ]
+    ],
+    "title": "Can a solar flare move a compass?",
+    "status": "Ready",
+    "intro": "A sudden burst of sunlight at high energies can change electric currents high in the atmosphere. Those currents can briefly shift the direction a compass points. I checked whether widely separated instruments on the sunlit side of Earth moved at the same time.",
+    "result": "In a repeat test, four of eleven strong flares coincided with unusually large changes at both stations. The same check a week earlier and a week later gave one match each. A stricter daylight rule weakened the result, so I want to try fresh years of data."
+  },
+  "SKY-04": {
+    "method": "TESS photometry from two sectors was folded at the recurring period and compared with difference images to locate the source of the dips. Gaia astrometry and photometry tested whether a close neighbour could produce them. Archival ZTF and NEOWISE measurements were then phased with a fixed TESS clock and compared with shifted windows to test whether the timing held in other telescopes.",
+    "log": [
+      [
+        "19 Dec 2026",
+        "Published the TESS technical note on Zenodo. The later infrared check is documented here separately."
+      ],
+      [
+        "19 Dec 2026",
+        "The nearby star appears too faint to explain the full dip, even if it disappeared from view. An even closer unresolved source is still possible."
+      ],
+      [
+        "20 Dec 2026",
+        "NEOWISE measurements were 0.0415 magnitudes fainter at predicted times, and all 16 seasons with in-window data showed dimming."
+      ],
+      [
+        "20 Dec 2026",
+        "Sent the infrared results to Villanova for review. These measurements extend the original TESS note."
+      ]
+    ],
+    "next": "Villanova has the timing results for review. Resolved photometry could identify the star. Spectroscopy could distinguish a 1.356-day orbit from one twice as long.",
+    "sources": [
+      [
+        "Zenodo technical note on TIC 39698878",
+        "https://doi.org/10.5281/zenodo.25400859"
+      ],
+      [
+        "NASA IRSA · WISE and NEOWISE archive",
+        "https://irsa.ipac.caltech.edu/Missions/wise.html"
+      ],
+      [
+        "AAVSO Variable Star Index",
+        "https://vsx.aavso.org/"
+      ]
+    ],
+    "stats": [
+      [
+        "Period",
+        "1.356 days"
+      ],
+      [
+        "NEOWISE seasons dimmed",
+        "16 of 16"
+      ],
+      [
+        "W1 dimming",
+        "0.0415 mag"
+      ]
+    ],
+    "pub": [
+      "19 Dec 2026",
+      "TESS technical note · Zenodo",
+      "https://doi.org/10.5281/zenodo.25400859"
+    ],
+    "title": "A star that dims every 33 hours",
+    "status": "Published",
+    "intro": "In two sets of images from NASA’s TESS telescope, the light near a star called TIC 39698878 falls by roughly 4% every 1.356 days. One explanation is a pair of stars passing in front of each other. If both eclipses look alike, one orbit could take twice as long.",
+    "result": "A second telescope picked up the same rhythm in infrared light. Across 16 observing seasons with measurements during the predicted dips, the field dimmed every time. Sharper images could tell us which star is changing."
+  },
+  "SKY-05": {
+    "method": "Observed dispersion measures were compared with the YMW16 electron model evaluated at independent parallax distances. Pulsars with a large excess were compared with WHAM hydrogen-alpha intensity and with Gaia hot-star proxies near each sightline. The whole set was rotated in Galactic longitude 1,000 times to estimate how often similar alignments occur by chance.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "Of 97 pulsars, 16 had a dispersion excess above 10 pc cm⁻³. Their median hydrogen-alpha intensity was 15.02 R against 2.72 R for the rest."
+      ],
+      [
+        "18 Dec 2026",
+        "Rotated controls gave a median of 13.35 R. Only one sightline had a hot star within 10 projected parsecs, against a control median of two."
+      ]
+    ],
+    "next": "Repeat the test with independent distances and more sightlines before examining any single case.",
+    "sources": [
+      [
+        "ATNF pulsar catalogue",
+        "https://www.atnf.csiro.au/research/pulsar/psrcat/"
+      ],
+      [
+        "YMW16 electron density model paper",
+        "https://doi.org/10.3847/1538-4357/835/1/29"
+      ],
+      [
+        "WHAM sky survey data release",
+        "https://www.astro.wisc.edu/research/research-areas/galactic-astronomy/wham/wham-sky-survey/wham-ss-data-release/"
+      ]
+    ],
+    "stats": [
+      [
+        "Pulsars",
+        "97"
+      ],
+      [
+        "Sky rotations",
+        "1,000"
+      ],
+      [
+        "Excess sightlines",
+        "16"
+      ]
+    ],
+    "title": "Using pulsars to look for hidden gas",
+    "status": "Parked",
+    "intro": "A pulsar sends out a remarkably regular series of radio pulses. Gas between the pulsar and Earth can change how those pulses reach us. I asked whether the paths to known pulsars passed unusually close to hot stars that might be surrounded by gas.",
+    "result": "I checked 97 pulsars, then rotated the sky positions to see how many close alignments would occur by chance. The real sky showed no clear excess. A convincing individual case would need evidence from the pulses themselves."
+  },
+  "MET-03": {
+    "method": "Level 3 AIM/CIPS polar cloud data between 65 and 80 degrees north were reduced to a daily ice proxy using quality-zero pixels. Fixed calendar dates stood in for three shower peaks. Days three to ten after each date were compared with the two adjacent eight-day windows, and shifted dates within two weeks served as controls.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "Three-year mean differences were +1.16, −1.37 and −2.60 µg/m² for the three shower dates."
+      ],
+      [
+        "18 Dec 2026",
+        "The June increase was equalled or exceeded by 8 of 26 usable shifted windows, so it was not distinctive."
+      ]
+    ],
+    "next": "Replace calendar dates with measured meteor flux and add temperature controls at cloud height.",
+    "sources": [
+      [
+        "AIM/CIPS level 3d polar cloud data",
+        "https://spdf.gsfc.nasa.gov/pub/data/aim/cips/data/pmc/level3d/data/"
+      ],
+      [
+        "International Meteor Organization · observations",
+        "https://www.imo.net/members/imo_vmdb"
+      ]
+    ],
+    "stats": [
+      [
+        "Summers",
+        "3"
+      ],
+      [
+        "Shifted controls",
+        "26"
+      ]
+    ],
+    "title": "Do meteor showers leave a trace in high clouds?",
+    "status": "Parked",
+    "intro": "Dust left by meteors can give ice crystals a surface to grow on high in the atmosphere. I checked satellite measurements from three northern summers for a change in cloud ice after meteor showers.",
+    "result": "The three shower dates showed no consistent increase. The calendar tells us when to look, but it doesn’t tell us how much material actually arrived. A better test would use measured meteor activity and temperatures at cloud height."
+  },
+  "INV-05": {
+    "method": "Records in the GBIF export of iNaturalist research-grade observations were drawn from two fixed 300-row pages for Hemigrapsus sanguineus, out of 5,544 returned. Each record was linked by exact identifier to its original iNaturalist observation and the current quality grade was re-fetched. Five concordant pairs were checked again through individual endpoints, and five Casual observations served as exclusion controls to confirm the joins and filters behaved as intended.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "Compared 600 exported records with their source observations. All 600 resolved and all were still Research Grade, with zero grade drift."
+      ],
+      [
+        "18 Dec 2026",
+        "Ran controls. Five re-fetched pairs agreed and none of five Casual observations appeared in the export, confirming the join without testing sensitivity to a real stale record."
+      ]
+    ],
+    "next": "Closed as a bounded negative result. Reopen only with an observation known to have lost Research Grade, then follow it through the next weekly export.",
+    "sources": [
+      [
+        "GBIF iNaturalist Research-grade Observations dataset",
+        "https://www.gbif.org/dataset/50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+      ],
+      [
+        "iNaturalist help on which observations are exported to GBIF",
+        "https://help.inaturalist.org/en/support/solutions/articles/151000170346-which-inaturalist-observations-are-exported-for-gbif-and-how-often-does-this-export-happen-"
+      ]
+    ],
+    "stats": [
+      [
+        "Records compared",
+        "600"
+      ],
+      [
+        "Grade mismatches",
+        "0"
+      ],
+      [
+        "Casual controls in export",
+        "0 of 5"
+      ]
+    ],
+    "title": "Do wildlife records keep their quality rating?",
+    "status": "Closed",
+    "intro": "A photograph can earn a high confidence rating when observers agree on the species. That judgement can change later. I wanted to know whether a record copied into another wildlife database could keep an outdated rating.",
+    "result": "I followed 600 Asian shore crab records back to the original observations. All 600 still met the research standard. A more demanding test would start with observations known to have lost that rating and follow them through a database update."
+  },
+  "INV-04": {
+    "method": "Event and occurrence files from EurOBIS survey archives were joined on shared event identifiers and their date fields compared row by row. Of 345 candidate event archives, 320 were readable, holding 367,522 event rows. In the ferry turtle archive the conflicting intervals were traced as a permutation, and child cetacean samples were tested against parent transect windows and their distance to simplified survey lines.",
+    "log": [
+      [
+        "Dec 2026",
+        "Screened 320 readable EurOBIS event archives. All 89 date disagreements came from one turtle dataset, forming 32 exact swaps and eight longer cycles."
+      ],
+      [
+        "Dec 2026",
+        "Checked the 2014–18 cetacean archive. Of 1,432 child events, 47 fell outside their parent interval and eight fitted another transect within about 0.6 km."
+      ],
+      [
+        "18 Dec 2026",
+        "Sent a clarification question to the data managers and paused any movement analysis."
+      ]
+    ],
+    "next": "Await the data managers' answer on which timestamps and transect assignments are correct before using these absences or samples.",
+    "sources": [
+      [
+        "EurOBIS IPT resource listing",
+        "https://ipt.vliz.be/eurobis/"
+      ],
+      [
+        "FLT Med Net turtle archive 2013–17",
+        "https://ipt.vliz.be/eurobis/resource?r=cc_flt_cbar_13-17"
+      ],
+      [
+        "FLT Med Net cetacean archive 2014–18",
+        "https://ipt.vliz.be/eurobis/resource?r=cet_flt_cbar_14-18"
+      ]
+    ],
+    "stats": [
+      [
+        "Turtle rows with conflicting dates",
+        "89 of 450"
+      ],
+      [
+        "Archives screened",
+        "320"
+      ],
+      [
+        "Cetacean samples fitting another line",
+        "8"
+      ]
+    ],
+    "review": "EurOBIS",
+    "title": "What can a ferry crew tell us about wildlife?",
+    "status": "Waiting",
+    "intro": "On a ferry survey, the stretches where observers saw nothing matter as much as the sightings. A blank stretch can tell us something about animal numbers only if we know which route the observers were watching.",
+    "result": "I found 89 intervals without turtle sightings whose order had changed. Eight whale or dolphin samples also fit a different survey line in both time and place. I’ve asked for clarification before using these records to map animal movements.",
+    "checkpoint": "18 Dec 2026"
+  },
+  "BIO-05": {
+    "method": "Annual reports of the Fishery Board for Scotland and related journals were read from Internet Archive scans, searching historical synonyms as well as modern names. Each dated capture was checked against GBIF and OBIS within a bounding box and year window. Page images rather than OCR text were used to confirm measurements, and later accounts were followed to trace specimens into museum collections.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "Traced the 1884 Lybster torpedo through four printed sources to public display in the Edinburgh museum by 1895. No accession number was found."
+      ],
+      [
+        "19 Dec 2026",
+        "Read the printed pages for the Tarbet Ness ray. They give 73.5 cm and an 1895 Annals citation, correcting two OCR readings."
+      ],
+      [
+        "20 Dec 2026",
+        "Found an Irish Naturalist note on a porbeagle mounted for the Dublin museum after an October 1893 capture, and a Norwegian bounty total of 308 sharks for one reporting year."
+      ]
+    ],
+    "next": "Check the Dublin museum register for 1893–94 and confirm the reporting interval and species term behind the Norwegian bounty figures.",
+    "sources": [
+      [
+        "Fishery Board for Scotland, second annual report",
+        "https://archive.org/details/annualreportoffi2188scot"
+      ],
+      [
+        "Fishery Board scientific investigations volume",
+        "https://archive.org/details/scientificinves01scotgoog"
+      ],
+      [
+        "Nature, 24 January 1884 issue",
+        "https://archive.org/details/sim_nature-uk_1884-01-24_29_743"
+      ]
+    ],
+    "stats": [
+      [
+        "Tarbet Ness ray length",
+        "73.5 cm"
+      ],
+      [
+        "Norwegian shark premiums",
+        "308"
+      ],
+      [
+        "Printed sources for Lybster ray",
+        "4"
+      ]
+    ],
+    "review": "Edinburgh museum collections",
+    "title": "Sharks and electric rays in Scottish archives",
+    "status": "Waiting",
+    "intro": "Old Scottish fisheries reports describe animals that are hard to find in modern online maps. Among them are an angelshark recorded in 1885, two Greenland sharks from 1886 and an electric ray caught off Lybster in 1884.",
+    "result": "A later account puts the Lybster ray on display in Edinburgh. I’m trying to trace it through the museum register. For a different ray caught near Tarbet Ness, the printed page already settled one detail. It measured 73.5 centimetres, two less than the earlier reading.",
+    "checkpoint": "18 Dec 2026"
+  },
+  "INV-03": {
+    "method": "Scanned pages of the 1910 Journal of Conchology were read for exhibits of slipper limpet and American piddock shells from the Medway. GBIF and OBIS were then queried with accepted taxon keys, synonyms resolved, for Great Britain and for a deliberately broad regional box. A separate text search for Medway localities without coordinates tested whether the historical report already existed in the databases.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "Read two 1910 journal notes describing one March meeting exhibit. They place discovery near an oyster bed but give no collection date or living status."
+      ],
+      [
+        "18 Dec 2026",
+        "Queried GBIF and OBIS. The regional box returned no records before 1911, and the earliest dated regional results were 1989 for the limpet and 1975 for the piddock."
+      ]
+    ],
+    "next": "A record specifying a living animal could distinguish a local population from shells brought in with imported oysters.",
+    "sources": [
+      [
+        "Journal of Conchology volume 13 at the Internet Archive",
+        "https://archive.org/details/journalofconchol13191012conc/page/60/mode/1up"
+      ],
+      [
+        "Publication record for the 1910 note",
+        "https://doi.org/10.5962/p.406003"
+      ],
+      [
+        "Slipper limpet history, State of the Coast Scotland",
+        "https://www.stateofthecoast.scot/the-biodiversity/slipper-limpet/"
+      ]
+    ],
+    "stats": [
+      [
+        "Earliest regional GBIF limpet",
+        "1989"
+      ],
+      [
+        "Earliest regional GBIF piddock",
+        "1975"
+      ],
+      [
+        "Regional records before 1911",
+        "0"
+      ]
+    ],
+    "title": "When did slipper limpets reach Britain?",
+    "status": "Parked",
+    "intro": "A report from Cleethorpes in 1909 looked like an early clue to the arrival of an American shellfish. Following references through older journals turned up an account from the same area more than twenty years earlier, in 1887.",
+    "result": "The earlier shells were associated with imported oyster barrels. Empty shells can travel long distances with a shipment. Evidence of living animals reproducing locally would tell us much more about when the species gained a foothold."
+  },
+  "BIO-01": {
+    "method": "The public BioSamples entry behind a giant virus record in a marine sponge assembly was compared with the name in the assembly title. Both the curated view and the raw view without curation overlays were retrieved, along with the curation-link endpoint. Release and update dates were noted, but no public change history explained the conflicting name, so the question was framed for the collection team.",
+    "log": [
+      [
+        "17 Dec 2026",
+        "Checked the BioSamples record. Both views gave the same provisional sponge name and the curation endpoint returned zero linked records."
+      ],
+      [
+        "17 Dec 2026",
+        "Sent two questions to the sequencing programme about which name to cite and whether a comparison with another site had been published. No reply yet."
+      ]
+    ],
+    "next": "Wait for the collection team. If no reply arrives after the holiday period, follow up in the same thread.",
+    "sources": [
+      [
+        "BioSamples record for the sponge specimen",
+        "https://www.ebi.ac.uk/biosamples/samples/SAMEA115461780"
+      ],
+      [
+        "Same record without curation overlays",
+        "https://www.ebi.ac.uk/biosamples/samples/SAMEA115461780?applyCurations=false"
+      ]
+    ],
+    "stats": [
+      [
+        "Linked curation records",
+        "0"
+      ]
+    ],
+    "review": "Sanger collections team",
+    "title": "A question about a sponge collection",
+    "status": "Waiting",
+    "intro": "A striking record in a marine sponge collection raised a basic question about the giant virus associated with it. Which preserved specimen does the record describe, and had somebody already written about it under another label?",
+    "result": "I’ve asked the collection team to check the specimen history. Until the labels and earlier publications agree, I can’t tell whether the record adds anything new to the scientific literature.",
+    "checkpoint": "17 Dec 2026"
+  },
+  "BIO-02": {
+    "method": "Chromosome labels in published Darwin Tree of Life moth assemblies were checked against NCBI assembly status and chromosome reports. Sequences assigned as W sex chromosomes were compared in length and placement with the rest of each genome. Unusual cases were sent to the assembly curators as neutral questions, asking whether the assignments had been reviewed since publication.",
+    "log": [
+      [
+        "16 Dec 2026",
+        "Confirmed in NCBI that both assemblies were current and that the disputed sequences were labelled W, at 4,863,657 and 4,138,084 bases."
+      ],
+      [
+        "17 Dec 2026",
+        "Curators replied. They are checking the Orange Sallow W sequence for contamination, while the Dotted Oak Knot-horn W was already being reassigned as a B chromosome."
+      ]
+    ],
+    "next": "Record the revised Orange Sallow accession or the curators' final determination. The Dotted Oak Knot-horn inquiry is closed.",
+    "sources": [
+      [
+        "Orange Sallow genome note, Wellcome Open Research",
+        "https://wellcomeopenresearch.org/articles/10-260/v1"
+      ],
+      [
+        "Dotted Oak Knot-horn genome note",
+        "https://wellcomeopenresearch.org/articles/9-653/v1"
+      ],
+      [
+        "Orange Sallow W sequence OY992811.1 at NCBI",
+        "https://www.ncbi.nlm.nih.gov/nuccore/OY992811.1"
+      ]
+    ],
+    "stats": [
+      [
+        "Orange Sallow W length",
+        "4,863,657 bp"
+      ],
+      [
+        "Dotted Oak Knot-horn W length",
+        "4,138,084 bp"
+      ]
+    ],
+    "review": "Genome assembly curators",
+    "title": "Two moths and a chromosome puzzle",
+    "status": "Waiting",
+    "intro": "A chromosome is a package of DNA. While reading the published genetic maps of two moths, I noticed that parts labelled as sex chromosomes looked unusual. I asked the people who maintain the records to take a closer look.",
+    "result": "The two cases turned out to be different. The team is checking possible contamination in one moth. In the other, a revision was already under way to describe the disputed sequence as an extra chromosome.",
+    "checkpoint": "17 Dec 2026"
+  },
+  "INV-01": {
+    "method": "An OBIS port-sampling dataset was downloaded in full and the locality field compared with the port name embedded in each event identifier. Mismatches were counted by row and by distinct event. After the provider issued a replacement, nine national archives were matched to it with one-to-one bipartite pairing on taxon, date and distance, with date-shifted controls to estimate duplicated survey visits.",
+    "log": [
+      [
+        "17 Dec 2026",
+        "Found locality and event names disagreeing on 1,475 of 1,684 events. Rotterdam to Gdynia alone covered 126 events."
+      ],
+      [
+        "18 Dec 2026",
+        "The provider reproduced the count and confirmed mixed dates and locations, pointing to a replacement with 24,688 records."
+      ],
+      [
+        "18 Dec 2026",
+        "Matched national archives to the replacement. Up to 10,237 pairs fell within 100 m on the same day, against zero with a 30-day shift."
+      ]
+    ],
+    "next": "Confirm removal of the old export and compare the next Polish release separately when it is published.",
+    "sources": [
+      [
+        "Replacement OBIS dataset",
+        "https://obis.org/dataset/1bb2a441-5ab8-4a2a-8bcf-a4b532224117"
+      ],
+      [
+        "Original OBIS dataset",
+        "https://obis.org/dataset/373bacd9-e375-4513-8e98-f2e7f63275e4"
+      ],
+      [
+        "EurOBIS citation and feedback page",
+        "https://www.eurobis.org/citation"
+      ]
+    ],
+    "stats": [
+      [
+        "Mismatched events",
+        "1,475 of 1,684"
+      ],
+      [
+        "Replacement records",
+        "24,688"
+      ],
+      [
+        "Pairs within 100 m",
+        "10,237"
+      ]
+    ],
+    "review": "OBIS catalogue update",
+    "title": "How a sample from Rotterdam ended up in Poland",
+    "status": "Waiting",
+    "intro": "To follow species travelling between ports, I compared the labels on individual samples with the places and dates attached to them. In one older release, the port names disagreed for 1,475 of 1,684 sampling events.",
+    "result": "The data provider reproduced the count and confirmed that dates and locations had been mixed up. One sample listed in Gdynia came from Rotterdam. A replacement dataset contains 24,688 records, and overlapping national surveys need care to avoid counting the same visit twice.",
+    "checkpoint": "18 Dec 2026"
+  },
+  "INV-02": {
+    "method": "GBIF was queried for preserved specimens only, using accepted species keys and country filters from 1700 onward. Counts were split into three windows, before the accepted arrival year, the first twenty years after it and later through 2025. The US Asian shore crab baseline was 1988 and the UK Chinese mitten crab baseline was 1935. Example vouchers were saved with each query.",
+    "log": [
+      [
+        "17 Dec 2026",
+        "Ran both GBIF specimen queries. Neither found a voucher earlier than the accepted arrival year."
+      ],
+      [
+        "17 Dec 2026",
+        "Compared later windows. The US query returned 15 specimens in its first twenty years, while the UK query returned none, too sparse to support an absence inference."
+      ]
+    ],
+    "next": "Search institution catalogues and original labels for material that lacks a country or collection year in GBIF.",
+    "sources": [
+      [
+        "USGS NAS fact sheet for the Asian shore crab",
+        "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=183"
+      ],
+      [
+        "Marine Biological Association, tracking the Chinese mitten crab",
+        "https://www.mba.ac.uk/help-track-the-spread-of-the-invasive-chinese-mitten-crab-in-the-uk/"
+      ]
+    ],
+    "stats": [
+      [
+        "Earlier vouchers found",
+        "0"
+      ],
+      [
+        "US specimens, first 20 years",
+        "15"
+      ],
+      [
+        "UK specimens through 2025",
+        "19"
+      ]
+    ],
+    "title": "Could a museum drawer change an arrival date?",
+    "status": "Ready",
+    "intro": "A crab collected years ago may have sat in a museum long before anyone recognised it as a new arrival. I searched for American specimens of the Asian shore crab before 1988 and British specimens of the Chinese mitten crab before 1935.",
+    "result": "Neither search produced an earlier specimen. The British search also found none in the following twenty years, when the crab was already known there. That gap tells me how much the online catalogue may be missing."
+  },
+  "RAD-01": {
+    "method": "Wildlife strike records were matched to dual-polarization weather radar scans above the airport, keeping strikes at or above 500 ft and applying a precipitation veto and echo check. Autumn bat and songbird strike nights were compared within airport and calendar month using fixed-effects models. Surface temperature, wind speed and day of year from airport weather stations were added, with airport-clustered wild bootstrap tests.",
+    "log": [
+      [
+        "Dec 2026",
+        "Rebuilt the matched cohort of 212 strikes. Within-airport bat versus waterfowl contrasts vanished at the two airports with same-month overlap."
+      ],
+      [
+        "Dec 2026",
+        "Added surface weather to the bat versus songbird model. The differential reflectivity gap stayed at +0.74 dB across 140 guild-nights, wild-cluster p = 0.034."
+      ],
+      [
+        "Dec 2026",
+        "Dropped the airport contributing 84 guild-nights. The estimate rose to +1.61 dB across the remaining 14 airports."
+      ]
+    ],
+    "next": "Repeat the frozen model on an independent set of airports and add a proxy for insect activity to separate prey effects from bat echoes.",
+    "sources": [
+      [
+        "Iowa Environmental Mesonet ASOS archive",
+        "https://mesonet.agron.iastate.edu/request/download.phtml?network=IA_ASOS"
+      ]
+    ],
+    "stats": [
+      [
+        "Adjusted ZDR difference",
+        "+0.74 dB"
+      ],
+      [
+        "Guild-nights",
+        "140"
+      ],
+      [
+        "Wild-cluster p",
+        "0.034"
+      ]
+    ],
+    "title": "Can weather radar distinguish bats from birds?",
+    "status": "Ready",
+    "intro": "Airports record collisions with wildlife, sometimes identifying the animal involved. I compared radar readings on nights with bat strikes and nights with songbird strikes. Radar sends waves in two orientations, and the difference in the echoes gives clues about shape.",
+    "result": "Across 15 airports the difference was larger on bat nights, even after allowing for wind, temperature and season. Insects that attract feeding bats could also affect the echoes. I’d like to test the pattern at a separate group of airports."
+  },
+  "RAD-02": {
+    "method": "Amateur radio WSPR spot reports were counted on paths near each launch and compared with the same hours on control dates without a launch. Each of 12 Starship flights was treated as one unit, and exact permutation over the three dates per flight tested two pre-specified estimators. Leave-one-flight-out runs and flare-flagged date exclusions checked stability.",
+    "log": [
+      [
+        "16 Dec 2026",
+        "Ran the exact permutation test on 12 flights. The main estimator showed a mean change of −16.67%, adjusted p = 0.00485, and kept its sign after every single omission."
+      ],
+      [
+        "Dec 2026",
+        "Tested the stricter alternative and a broader rule across rocket fuels. The stricter estimate weakened to −10.67% and the fuel-based claims failed replication."
+      ]
+    ],
+    "next": "Blocked until future flights can be analysed with listening paths, control dates and estimators fixed before launch.",
+    "sources": [
+      [
+        "WSPRnet spot database downloads",
+        "https://www.wsprnet.org/drupal/downloads"
+      ]
+    ],
+    "stats": [
+      [
+        "Flights analysed",
+        "12"
+      ],
+      [
+        "Mean change, main estimator",
+        "−16.67%"
+      ],
+      [
+        "Exact p, main estimator",
+        "0.00255"
+      ]
+    ],
+    "title": "Do rocket launches disturb radio signals?",
+    "status": "Blocked",
+    "intro": "Long-distance radio signals can bounce off an electrically charged layer of the upper atmosphere. I compared reports from amateur radio stations around launch times with reports on nearby days without the same launch.",
+    "result": "A pattern around Starship flights caught my attention. It didn’t translate into a reliable rule for rockets using different fuels. A fair next test would set the listening paths and comparison dates before another flight."
+  },
+  "GEO-01": {
+    "method": "Ring-width chronologies from multiple forest sites were examined for the spatial pattern of reduced growth following years linked to unidentified eruptions. The test asked whether that geographic footprint could constrain the latitude or region of the source volcano. Because cooling after a large eruption reaches distant regions and local weather also suppresses growth, the analysis compared the inferred patterns against what a single source would predict.",
+    "log": [
+      [
+        "Dec 2026",
+        "Ran the geographic test on growth anomalies. The patterns did not reliably narrow down the source of any unidentified eruption."
+      ],
+      [
+        "Dec 2026",
+        "Reviewed the outcome alongside other projects and closed the test with the geographic method archived."
+      ]
+    ],
+    "next": "Closed. Tree growth integrates local conditions and many possible eruptions, so the method cannot locate a source without independent evidence such as ice-core chemistry.",
+    "sources": [
+      [
+        "NOAA World Data Service for Paleoclimatology, tree-ring data",
+        "https://www.ncei.noaa.gov/products/paleoclimatology/tree-ring"
+      ]
+    ],
+    "stats": [],
+    "title": "Can tree rings trace a missing volcano?",
+    "status": "Closed",
+    "intro": "Trees can leave a narrow growth ring after an unusually cold summer. A large eruption can cool distant regions, so I asked whether the pattern of poor growth across forests could point back toward an unidentified volcano.",
+    "result": "The patterns I tested didn’t narrow the source down reliably. A tree records conditions where it grew, and many different eruptions or local weather events can leave a similar mark."
+  },
+  "BIO-03": {
+    "method": "Public observation feeds, GBIF, the NBN Atlas and five years of Sussex county biodiversity reviews were searched for the striped shieldbug and its former names. Records were filtered by life stage to find nymphs, which cannot have flown in. The county reviews were text-searched page by page, and the nearest national records were measured from the published observation point.",
+    "log": [
+      [
+        "Dec 2026",
+        "Searched 339 text-bearing pages of the 2020–24 county reviews. The genus and alternative common names returned zero hits."
+      ],
+      [
+        "Dec 2026",
+        "Checked GBIF and NBN. Only four Sussex records appeared, one a nymph, and the nearest other public entries lay 33.16 km away."
+      ]
+    ],
+    "next": "Look for nymphs or adults at the same site in a later season before treating the species as established.",
+    "sources": [
+      [
+        "British Bugs species account with nymph photographs",
+        "https://www.britishbugs.org.uk/heteroptera/Pentatomidae/graphosoma_italicum.html"
+      ],
+      [
+        "Sussex Biodiversity Record Centre publications",
+        "https://sxbrc.org.uk/projects/publications.php"
+      ]
+    ],
+    "stats": [
+      [
+        "County review pages searched",
+        "339"
+      ],
+      [
+        "Sussex nymph records",
+        "1"
+      ],
+      [
+        "Distance to nearest other record",
+        "33.16 km"
+      ]
+    ],
+    "title": "Is the striped shieldbug breeding in Sussex?",
+    "status": "Parked",
+    "intro": "An adult insect can fly into a new area or arrive with a shipment of plants. A young insect without fully developed wings is a different clue. I looked through observations of striped shieldbugs for evidence of that early stage.",
+    "result": "A record from Danehill shows a young shieldbug and supports local reproduction. To know whether a population has settled there, I’d want to see another generation after winter."
+  },
+  "BIO-04": {
+    "method": "From FirstRecords v4, 690 Belgian names citing the national alien flora catalogue with a confident first-record year were selected, and the first 50 alphabetically were queried in GBIF for preserved Belgian specimens dated before that year. Specimen images were inspected by eye, and a keyword screen flagged likely garden material for review.",
+    "log": [
+      [
+        "13 Dec 2026",
+        "Ran the pilot. 17 of 50 names produced 64 earlier specimen records, 60 with images."
+      ],
+      [
+        "13 Dec 2026",
+        "Inspected the scans. One 1886 lead failed on review, while the Meise sheet labelled 1895 remained a candidate."
+      ]
+    ],
+    "next": "Ask a specialist to confirm the identification and read the written date, and check duplicate sheets and the collector's notebooks.",
+    "sources": [
+      [
+        "Meise Botanic Garden specimen in GBIF",
+        "https://www.gbif.org/occurrence/4876274778"
+      ],
+      [
+        "Belgian alien flora catalogue, table page 27",
+        "https://alienplantsbelgium.myspecies.info/sites/alienplantsbelgium.be/files/tabel_2.pdf#page=27"
+      ],
+      [
+        "FirstRecords database v4",
+        "https://zenodo.org/records/18759840"
+      ]
+    ],
+    "stats": [
+      [
+        "Names tested",
+        "50"
+      ],
+      [
+        "Earlier specimen records",
+        "64"
+      ],
+      [
+        "Catalogue first year",
+        "1911"
+      ]
+    ],
+    "title": "A Belgian riverbank plant and two handwritten labels",
+    "status": "Parked",
+    "intro": "Pressed plants often carry notes made long before the specimens reached a digital catalogue. Two labels on a sheet from a Belgian collection appear to place a plant called Alternanthera sessilis beside the Vesdre in September 1895.",
+    "result": "That could move the recorded date back by sixteen years. Both labels belong to one specimen, so they count as a single piece of evidence. Its identification and the meaning of the written date still need checking."
+  },
+  "GEO-02": {
+    "method": "Recorded regional earthquake waveforms were scaled down and inserted into real daytime and nighttime background noise at a small seismic network, preserving inter-station delays. A blind detector requiring agreement across stations had to find each arrival, while pre-event noise inserted the same way measured false triggers. Recovery rates were compared by date, using paired sign-flip tests with dates as the unit.",
+    "log": [
+      [
+        "19 Dec 2026",
+        "Ran a fresh 16-date confirmation in the eastern network. The 4–8 Hz night advantage after sham subtraction was 4.51 points, p = 0.0297."
+      ],
+      [
+        "20 Dec 2026",
+        "Tested Washington. The planned 4–8 Hz result was inconclusive, but the broader 2–8 Hz band gave +13.25 points."
+      ],
+      [
+        "20 Dec 2026",
+        "Fixed the 2–8 Hz band before testing fresh Washington dates. Night recovery averaged 17.01 percentage points higher. Night won on 14 of 15 dates (p = 0.00220)."
+      ]
+    ],
+    "next": "Repeat with new source earthquakes on a different network, adding instrument response and a full locator.",
+    "sources": [
+      [
+        "USGS event page, 2023 template earthquake",
+        "https://earthquake.usgs.gov/earthquakes/eventpage/us6000jlqv"
+      ],
+      [
+        "USGS event page, 2024 New Jersey aftershock template",
+        "https://earthquake.usgs.gov/earthquakes/eventpage/us7000mab9"
+      ]
+    ],
+    "stats": [
+      [
+        "Washington night advantage",
+        "+17.01 pts"
+      ],
+      [
+        "Dates favouring night",
+        "14 of 15"
+      ],
+      [
+        "Sign-flip p",
+        "0.00220"
+      ]
+    ],
+    "title": "Are small earthquakes harder to hear during the day?",
+    "status": "Ready",
+    "intro": "I replayed the same earthquake recordings against daytime and nighttime background noise. The detector had to find the signals without knowing when they arrived. This let me change the noise while keeping the earthquake itself the same.",
+    "result": "On 14 of 15 fresh Washington dates the detector heard more of the faint signals at night. In Utah, just seven of fourteen dates favoured night. The effect varies by network, and this experiment can’t count how many real earthquakes went unreported."
+  },
+  "GEO-03": {
+    "method": "Two-hourly USGS records of air pressure and depth to groundwater were joined at common timestamps and differenced. Water-level change was regressed on pressure change expressed as water head, giving a barometric response slope for each well. Circular day shifts of the pressure series served as controls. Slopes from January and March 2025 were then compared with independent construction and aquifer records.",
+    "log": [
+      [
+        "Dec 2026",
+        "Fitted January slopes of 0.468, 0.083 and 0.223 for three wells. March repeated the same order at 0.395, 0.075 and 0.302."
+      ],
+      [
+        "18 Dec 2026",
+        "Retrieved USGS site inventory records. The two wells coded confined sit in different aquifer units, yet their slopes differ more than fivefold."
+      ]
+    ],
+    "next": "Obtain pumping records and sensor correction settings for each well before attributing any slope to geology.",
+    "sources": [
+      [
+        "USGS groundwater site inventory manual, barometric efficiency",
+        "https://md.water.usgs.gov/groundwater/gwspecial/GWSI_4.9_Manual.pdf#page=149"
+      ]
+    ],
+    "stats": [
+      [
+        "January slope, confined well A",
+        "0.468"
+      ],
+      [
+        "January slope, confined well B",
+        "0.083"
+      ],
+      [
+        "Wells with inventory records",
+        "6"
+      ]
+    ],
+    "title": "What a well can tell us about hidden rock",
+    "status": "Ready",
+    "intro": "When the weight of the air changes, the water level in a well can move too. I compared pressure readings with water levels and checked the results against drilling logs that describe the rocks underground.",
+    "result": "Two wells both classified as confined responded very differently. The logs show different rock layers, but pumping and sensor settings could also affect the readings. The response alone cannot tell us which layer lies beneath a site."
+  },
+  "BIO-06": {
+    "method": "Flowering and picking dates for early apples from German Weather Service phenology observers were matched with nearby daily weather stations for 2001–2024. A freeze meant an air minimum at or below −2 °C within 14 days of first flowering. Timing differences were estimated with site indicators, and an adjusted model controlled for site, year and bloom date, with year-clustered errors.",
+    "log": [
+      [
+        "Dec 2026",
+        "Ran the initial 48-site sample. Exposed years flowered 8.97 days earlier and bloom to picking was 8.29 days longer."
+      ],
+      [
+        "18 Dec 2026",
+        "Repeated on 90 separate sites. Flowering came 9.34 days earlier, picking 2.60 days earlier, and the adjusted picking difference was −0.05 days."
+      ]
+    ],
+    "next": "Check measured yield or flower damage before inferring crop loss from freeze exposure.",
+    "sources": [
+      [
+        "DWD fruit phenology observations",
+        "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/fruit/historical/"
+      ],
+      [
+        "DWD daily climate observations",
+        "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/"
+      ]
+    ],
+    "stats": [
+      [
+        "Freeze windows, second sample",
+        "169"
+      ],
+      [
+        "Earlier flowering",
+        "9.34 days"
+      ],
+      [
+        "Adjusted picking change",
+        "−0.05 days"
+      ]
+    ],
+    "title": "What happens to apples after a false spring?",
+    "status": "Ready",
+    "intro": "Warm weather can bring apple blossom out early, leaving it exposed when frost returns. I paired flowering and picking dates in Germany with local weather records. Across 2,451 combinations of site and year, I found 236 cases of freezing conditions after flowering.",
+    "result": "The interval from blossom to picking was often longer in those cases. Much of the difference came from flowers opening earlier. A longer season on the calendar doesn’t necessarily mean frost slowed the fruit’s development."
+  },
+  "BIO-07": {
+    "method": "A California study area was divided into 174 grid cells of about 10 km and scored with USGS stream-sediment chemistry. Cells with high nickel, chromium and magnesium relative to calcium were paired with nearby low cells. GBIF counts of leather oak, normalised by all vascular plant records, were compared within pairs, and coast live oak served as a control species.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "Compared 11 high and low cell pairs. Leather oak share was higher in three, lower in three and tied in five, p = 0.656."
+      ],
+      [
+        "18 Dec 2026",
+        "Masked cells touching mapped ultramafic units. Nine high cells already intersected them, and the remaining unmapped high cell had no leather oak record."
+      ]
+    ],
+    "next": "Parked. A fair retry needs more independent cells, elevation matching and a broader set of serpentine-tolerant species.",
+    "sources": [
+      [
+        "USGS National Geochemical Survey",
+        "https://mrdata.usgs.gov/geochem/"
+      ],
+      [
+        "GBIF occurrence portal",
+        "https://www.gbif.org/"
+      ]
+    ],
+    "stats": [
+      [
+        "Cells screened",
+        "174"
+      ],
+      [
+        "Pairs favouring leather oak",
+        "3 of 11"
+      ],
+      [
+        "Sign permutation p",
+        "0.656"
+      ]
+    ],
+    "title": "Can an oak tell us what lies underground?",
+    "status": "Parked",
+    "intro": "Some plants tolerate soils rich in metals that other plants avoid. I compared California records of leather oak with the chemistry of stream sediments, pairing areas rich in nickel and chromium with nearby areas where levels were lower.",
+    "result": "Leather oak made up a larger share of plant observations in only three of eleven pairs. Most chemically unusual areas already overlapped known geology. I found no convincing example where the oak revealed a hidden patch of rock."
+  },
+  "ART-06": {
+    "method": "Museum open-data records were screened for cross-collection pairs by matching normalized artist surnames, then candidate photographs were compared visually against plates from illustrated sale catalogues. The 1941 Harding pair served as a known control because the museum provenance already names both lots. A larger control used two independent scans of the same 1907 sale catalogue, matching image crops above a fixed similarity threshold to measure how much scanning differences alone affect retrieval.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "Screened 5,278 usable painting records from Washington, Chicago and Cleveland. Only already documented pairs survived the simple rule."
+      ],
+      [
+        "19 Dec 2026",
+        "Checked the illustrated 1941 Harding catalogue plates against the Raleigh portrait. The museum provenance confirmed lots 57 and 58 as companions."
+      ],
+      [
+        "20 Dec 2026",
+        "Matched two scans of the December 1907 Rikoff sale and added 180 Washington photographs. Both Harding companions ranked first and no new pair met the threshold."
+      ]
+    ],
+    "next": "Test the method on photographs from museums with documented purchases at the same sales, where a genuine unrecorded match could appear.",
+    "sources": [
+      [
+        "North Carolina Museum of Art, Portrait of a Man",
+        "https://collection.ncartmuseum.org/objects/20/portrait-of-a-man"
+      ],
+      [
+        "Parke-Bernet Harding sale catalogue, 1 March 1941",
+        "https://archive.org/details/importantartprop00park/page/n41/mode/2up"
+      ],
+      [
+        "National Gallery of Art open data",
+        "https://github.com/NationalGalleryOfArt/opendata"
+      ]
+    ],
+    "stats": [
+      [
+        "Records screened",
+        "5,278"
+      ],
+      [
+        "Scan control matches",
+        "61 of 64"
+      ],
+      [
+        "New pairs found",
+        "0"
+      ]
+    ],
+    "title": "Finding the other half of a portrait pair",
+    "status": "Ready",
+    "intro": "A seated woman in Chicago once hung with a portrait of a man. The two appeared side by side in a 1941 auction catalogue. Could a small black-and-white photograph identify the man’s portrait in a modern collection?",
+    "result": "The carved chair, gloves and folds in his coat all matched a painting in Raleigh. The North Carolina museum’s own ownership history confirmed the pair as lots 57 and 58. That gave me a way to test the image search against a relationship the museums already knew."
+  },
+  "HIS-01": {
+    "method": "Text extracted from 409 Katabase autograph-sale catalogues was searched for major French writers appearing as signers or recipients inside entries filed under another author or none. Hits were deduplicated across catalogues and checked against published scholarship. Dating evidence came from an annotated index of La Presse, which attributes signed theatre columns to individual critics, and from the Société Théophile Gautier chronology of the shared assignment.",
+    "log": [
+      [
+        "19 Dec 2026",
+        "Scanned 82,902 catalogue entries and found a single undated request co-signed by Gautier and Nerval with no author field in the XML."
+      ],
+      [
+        "19 Dec 2026",
+        "Located a joint Palais-Royal review dated 13 November 1837 in the annotated La Presse index, narrowing the first search window to July to November 1837."
+      ],
+      [
+        "20 Dec 2026",
+        "Reviewed six paired descriptions. A second catalogue shows Gautier asking for first-night tickets while Nerval supplies shorter pieces."
+      ]
+    ],
+    "next": "Check both edited correspondences and the Palais-Royal entry register before making any claim of novelty or fixing a date.",
+    "sources": [
+      [
+        "Annotated index of La Presse, PDF p. 114",
+        "https://ufdcimages.uflib.ufl.edu/AA/00/03/71/62/00001/lapresseannotate00poul.pdf#page=114"
+      ],
+      [
+        "Laplace-Claverie, Nerval et Gautier, frères de théâtre",
+        "https://hal-univ-pau.archives-ouvertes.fr/hal-02322270/file/articleBSTGNervalGautier.pdf"
+      ]
+    ],
+    "stats": [
+      [
+        "Entries searched",
+        "82,902"
+      ],
+      [
+        "Catalogues",
+        "409"
+      ],
+      [
+        "Paired descriptions",
+        "6"
+      ]
+    ],
+    "review": "German manuscript archives",
+    "title": "Letters hidden under somebody else’s name",
+    "status": "Waiting",
+    "intro": "An auction catalogue might list a famous writer only in a description of somebody else’s papers. I searched the text of more than 82,000 entries and found an undated request signed by Théophile Gautier and Gérard de Nerval. They wanted both names on a theatre’s admission register.",
+    "result": "A newspaper index credits both men with a review of that very theatre on 13 November 1837. That gives me a place to start looking in the theatre records. I still need to check the published correspondence before saying how unusual the letter is.",
+    "checkpoint": "19 Dec 2026"
+  },
+  "ART-07": {
+    "method": "The 1924 Severance collection catalogue was compared field by field with the current Cleveland Museum of Art open-access API record for the same accession. Blade proportion was then estimated from museum photographs by measuring pixel positions of the top, guard base and tip. These are projected ratios without a physical scale, so they test consistency between the two recorded lengths rather than giving a measurement.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "Compared catalogue E115 with accession 1923.1069. The 1924 blade length of 27¾ inches reappears as today's overall length."
+      ],
+      [
+        "19 Dec 2026",
+        "Measured three museum photographs. The blade fills about 82% of 1923.1069 and 80% of 1923.1070, and a 10-pixel guard shift cannot reconcile the figures."
+      ]
+    ],
+    "next": "Await the museum's own measurements, which could show whether a number was copied or the object changed.",
+    "sources": [
+      [
+        "Cleveland Museum of Art, 1923.1069",
+        "https://www.clevelandart.org/art/1923.1069"
+      ],
+      [
+        "Severance collection catalogue 1924, p. 136",
+        "https://archive.org/details/SeveranceCollection1924/page/n203/mode/1up"
+      ]
+    ],
+    "stats": [
+      [
+        "Recorded length",
+        "27¾ in"
+      ],
+      [
+        "Blade share in photo",
+        "82%"
+      ]
+    ],
+    "review": "Cleveland Museum of Art",
+    "title": "How long is a child’s sword?",
+    "status": "Waiting",
+    "intro": "A Cleveland museum record gives a French sword’s full length as 27¾ inches. A 1924 catalogue gives exactly the same figure for the blade alone. Where did the handle go?",
+    "result": "In the photograph, the blade takes up about 82% of the sword. If the modern figure is right, that would make the blade roughly 23 inches long. The museum’s own measurements could help distinguish a copied number from a change to the object or its identification.",
+    "checkpoint": "18 Dec 2026"
+  },
+  "ART-04": {
+    "method": "Getty Provenance Index sale records were matched to Metropolitan Museum objects by subject, support and dimensions converted from Paris pouces. The candidate lot was then checked against the annotated library copy, reading the marginal price and name and comparing them with Getty buyer and seller fields for neighbouring lots. A later 1801 sale entry was tested as an intermediate step using width, height and descriptive details.",
+    "log": [
+      [
+        "17 Dec 2026",
+        "Matched 1789 lot 39 to Met 91.26.4. The sale gives about 46.0 × 65.0 cm against the museum's 46.4 × 64.5 cm."
+      ],
+      [
+        "Dec 2026",
+        "Read the INHA annotated copy. The margin gives 801 livres and Lenglier, who also appears in the qualified seller field."
+      ],
+      [
+        "19 Dec 2026",
+        "Checked the 1801 Robit sale lot 114, catalogued as School of Rubens. Width agrees, but it is one pouce taller and omits the distinguishing details."
+      ]
+    ],
+    "next": "Seek the sale minutes or another annotated copy, and search later inventories under both spellings of the name.",
+    "sources": [
+      [
+        "Metropolitan Museum of Art, Susanna and the Elders",
+        "https://www.metmuseum.org/art/collection/search/437543"
+      ],
+      [
+        "INHA digitized 1789 sale catalogue",
+        "https://bibliotheque-numerique.inha.fr/viewer/69357/"
+      ],
+      [
+        "Getty Provenance Index record for lot 39",
+        "https://data.getty.edu/provenance/8e4448c3-b814-3802-947a-00eb567373b8"
+      ]
+    ],
+    "stats": [
+      [
+        "Marginal price",
+        "801 livres"
+      ],
+      [
+        "Width in 1789 and 1801",
+        "24 pouces"
+      ]
+    ],
+    "review": "INHA library",
+    "title": "Who bought Susanna and the Elders?",
+    "status": "Waiting",
+    "intro": "Beside a painting attributed to Rubens in a 1789 Paris catalogue, someone wrote a price of 801 livres and the name Lenglier. That name also appears on the selling side. The auction records leave open the possibility that the painting stayed with its owner.",
+    "result": "A similar wooden panel appeared in 1801 under the heading School of Rubens. The width agrees, but the height differs and the later description leaves out the fountain and vases. I need an ownership record that connects the two.",
+    "checkpoint": "19 Dec 2026"
+  },
+  "ART-01": {
+    "method": "Buyer annotations in the annotated 1790 Marin catalogue were read lot by lot and compared with Getty's normalized buyer fields, using neighbouring lots as handwriting controls. Candidate buyers were separated by occupation, address and dates across sale catalogues and printed book-trade listings. The Bibliographie de la France weekly sale notices were searched to test whether the diplomat and the picture dealer shared an address.",
+    "log": [
+      [
+        "17 Dec 2026",
+        "Verified the printed entry for lot 426 and its buyer annotation against Getty. The NGA panel measures 77 × 99 cm against about 78.5 × 97.5 cm for the lot."
+      ],
+      [
+        "19 Dec 2026",
+        "Found catalogue no. 6518 in the Bibliographie de la France of 18 December 1830. It places a former diplomat at 10 rue Saint-Louis au Marais."
+      ],
+      [
+        "19 Dec 2026",
+        "Compared that address with the dealer's recorded trade addresses for 1805 to 1830. None matched, so the identification stays unproven."
+      ]
+    ],
+    "next": "Check the 1830 estate records for that address before linking the dealer to the diplomat or the painting.",
+    "sources": [
+      [
+        "Annotated Marin sale catalogue, INHA",
+        "https://bibliotheque-numerique.inha.fr/collection/item/19884"
+      ],
+      [
+        "National Gallery of Art, Mary Magdalene Comforted by an Angel",
+        "https://www.nga.gov/artworks/206777-mary-magdalene-comforted-angel"
+      ],
+      [
+        "Bibliographie de la France, 18 December 1830",
+        "https://archive.org/details/bibliographie-nationale-francaise-livres_1830-12-18_19_51"
+      ]
+    ],
+    "stats": [
+      [
+        "Lots with this buyer",
+        "426 and 543"
+      ],
+      [
+        "Book sale catalogue",
+        "no. 6518"
+      ]
+    ],
+    "review": "RKD",
+    "title": "Tracing a Vignon painting through Paris auctions",
+    "status": "Waiting",
+    "intro": "An old catalogue describes a painting of Mary Magdalene and an angel in the desert. A later entry fits the subject and dimensions, but the artist’s first name differs. I’ve been following the names scribbled beside the auction lots to see who might have owned it next.",
+    "result": "A book sale in 1830 places a diplomat called Caillard at a promising Paris address. I still cannot show that he was the picture dealer in the records. An inventory of his possessions might tell us whether the painting ever reached that house.",
+    "checkpoint": "18 Dec 2026"
+  },
+  "ARC-02": {
+    "method": "Known mound centres were hidden at random offsets inside terrain tiles, and local relief peaks were ranked with peak suppression so each pick could be scored as a hit within 15 m. Each Dutch mound tile was paired with a nearby background tile free of protected polygons, with thresholds fixed in advance. A separate English test used scheduled barrows in 1 m elevation data to compare a radial detector with simple Gaussian relief.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "Ran 20 Dutch mound and background pairs. Top-five recovery was 17 of 20 against a permutation mean of 3.3, but background tiles alerted almost as often."
+      ],
+      [
+        "Dec 2026",
+        "Tested 48 English barrow tiles. The radial detector found 34 within five picks and simple relief found 33."
+      ],
+      [
+        "19 Dec 2026",
+        "Reduced review to three peaks per tile. All 17 targets stayed while background picks fell from 100 to 60."
+      ]
+    ],
+    "next": "Test the three-peak rule on fresh tiles before considering any wider survey.",
+    "sources": [
+      [
+        "Archaeoscape benchmark repository",
+        "https://github.com/archaeoscape-ai/archaeoscape"
+      ],
+      [
+        "Environment Agency 1 m LiDAR terrain model",
+        "https://www.data.gov.uk/dataset/01b3ee39-da3f-47b6-83da-dc98e73a461f/lidar-composite-digital-terrain-model-dtm-1m"
+      ]
+    ],
+    "stats": [
+      [
+        "Dutch targets recovered",
+        "17 of 20"
+      ],
+      [
+        "English barrows found",
+        "34 of 48"
+      ],
+      [
+        "Background picks",
+        "60"
+      ]
+    ],
+    "title": "Picking burial mounds out of a landscape",
+    "status": "Parked",
+    "intro": "I hid the centres of known Dutch burial mounds and asked a computer to pick the most promising bumps in each patch of terrain. Looking at just three peaks in each patch recovered 17 of the 20 known targets.",
+    "result": "The method also saw plenty of bumps in nearby areas with no registered mound. Even a strict height rule flagged nine of 20 comparison areas. It’s useful for narrowing a search around a known site, but a poor reason to declare a new one."
+  },
+  "FAM-01": {
+    "method": "The test asks whether archival indexes alone can carry a single person from a rank to a unit and a campaign. A national naturalisation inventory supplied the dated rank, and officer indexes from the French army historical service were checked for matching service files. A second route through Saint Helena medal applications was assessed, since those require proof of service in the period ending in 1815.",
+    "log": [
+      [
+        "17 Dec 2026",
+        "Confirmed a naturalisation application opened on 4 January 1826 that names the rank of sergeant-major. No unit or enlistment date appears in the inventory."
+      ],
+      [
+        "17 Dec 2026",
+        "Checked the officer index and ruled out two surname matches born decades earlier as different men."
+      ]
+    ],
+    "next": "Request the full naturalisation dossier and confirm the remaining family details with relatives before following any regiment.",
+    "sources": [
+      [
+        "Archives nationales naturalisation dossiers",
+        "https://www.archives-nationales.culture.gouv.fr/dossiers-de-demande-de-naturalisation"
+      ]
+    ],
+    "stats": [
+      [
+        "Rank recorded",
+        "1826"
+      ],
+      [
+        "Surname matches excluded",
+        "2"
+      ]
+    ],
+    "title": "Can a service record place someone at a battle?",
+    "status": "Blocked",
+    "intro": "A military title in a family record got me wondering how far a single document could take me. To place someone at a particular battle, I would need to follow their service through a regiment, a posting and a date.",
+    "result": "An archive inventory confirms a rank in 1826. It leaves the earlier years open. I’m looking for a record that names the unit before trying to connect that person to a campaign."
+  },
+  "ART-02": {
+    "method": "Getty Provenance Index rows for the 1790 Marin sale were reconciled against the printed numbers in a scanned annotated copy. Subdivided index rows were collapsed under their printed lot and genuine bis entries kept separate. Omitted entries were identified visually opening by opening, and raw prices, buyer readings and qualified alternatives were preserved in a searchable offline register with linked page images.",
+    "log": [
+      [
+        "Dec 2026",
+        "Mapped 744 Getty rows to 677 printed entries, with 52 entries carrying more than one index row."
+      ],
+      [
+        "Dec 2026",
+        "Visually identified 98 printed entries missing from the index, including 26 print lots, giving a provisional total of 775."
+      ],
+      [
+        "Dec 2026",
+        "Traced five objects from the sale to museum collections and added the matches to the register."
+      ]
+    ],
+    "next": "Count the original pages independently by hand to confirm the provisional total and catch further misnumbering.",
+    "sources": [
+      [
+        "Annotated Marin sale catalogue, INHA",
+        "https://bibliotheque-numerique.inha.fr/collection/item/19884"
+      ],
+      [
+        "Getty Provenance Index sale description",
+        "https://piprod.getty.edu/starweb/pi/servlet.starweb?path=pi%2Fpi.link5.web&search2=4552"
+      ]
+    ],
+    "stats": [
+      [
+        "Mapped entries",
+        "677"
+      ],
+      [
+        "Provisional total",
+        "775"
+      ],
+      [
+        "Museum objects",
+        "5"
+      ]
+    ],
+    "title": "Rebuilding the Marin collection",
+    "status": "Ready",
+    "intro": "What would an art collection look like if we could put it back together after an auction? I’ve been turning an old Paris sale catalogue into a searchable collection, keeping its printed numbers and the handwritten clues beside them.",
+    "result": "I matched 677 printed entries to indexed records and traced five objects to museums. Some database entries describe parts of a single lot. Counting the original pages independently should tell us how close the reconstruction is to complete."
+  },
+  "ART-03": {
+    "method": "Two ownership chains were audited by comparing the printed sale entries with surviving versions of each composition. Iconographic details, support and dimensions in centimetres were weighed against rival versions and earlier sales. Notes from Getty on consignors were used to correct the attribution of the sale, and published monographs were checked for whether the auction record was already known.",
+    "log": [
+      [
+        "17 Dec 2026",
+        "Audited the 1757 Jordaens lot. The skull and dimensions fit the Louvre canvas within about 1%, but an Amsterdam sale of 1783 is a serious rival."
+      ],
+      [
+        "17 Dec 2026",
+        "Found the 1757 sale already listed in a 1906 monograph and corrected the consignors to dealers rather than the named collection."
+      ],
+      [
+        "17 Dec 2026",
+        "Verified the printed Vignon entry against the annotated page, leaving the panel's identity open."
+      ]
+    ],
+    "next": "Read the Louvre catalogue entry, published on CD-ROM pages 990 to 991, and the Vignon catalogue raisonné entry no. 125.",
+    "sources": [
+      [
+        "National Gallery of Art, Mary Magdalene Comforted by an Angel",
+        "https://www.nga.gov/artworks/206777-mary-magdalene-comforted-angel"
+      ],
+      [
+        "Annotated Marin sale catalogue, INHA",
+        "https://bibliotheque-numerique.inha.fr/collection/item/19884"
+      ]
+    ],
+    "stats": [
+      [
+        "Lot vs Louvre size",
+        "111 × 146 cm"
+      ],
+      [
+        "Rival versions checked",
+        "4"
+      ]
+    ],
+    "title": "Following Jordaens and Vignon through old catalogues",
+    "status": "Blocked",
+    "intro": "A painting can change hands, change titles and even acquire a different artist’s name. I’m following two ownership histories by comparing auction descriptions, dimensions and the notes left by people in the sale room.",
+    "result": "The next relevant material is available for consultation at the library. Neither chain of ownership is complete, and a description of a familiar biblical scene could fit several different paintings."
+  },
+  "ART-05": {
+    "method": "Public records for impressions of the same Saturn chiaroscuro woodcut were compared across five museum collections, recording catalogued cutter, designer, publisher, state, date and block or tone count side by side. The comparison separated attribution history, which reflects the move from older catalogue traditions to modern scholarship, from technical descriptions, where block counts and tone counts may describe different things.",
+    "log": [
+      [
+        "17 Dec 2026",
+        "Tabulated seven records from the Met, the National Gallery of Art, the Albertina and Weimar. Attributions split between two traditions."
+      ],
+      [
+        "17 Dec 2026",
+        "Compared technical descriptions. One museum counts three blocks while another describes four tones, which bare paper or impression differences could explain."
+      ]
+    ],
+    "next": "Compare the printing layers in surviving impressions directly before suggesting any catalogue correction.",
+    "sources": [
+      [
+        "Metropolitan Museum of Art, Saturn",
+        "https://www.metmuseum.org/art/collection/search/359890"
+      ],
+      [
+        "National Gallery of Art, Saturn",
+        "https://www.nga.gov/artworks/61108-saturn"
+      ],
+      [
+        "Albertina, Saturn",
+        "https://sammlungenonline.albertina.at/de/objects/330418/saturn"
+      ]
+    ],
+    "stats": [
+      [
+        "Records compared",
+        "7"
+      ],
+      [
+        "Collections",
+        "5"
+      ],
+      [
+        "Blocks vs tones",
+        "3 vs 4"
+      ]
+    ],
+    "title": "How many blocks made this print of Saturn?",
+    "status": "Blocked",
+    "intro": "A printmaker can build a picture in layers by pressing several inked wooden blocks onto paper. Museum descriptions of the same Saturn composition seemed to disagree about how it was made and who made it.",
+    "result": "One catalogue counts three blocks. Another describes four shades of grey. Bare paper can contribute a tone, and impressions can differ. Comparing the actual layers in surviving prints would be more revealing than comparing the numbers alone."
+  },
+  "ARC-01": {
+    "method": "Airborne laser terrain data was processed into local relief and a two-direction texture score for each field, and the highest-ranked fields were checked against historical map sheets, aerial photographs from 1950 to 1965 and current imagery. A documented Late Roman occupation area served as a positive control to test whether the method could recover a known site in developed ground.",
+    "log": [
+      [
+        "Dec 2026",
+        "Ranked 488 fields. All seven in the combined top five intersected mapped drainage and valley sides."
+      ],
+      [
+        "Dec 2026",
+        "Tested the known Late Roman area. No coherent surface pattern could be separated from roads, development and fill."
+      ]
+    ],
+    "next": "Parked until a registered excavation plan provides an independent reference for the terrain patterns.",
+    "sources": [
+      [
+        "IGN LiDAR HD terrain model",
+        "https://www.data.gouv.fr/datasets/mnt-lidar-hd"
+      ],
+      [
+        "Excavation report on Persée",
+        "https://www.persee.fr/doc/arcme_0153-9337_1981_num_11_1_1070"
+      ]
+    ],
+    "stats": [
+      [
+        "Fields compared",
+        "488"
+      ],
+      [
+        "Top fields on drainage",
+        "7 of 7"
+      ]
+    ],
+    "title": "Old settlements in the fields of the Genevois",
+    "status": "Parked",
+    "intro": "Laser surveys can reveal shallow ditches and banks that are difficult to see from the ground. I compared patterns across 488 fields with historical maps and aerial photographs to look for traces of past settlement.",
+    "result": "All seven leading patterns followed drainage or valley sides. Even a known Late Roman site was hard to pick out in the terrain. That makes this a poor way to choose new sites without a second source of evidence."
+  },
+  "ARC-03": {
+    "method": "Gazetteer entries for deserted villages were taken from cleaned open data and paired with 1 km windows of 1 m elevation data. Broad relief was removed and each window split into 25 cells, ranking the centre by local variation and by a two-direction score meant to favour crossing earthworks over parallel furrows. Scores were fixed on three development villages before a random held-out test.",
+    "log": [
+      [
+        "Dec 2026",
+        "Counted 2,222 gazetteer rows, of which 70 are marked doubtful, as candidates for reassessment."
+      ],
+      [
+        "Dec 2026",
+        "Tested eight held-out scheduled villages. The centre ranked in the top five cells for 3 with relief and 4 with the second score, against 20% by chance."
+      ],
+      [
+        "Dec 2026",
+        "Assessed whether Irish wreck records could be joined to seabed survey data for a smaller archival study."
+      ]
+    ],
+    "next": "Require independent map or archaeological evidence and compare candidates with ordinary farmland before reassessing any site.",
+    "sources": [
+      [
+        "Beresford deserted medieval villages gazetteer",
+        "https://dmv.hull.ac.uk/"
+      ],
+      [
+        "Cleaned lost villages dataset",
+        "https://github.com/Tristan-Hotham/lost-villages"
+      ],
+      [
+        "Historic England report on Wharram Percy",
+        "https://historicengland.org.uk/research/results/reports/94-2004"
+      ]
+    ],
+    "stats": [
+      [
+        "Gazetteer rows",
+        "2,222"
+      ],
+      [
+        "Marked doubtful",
+        "70"
+      ],
+      [
+        "Held-out top five",
+        "4 of 8"
+      ]
+    ],
+    "title": "Did a medieval village stand here?",
+    "status": "Parked",
+    "intro": "Older lists of deserted English villages include places whose histories are disputed. I compared those records with modern laser surveys, looking for low banks, hollow paths and other traces that might survive after buildings disappeared.",
+    "result": "I tested the approach on eight additional known villages. A promising pattern still needs comparison with ordinary farmland, where recent work can leave similar shapes. A separate search in Irish maritime records also showed how much depends on surviving place descriptions."
+  },
+  "ARC-04": {
+    "method": "Hoards with terminal coin intervals no wider than ten years were linked to half-degree grid cells of a summer drought reconstruction averaged by decade. Decade labels were shuffled 1,999 times within country and century blocks to absorb country-wide shocks. Robustness tests restricted the data to exact terminal years, kept one hoard per cell and decade, and used the latest possible date.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "Ran the main test on 5,254 hoards. A small drier signal appeared with a lower-tail p of .031."
+      ],
+      [
+        "18 Dec 2026",
+        "Restricted to 832 exactly dated hoards and to 3,224 deduplicated records. The signal disappeared with p values of .501 and .727."
+      ]
+    ],
+    "next": "Parked. The causal idea needs independent deposition dating and regional conflict controls before any retest.",
+    "sources": [
+      [
+        "Coin Hoards of the Roman Empire database",
+        "https://chre.ashmus.ox.ac.uk/search/"
+      ],
+      [
+        "Old World Drought Atlas, NOAA",
+        "https://www.ncei.noaa.gov/access/paleo-search/study/19419"
+      ],
+      [
+        "Cook et al. 2015, Science Advances",
+        "https://doi.org/10.1126/sciadv.1500561"
+      ]
+    ],
+    "stats": [
+      [
+        "Hoards tested",
+        "5,254"
+      ],
+      [
+        "Shuffles",
+        "1,999"
+      ],
+      [
+        "Exact-year p value",
+        ".501"
+      ]
+    ],
+    "title": "Did drought change where people hid coins?",
+    "status": "Parked",
+    "intro": "A buried collection of coins may reflect a time when someone wanted to keep money safe. I compared the dates of 5,254 hoards with reconstructions of past droughts to see whether dry years left a pattern in where people buried them.",
+    "result": "A small apparent connection vanished when I required more precise dates or stopped nearby records from counting repeatedly. Even the newest coin only tells us the earliest possible burial date. The owner might have kept it for years."
+  },
+  "SEA-08": {
+    "method": "I read the March 2017 Oxford Roman Economy Project shipwreck workbook directly with openpyxl and joined its Shipwrecks and Amphorae sheets on wreck ID. Rows where cargo flags disagreed with descriptive comments were shortlisted, then compared with the online Oxford entries, excavation reports and Parker's 1992 catalogue. Keyword hits were reviewed by hand because a single match can describe lamps, isolated finds or doubtful sites. No workbook values were changed.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "Traced the only two failed amphora links to two shifted rows. Reading the displaced column as the wreck ID linked 887 of 887 amphora records."
+      ],
+      [
+        "19 Dec 2026",
+        "Found 21 false-flag wrecks with amphora entries, 10 with empty detail fields, and shortlisted five cases including the Ventotene numbering offset."
+      ],
+      [
+        "20 Dec 2026",
+        "Compared further flags against Parker's catalogue. Le Scole A, described there as a cargo of cylindrical amphorae, became the strongest new question."
+      ],
+      [
+        "20 Dec 2026",
+        "Found the Marzamemi B marble flag set to false although the text records a prefabricated church cargo. The stone keyword scan produced 4 marble, 2 column, 3 sarcophagus and 14 block hits."
+      ],
+      [
+        "20 Dec 2026",
+        "Sent the cargo questions to Oxford in the existing thread about the shifted rows."
+      ]
+    ],
+    "next": "Wait for Oxford to clarify the rules for the amphora and marble fields. Preserve the original workbook.",
+    "sources": [
+      [
+        "OxREP Shipwrecks Database",
+        "https://oxrep.site.ox.ac.uk/shipwrecks-database"
+      ],
+      [
+        "Ventotene survey · page 32 and figure 8 (PDF)",
+        "https://assemblagejournal.wordpress.com/wp-content/uploads/2017/05/ritondale-final.pdf#page=7"
+      ],
+      [
+        "Parker, Ancient Shipwrecks of the Mediterranean and the Roman Provinces",
+        "https://www.ostia-antica.org/fulltext/parker/parker-1992.pdf"
+      ],
+      [
+        "Marzamemi B excavation report",
+        "https://doi.org/10.3764/aja.125.2.0283"
+      ]
+    ],
+    "stats": [
+      [
+        "Amphora records linked",
+        "887/887"
+      ],
+      [
+        "False-flag wrecks with amphora rows",
+        "21"
+      ],
+      [
+        "Open cargo questions",
+        "5"
+      ]
+    ],
+    "review": "Oxford Roman Economy Project",
+    "title": "What did the Roman ships carry?",
+    "status": "Waiting",
+    "intro": "An ancient ship can have two lives in a spreadsheet. One table describes the wreck, while another lists the clay jars found aboard. In Oxford’s shipwreck database, two apparently shifted rows were enough to break the connection. Realigning them in a test linked all 887 jar entries.",
+    "result": "A different puzzle turned up off Italy. The wreck called Ventotene 4 in the workbook appears as Ventotene 3 in a survey paper. The dimensions, glass fragments and unusual cylinders line up. I’m checking how the database records cargo before proposing any changes.",
+    "checkpoint": "20 Dec 2026"
+  },
+  "SEA-07": {
+    "method": "Encounter mentions in CLIWOC logbooks were matched to a log kept by the named ship within one day, then compared by position against date-shifted and random-name controls. Written weekdays tested each log's calendar coding. For the Sound Toll registers, I flagged entries whose neighbours shared a date while the middle entry did not, then read every flagged folio from the scans. Lloyd's Register volumes supplied tonnage, build year and master for candidate vessels.",
+    "log": [
+      [
+        "Dec 2026",
+        "Matched 453 named encounters across logbooks. 244 position pairs fell within 100 km, against at most 9 in the controls."
+      ],
+      [
+        "18–19 Dec 2026",
+        "Screened 200,796 Sound Toll neighbour cases. 39 alerts were read from the scans, and 16 entries appear to need a date correction."
+      ],
+      [
+        "20 Dec 2026",
+        "Read the 1789 and 1790 Lloyd's Registers and found Argo under H. Turner, Whitby 1774, 320 tons, trading Hull to Memel."
+      ],
+      [
+        "20 Dec 2026",
+        "Found H. Turner on Argo in the 1787 register at 400 tons, so the vessel was active before the 1788 passage. The tonnage gap is unresolved."
+      ]
+    ],
+    "next": "Look for dated Hull and Yarmouth port notices for Argo and Ann, and have a person check the 16 proposed toll-register dates against the scans.",
+    "sources": [
+      [
+        "Sound Toll Registers Online",
+        "https://www.soundtoll.nl/"
+      ],
+      [
+        "CLIWOC logbook database",
+        "https://www.historicalclimatology.com/cliwoc"
+      ],
+      [
+        "Lloyd's Register 1789",
+        "https://archive.org/details/HECROS1789"
+      ]
+    ],
+    "stats": [
+      [
+        "Encounter pairs within 100 km",
+        "244 of 453"
+      ],
+      [
+        "Pre-switch dates in log",
+        "254"
+      ],
+      [
+        "Proposed toll date corrections",
+        "16"
+      ]
+    ],
+    "review": "Sound Toll register team",
+    "title": "When two ships describe the same meeting",
+    "status": "Waiting",
+    "intro": "A captain who mentions another vessel gives us a chance to check two logbooks against each other. In one British log, the written weekdays suggested that 254 dates in the digital copy were eleven days early. Britain changed calendars halfway through the log.",
+    "result": "Moving the earlier dates forward brought one reported encounter much closer together on the map. A separate check of Danish toll registers produced 16 possible date corrections. Those still need human review, especially where a new day starts midway down a page.",
+    "checkpoint": "18 Dec 2026"
+  },
+  "SEA-06": {
+    "method": "I downloaded the Dutch Asiatic Shipping voyage export and compared departure, Cape arrival, Cape departure and final arrival in voyage order, skipping incomplete or invalid dates. Every reversal went into a review list. Flagged voyages were then searched in the Dutch National Archives index, which uses the same voyage numbers. This is an internal consistency test, so it cannot find every wrong date or say where an error first entered.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "Checked 7,813 voyages with at least two valid dates out of 8,194 records. 24 showed a reversal."
+      ],
+      [
+        "18 Dec 2026",
+        "Found National Archives index entries giving consistent alternatives for Haarlem, departing 1753 rather than 1763, and Elswoud, reaching the Cape in 1749 rather than 1649."
+      ],
+      [
+        "18 Dec 2026",
+        "Sent an inquiry about the two corrections and the remaining 22 rows."
+      ]
+    ],
+    "next": "Await a reply from the database maintainers before reviewing the other 22 reversed voyages.",
+    "sources": [
+      [
+        "Dutch Asiatic Shipping voyages",
+        "https://resources.huygens.knaw.nl/das/voyages?clear=1"
+      ],
+      [
+        "National Archives index entry for Haarlem",
+        "https://www.nationaalarchief.nl/onderzoeken/index/nt00444/d0ed768b-d7cd-486c-9552-354914495871"
+      ]
+    ],
+    "stats": [
+      [
+        "Voyages checked",
+        "7,813"
+      ],
+      [
+        "Date reversals",
+        "24"
+      ],
+      [
+        "Alternatives found",
+        "2"
+      ]
+    ],
+    "review": "Dutch voyage database team",
+    "title": "Voyages that seem to run backwards",
+    "status": "Waiting",
+    "intro": "A ship should leave port before it reaches its destination. I checked the order of dates in Dutch voyage records and found 24 journeys that broke that simple rule. A single mistyped digit can make an otherwise ordinary voyage look impossible.",
+    "result": "For two cases I found alternative dates that agree with the Dutch National Archives. The harder part is tracking the vessel itself. Several ships could share a name, and a number assigned to a voyage may change when the same hull sails again.",
+    "checkpoint": "18 Dec 2026"
+  },
+  "SEA-05": {
+    "method": "Two public USGS marine magnetic surveys were parsed into individual readings, one off the US Atlantic margin and one off Oceanside, California. Sampling spacing, towfish layback and sensor depth came from the survey metadata. I then queried NOAA wreck inventories and electronic chart layers inside each survey footprint expanded by 5 km. Distances were measured to both individual readings and connected track segments, so a known wreck could serve as a calibration crossing.",
+    "log": [
+      [
+        "Dec 2026",
+        "Parsed 24,697 Atlantic and 163,487 Oceanside readings. The nearest reliable San Diego inventory position lay 103.9 km from any Atlantic reading."
+      ],
+      [
+        "Dec 2026",
+        "Ran a reverse search over all 24 region and layer combinations and retrieved 1,870 chart features. The closest was 1,143 m from a track, and none came within 1 km."
+      ]
+    ],
+    "next": "Find a survey that passes over a documented iron wreck. Interpreting unknown anomalies is not justified until such a crossing shows what the instrument records.",
+    "sources": [
+      [
+        "USGS Atlantic margin magnetic survey 2014-011-FA",
+        "https://doi.org/10.5066/F7V69HHS"
+      ],
+      [
+        "USGS Oceanside magnetic survey 2017-686-FA",
+        "https://doi.org/10.5066/P9UELSBU"
+      ],
+      [
+        "NOAA wrecks and obstructions",
+        "https://nauticalcharts.noaa.gov/data/wrecks-and-obstructions.html"
+      ]
+    ],
+    "stats": [
+      [
+        "Magnetic readings parsed",
+        "188,184"
+      ],
+      [
+        "Chart features checked",
+        "1,870"
+      ],
+      [
+        "Closest feature to a track",
+        "1,143 m"
+      ]
+    ],
+    "title": "Can a magnetometer find a shipwreck?",
+    "status": "Parked",
+    "intro": "A large iron hull can leave a small disturbance in the Earth’s magnetic field. Before looking for unknown wrecks, I wanted to see how a known one appeared in readings taken by a survey vessel passing overhead.",
+    "result": "I compared the survey tracks with 1,870 chart and inventory features. None came within a kilometre of a measurement. The next useful survey would cross a documented wreck closely enough to show what the instrument can actually pick up."
+  },
+  "SEA-01": {
+    "method": "I reconstructed South Atlantic winds and currents from 14 December 1928 to 31 January 1929 and advanced a sailing ship or drifting hull in three-hour steps. Starting points were taken around the reported position east of Montevideo. Cases varied when the ship stopped sailing and how it drifted afterwards. Each case is a deterministic sensitivity run with no probability weight. Minimum great-circle distances to the Tristan da Cunha anchorage were compared for 20 to 22 January.",
+    "log": [
+      [
+        "Dec 2026",
+        "Ran 4,320 route cases. Some continued-sail scenarios approached Tristan around 21 January, but the closest immediate-drift run missed by about 790 nautical miles."
+      ],
+      [
+        "Dec 2026",
+        "Followed the possibility that the reported sighting was Ponape and sent an enquiry about the vessel's records in Åland."
+      ],
+      [
+        "17 Dec 2026",
+        "Checked the Danish National Archives box lists for the East Asiatic Company and identified letter copybooks and board minutes covering September 1929."
+      ]
+    ],
+    "next": "Await the deck log and company correspondence, and check what led the search to end before running further simulations.",
+    "sources": [
+      [
+        "Sea War Museum Jutland on the training ship København",
+        "https://www.seawarmuseum.dk/Ny-Viden--Artikler/Skoleskibet-K%C3%B8benhavn"
+      ]
+    ],
+    "stats": [
+      [
+        "Route cases",
+        "4,320"
+      ],
+      [
+        "Closest drift miss",
+        "790 nmi"
+      ]
+    ],
+    "review": "Danish and Åland archives",
+    "title": "What happened to the København?",
+    "status": "Waiting",
+    "intro": "The Danish training ship København disappeared on a voyage across the South Atlantic. A reported sighting near Tristan da Cunha offers a possible clue. I replayed 4,320 routes using historical winds and currents, varying when the ship might have stopped sailing.",
+    "result": "Some routes reached the area if the ship kept sailing for a while. The closest immediate-drift run was still about 790 nautical miles away on the key day. Another ship, Ponape, may explain the sighting. Its original log could matter more than another simulation.",
+    "checkpoint": "17 Dec 2026"
+  },
+  "OCE-07": {
+    "method": "I compared dates for the same records across the fish and station spreadsheets in the SEANOE archive, the EurOBIS export, the live OBIS service and GBIF. Records were matched on catalogue and occurrence identifiers rather than species or station names. The count refers to data rows, which cover 88 scientific names, rather than separate censuses or individual fish. Agreement between aggregators was treated cautiously because they may harvest one shared source.",
+    "log": [
+      [
+        "Dec 2026",
+        "Found 603 fish rows across 20 stations dated 15 March 2023 in the fish sheet and 15 March 2021 in the station sheet and EurOBIS export."
+      ],
+      [
+        "Dec 2026",
+        "Matched all 603 catalogue numbers to live OBIS records dated 2021. GBIF carries the same 603 occurrence IDs on the same date."
+      ],
+      [
+        "18 Dec 2026",
+        "Sent an inquiry asking the survey team to confirm the field year."
+      ]
+    ],
+    "next": "Await confirmation from the survey team. Only the original field records can settle which year is correct.",
+    "sources": [
+      [
+        "SEANOE Mayotte stationary visual census",
+        "https://doi.org/10.17882/99723"
+      ],
+      [
+        "OBIS dataset",
+        "https://obis.org/dataset/4cfad6f2-990c-4800-8863-633c7184f1e2"
+      ],
+      [
+        "GBIF dataset",
+        "https://www.gbif.org/dataset/6a4d0eb2-cbc8-4bd2-bd7f-9a3ea01ac707"
+      ]
+    ],
+    "stats": [
+      [
+        "Rows with conflicting year",
+        "603"
+      ],
+      [
+        "Stations affected",
+        "20"
+      ],
+      [
+        "Scientific names",
+        "88"
+      ]
+    ],
+    "review": "Mayotte survey curators",
+    "title": "Which year were the fish counted in Mayotte?",
+    "status": "Waiting",
+    "intro": "A fish census can tell us whether a reef community is changing, but only if we know when the survey happened. I found 603 entries where the dates pointed to different years, 2021 and 2023.",
+    "result": "Two large biodiversity databases both show 2021 for the same identifiers. They may share the same source, so agreement alone cannot settle it. I’m waiting for the survey team to confirm the field dates.",
+    "checkpoint": "18 Dec 2026"
+  },
+  "SEA-04": {
+    "method": "I compared the Geological Survey Ireland wreck inventory with the National Monuments Service wreck inventory and measured distances between records naming Feltria. Public INFOMAR bathymetry was then screened in fixed windows for positive relief, first around two known wrecks as controls and then around unnamed inventory entries. A terrain score rejecting rough seabed was tested as a filter. The scoring rules were fixed before the new windows were inspected.",
+    "log": [
+      [
+        "Dec 2026",
+        "Recovered HMS Vanguard and RMS Lusitania as controls, with feature centres 9 m and 6 m from their inventoried positions."
+      ],
+      [
+        "18 Dec 2026",
+        "Found that the two Feltria records lie 7.6 km apart, each matching a different survey footprint."
+      ],
+      [
+        "Dec 2026",
+        "Tested the terrain score on 15 usable windows covering 147.92 km². It cut the review list to one catalogued feature but lost three other catalogue matches, and no new wreck was identified."
+      ],
+      [
+        "18 Dec 2026",
+        "Sent both inquiries about the Feltria identification and magnetic profile data."
+      ]
+    ],
+    "next": "Await replies on which Feltria record is current and whether magnetic profiles cross either site.",
+    "sources": [
+      [
+        "INFOMAR shipwreck inventory",
+        "https://data.gov.ie/dataset/infomar-shipwrecks"
+      ],
+      [
+        "Wreck Inventory of Ireland",
+        "https://data.gov.ie/dataset/national-monuments-service-wreck-inventory-of-ireland"
+      ],
+      [
+        "INFOMAR magnetometer data",
+        "https://data.gov.ie/dataset/infomar-magnetometer"
+      ]
+    ],
+    "stats": [
+      [
+        "Distance between Feltria records",
+        "7.6 km"
+      ],
+      [
+        "Area screened",
+        "147.92 km²"
+      ],
+      [
+        "New wrecks confirmed",
+        "0"
+      ]
+    ],
+    "review": "Irish wreck inventory team",
+    "title": "Where did the Feltria sink?",
+    "status": "Waiting",
+    "intro": "Two Irish wreck inventories put the steamship Feltria 7.6 kilometres apart. That is a substantial search area for anyone trying to spot the outline of a hull on a map of the seabed.",
+    "result": "I compared the reported positions with the available terrain surveys. No shape gave a convincing new identification. A magnetic survey that passes close to a steel wreck could provide another way to distinguish it from natural seabed features.",
+    "checkpoint": "18 Dec 2026"
+  },
+  "OCE-04": {
+    "method": "I downloaded summarised detection files for Australian bass from the IMOS animal tracking archive and grouped sensor readings by tag and by the conversion rule used to turn raw values into degrees Celsius. Separately, tag IDs reported in the same hour by different receiver projects were counted to test for detections far apart. Thresholds on detection counts were applied afterwards to see whether distant conflicts survived.",
+    "log": [
+      [
+        "Dec 2026",
+        "Found that all 14,086 readings in the 2016–18 zero-intercept temperature subset exceed 45 degrees."
+      ],
+      [
+        "18 Dec 2026",
+        "Extended the audit to 320,777 summary rows from March 2008 to January 2019, covering 244 tag IDs. Four IDs produced 103 hours with detections over 500 km apart."
+      ],
+      [
+        "18 Dec 2026",
+        "Requiring five detections per row removed every distant conflict. Sent an inquiry about how the temperature values were recorded."
+      ]
+    ],
+    "next": "Await the reply on units and conversion rules before drawing any conclusion about river temperatures.",
+    "sources": [
+      [
+        "IMOS acoustic telemetry data",
+        "https://imos.org.au/acoustic-telemetry-data"
+      ],
+      [
+        "IMOS animal tracking QC report, 2015",
+        "https://imos.org.au/wp-content/uploads/2024/07/IMOS_Animal_Tracking_Database_QC_and_FDAA_Analysis_Report_Oct_2015.pdf"
+      ]
+    ],
+    "stats": [
+      [
+        "Readings above 45 degrees",
+        "14,086"
+      ],
+      [
+        "Summary rows audited",
+        "320,777"
+      ],
+      [
+        "Distant ID-hours",
+        "103"
+      ]
+    ],
+    "review": "IMOS data team",
+    "title": "Why are the fish tags reporting such high temperatures?",
+    "status": "Waiting",
+    "intro": "Tags attached to Australian bass send signals to listening stations along a river. Some records labelled as water temperature looked impossibly hot. I grouped readings by tag and by the rule used to turn a signal into degrees Celsius.",
+    "result": "In one group from 2016 to 2018, all 14,086 readings exceeded 45 degrees. A mismatch in units or conversion rules could explain the pattern. I’ve asked how the values were recorded before drawing conclusions about the river.",
+    "checkpoint": "18 Dec 2026"
+  },
+  "OCE-02": {
+    "method": "I verified the SO-ABBA archive checksum and scanned all 5,167,124 rows, then reconstructed the neighbourhood of each anomalous dive using entries from the same instrument model within two hours and two kilometres. Each dive was compared with the deepest valid cell in the masked GMRT grid nearby. GEBCO source codes showed whether deep cells came from soundings or interpolation. I then measured how far a position must move to reach water deep enough.",
+    "log": [
+      [
+        "17 Dec 2026",
+        "Traced an apparently deep nearby patch to a small hole in the GMRT high-resolution mask, filled by GEBCO interpolation rather than sonar."
+      ],
+      [
+        "Dec 2026",
+        "Found that the 2009 discrepancy spans six consecutive dives over about 100 minutes, which one systematic position error could explain."
+      ],
+      [
+        "Dec 2026",
+        "Estimated that a shift of up to 4.65 km would reach sufficiently deep mapped water."
+      ]
+    ],
+    "next": "Request the original position fixes and deployment IDs for the 2009 sequence before inferring a channel.",
+    "sources": [
+      [
+        "SO-ABBA seal dive archive",
+        "https://doi.org/10.5281/zenodo.19121676"
+      ],
+      [
+        "GMRT grid server",
+        "https://www.gmrt.org/services/gridserverinfo.php"
+      ],
+      [
+        "GEBCO type identifier grid",
+        "https://www.gebco.net/gebco-tid-grid"
+      ]
+    ],
+    "stats": [
+      [
+        "Rows scanned",
+        "5,167,124"
+      ],
+      [
+        "Dives below mapped depth",
+        "6"
+      ],
+      [
+        "Position shift needed",
+        "4.65 km"
+      ]
+    ],
+    "title": "Did a seal dive below the mapped seabed?",
+    "status": "Blocked",
+    "intro": "Six Antarctic seal dives appeared to go deeper than the ocean floor shown on a map. That can happen if the map misses a deep channel or if the animal’s recorded position is a little off.",
+    "result": "Moving the position by as much as 4.65 kilometres could explain the discrepancy. A diving seal can travel a long way between reliable location fixes, so I need better positions before using these dives to redraw the seabed."
+  },
+  "SEA-02": {
+    "method": "I confirmed the ship's identity in the 1857 Lloyd's Register and matched it to a Funchal port report of survivors arriving on 30 November. Three-hourly pressure from the NOAA 20th Century Reanalysis was then traced across the region before the reported loss. Hypothetical loss positions were projected onto modelled seabed depths and compared with catalogued multibeam coverage. The passenger manuscripts are the remaining independent timing source.",
+    "log": [
+      [
+        "Dec 2026",
+        "Matched the 1857 register entry, giving 1,337 tons, to the Funchal port report."
+      ],
+      [
+        "Dec 2026",
+        "Traced a reanalysis low of 994.1 hPa at 15 UTC on 28 November 1857, moving northeast toward Madeira."
+      ],
+      [
+        "Dec 2026",
+        "Projected ten hypothetical positions over modelled depths of 4.41–4.52 km. The one catalogued multibeam footprint missed all ten."
+      ],
+      [
+        "18 Dec 2026",
+        "The library arranged retrieval of two passenger manuscripts, which have not yet been read."
+      ]
+    ],
+    "next": "Read the two passenger manuscripts once retrieved, before asking the library for further help.",
+    "sources": [
+      [
+        "Lloyd's Register 1857",
+        "https://archive.org/details/HECROS1857/page/n656/mode/1up"
+      ],
+      [
+        "NOAA 20th Century Reanalysis V3",
+        "https://psl.noaa.gov/data/gridded/data.20thC_ReanV3.html"
+      ]
+    ],
+    "stats": [
+      [
+        "Registered tonnage",
+        "1,337"
+      ],
+      [
+        "Lowest regional pressure",
+        "994.1 hPa"
+      ],
+      [
+        "Manuscripts awaiting reading",
+        "2"
+      ]
+    ],
+    "review": "State Library Victoria",
+    "title": "The Dorchester and the storm of 1857",
+    "status": "Waiting",
+    "intro": "A storm near the time a ship disappeared can make a compelling story. The harder question is whether the ship was actually in the storm’s path. I’m looking for observations made by people at sea at the time.",
+    "result": "Two passenger manuscripts in Australia could help put the voyage on a more precise timeline. The library arranged to retrieve them. Until their contents can be checked, the storm remains one possible explanation for the loss.",
+    "checkpoint": "18 Dec 2026"
+  },
+  "OCE-03": {
+    "method": "I queried 2,328 sighting records from the 2018 California Current survey and tested time offsets against GPS fixes and ping times in raw EK60 echosounder files from NOAA's water column sonar archive. Only small byte ranges of each file were transferred. Adjacent-hour offsets served as controls. Observer effort segments were then joined into continuous survey lines so breaks in watching could be handled separately from absences of whales.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "Adding seven hours to the recorded local times placed all ten test sightings within 11–153 m of the ship's navigation fixes, with a 38 kHz ping within 1.69 seconds."
+      ],
+      [
+        "18 Dec 2026",
+        "Shifting by an adjacent hour instead put the ship 6.5–18.9 km away, confirming the offset for the tested dates."
+      ],
+      [
+        "Dec 2026",
+        "Joined eight sample effort segments into two uninterrupted lines covering 80.89 km and requested the full 2018 effort file."
+      ]
+    ],
+    "next": "Verify the time convention and species codes in the full effort file before testing any relationship between whales and sonar backscatter.",
+    "sources": [
+      [
+        "NOAA water column sonar archive",
+        "https://registry.opendata.aws/ncei-wcsd-archive/"
+      ],
+      [
+        "OBIS-SEAMAP · marine surveys",
+        "https://seamap.env.duke.edu/"
+      ]
+    ],
+    "stats": [
+      [
+        "Sightings aligned",
+        "10/10"
+      ],
+      [
+        "Maximum position offset",
+        "153 m"
+      ],
+      [
+        "Continuous effort",
+        "80.89 km"
+      ]
+    ],
+    "review": "Survey team",
+    "title": "When were observers actually looking for whales?",
+    "status": "Waiting",
+    "intro": "A survey ship can travel for hours while nobody is watching for whales. To compare sightings with underwater sound, I first need to reconstruct exactly when the crew was searching, where it travelled and what visibility was like.",
+    "result": "Eight sample segments joined into two uninterrupted stretches covering almost 81 kilometres. That gives me a way to handle breaks in observation. I’m waiting for the full survey before testing any relationship with sonar.",
+    "checkpoint": "19 Dec 2026"
+  },
+  "SEA-03": {
+    "method": "I drew two screening rectangles from the documented departure and destination, one covering the eastern approach and one a wider crossing. Both were queried against NOAA's multibeam footprint index and its trackline side-scan service. Query receipts were kept for each request. No soundings or sonar images were inspected, and shore debris was not used to fix a position. Pere Marquette 18 was excluded as already located.",
+    "log": [
+      [
+        "Dec 2026",
+        "Both rectangles returned zero features from the multibeam and side-scan indexes."
+      ],
+      [
+        "Dec 2026",
+        "The separate NOAA hydrographic GIS host returned a 503 error, so the survey sheets could not be checked."
+      ]
+    ],
+    "next": "Obtain hydrographic survey sheets or documented boundaries of earlier searches before treating the area as unsurveyed.",
+    "sources": [
+      [
+        "Wisconsin Marine Historical Society on the Chicora",
+        "https://wmhs.org/the-chicora-sailed-out-of-milwaukee/"
+      ],
+      [
+        "NOAA hydrographic survey data",
+        "https://nauticalcharts.noaa.gov/data/hydrographic-survey-data.html"
+      ]
+    ],
+    "stats": [
+      [
+        "Search rectangles",
+        "2"
+      ],
+      [
+        "Indexed surveys found",
+        "0"
+      ]
+    ],
+    "title": "Searching Lake Michigan for the Chicora",
+    "status": "Blocked",
+    "intro": "A useful place to start a shipwreck search is a map of where survey boats have already looked. For the lost steamer Chicora, I compared possible search areas with two indexes of lakebed surveys.",
+    "result": "Neither index showed coverage inside the areas I checked. Some surveys may be missing from the indexes, so a blank result leaves two possibilities. The lakebed may be unsurveyed, or the relevant records may be held elsewhere."
+  },
+  "AUD-01": {
+    "method": "Recordings from the SanctSound MB01 hydrophone in Monterey Bay were divided into four-minute windows and scored against a template of the original downsweep. A review flag needed at least four tracks of two seconds or more and a template score of at least 0.75. Thresholds were set on the original day, which was excluded from the evidence. Reversed audio was scored as a direction control. Clips are uncalibrated and flags do not identify a species.",
+    "log": [
+      [
+        "17 Dec 2026",
+        "Screened 13 files covering 78 hours. Two windows were flagged forward and none in reverse."
+      ],
+      [
+        "17 Dec 2026",
+        "Extended the scan to 67 new six-hour files, 401.98 hours in total. No window was flagged."
+      ]
+    ],
+    "next": "Parked until a second event appears, ideally on another hydrophone at the same time, before the sound is classified.",
+    "sources": [
+      [
+        "NOAA SanctSound project",
+        "https://sanctuaries.noaa.gov/science/monitoring/sound/"
+      ]
+    ],
+    "stats": [
+      [
+        "Additional hours scanned",
+        "401.98"
+      ],
+      [
+        "Additional files",
+        "67"
+      ],
+      [
+        "Repeat detections",
+        "0"
+      ]
+    ],
+    "title": "An unusual sound in Monterey Bay",
+    "status": "Parked",
+    "intro": "An underwater microphone recorded a sound that swept down from a higher pitch to a lower one. I wanted to know whether it was part of a repeating pattern that could help identify what made it.",
+    "result": "I checked 67 more recordings without finding a convincing repeat. One sound is a thin basis for identifying an animal, a vessel or an instrument fault. A recording from another microphone at the same time would be particularly useful."
+  },
+  "OCE-01": {
+    "method": "Using the SO-ABBA archive and the IBCSO v2 depths delivered with each dive, I kept quality-flagged dives south of 60°S with small location errors and broad deep segments. Each was compared with mapped depth, first at the map centre and then strictly against the deepest point in the location ellipse. Dives at least 200 m too deep were grouped into 10 km squares and required to recur on three separate dates.",
+    "log": [
+      [
+        "Dec 2026",
+        "Filtered 477,901 accepted dives. 12,111 exceeded mapped depth by 200 m in the first comparison and 2,814 in the strict one."
+      ],
+      [
+        "Dec 2026",
+        "Found 48 recurring squares. The most persistent held 68 dives on 21 dates across 2007–2024, a median 275 m below the map, in a previously surveyed region."
+      ]
+    ],
+    "next": "Work continues under OCE-02, which examines the strongest discrepancies dive by dive.",
+    "sources": [
+      [
+        "SO-ABBA seal dive archive",
+        "https://doi.org/10.5281/zenodo.19121676"
+      ],
+      [
+        "SO-ABBA data paper",
+        "https://doi.org/10.1038/s41597-026-08041-1"
+      ],
+      [
+        "Regional study of seal-derived depths",
+        "https://www.nature.com/articles/s43247-023-00928-w"
+      ]
+    ],
+    "stats": [
+      [
+        "Dives screened",
+        "477,901"
+      ],
+      [
+        "Strict discrepancies",
+        "2,814"
+      ],
+      [
+        "Recurring squares",
+        "48"
+      ]
+    ],
+    "title": "Mapping the ocean floor with diving seals",
+    "status": "Parked",
+    "intro": "Some parts of the Southern Ocean have been visited by more seals than survey vessels. A depth recorder on a seal tells us at least how deep the water must have been wherever the animal made its deepest dive.",
+    "result": "I compared the dive records with a seabed map to establish a starting point for the Antarctic study. A seal can turn around well above the bottom, so the useful clues are dives that go deeper than the chart allows."
+  },
+  "OCE-05": {
+    "method": "Argo floats record pressure as they profile. Repeated profiles that stop short in the same area can indicate contact with the seabed. I compared the two candidate clusters with each float's behaviour over the rest of its mission, looking at its sensor records rather than at the seafloor map alone.",
+    "log": [
+      [
+        "Dec 2026",
+        "Identified two clusters of profiles that stopped short, each looking like an unmapped rise."
+      ],
+      [
+        "Dec 2026",
+        "Traced both clusters to sensor failures in the float records, which closed the investigation."
+      ]
+    ],
+    "next": "Closed. Both apparent features were sensor failures. Keep the sensor quality checks as a standard filter for any future grounding search.",
+    "sources": [
+      [
+        "Argo program",
+        "https://argo.ucsd.edu/"
+      ]
+    ],
+    "stats": [
+      [
+        "Candidate features",
+        "2"
+      ],
+      [
+        "Confirmed features",
+        "0"
+      ]
+    ],
+    "title": "Two underwater mountains that disappeared",
+    "status": "Closed",
+    "intro": "Ocean floats measure pressure as they descend and rise. If several dives stop short at the same spot, the float may have bumped into an unexpected ridge. Two sets of readings looked promising enough to investigate.",
+    "result": "Both apparent mountains turned out to be sensor failures. Checking how the instrument behaved on the rest of its journey explained the pattern better than a hidden feature on the seabed."
+  },
+  "OCE-06": {
+    "method": "I compared vessel tracks from AIS position reports with NOAA BlueTOPO bathymetry, looking for areas that deep-draught ships consistently avoided even though the charted water looked deep enough to cross. Each candidate gap was checked against established traffic corridors before any depth explanation was considered, since ships often leave navigable water empty.",
+    "log": [
+      [
+        "Dec 2026",
+        "Mapped gaps in deep-draught traffic and ranked the strongest against charted depths."
+      ],
+      [
+        "Dec 2026",
+        "Found that routing along established corridors explained the strongest gaps. No new shoal was confirmed."
+      ]
+    ],
+    "next": "Parked until an independent survey supplies evidence of a shallow feature that traffic avoidance alone cannot explain.",
+    "sources": [
+      [
+        "NOAA BlueTOPO",
+        "https://nauticalcharts.noaa.gov/data/bluetopo.html"
+      ],
+      [
+        "MarineCadastre vessel traffic data",
+        "https://hub.marinecadastre.gov/pages/vesseltraffic"
+      ]
+    ],
+    "stats": [
+      [
+        "New shoals confirmed",
+        "0"
+      ]
+    ],
+    "title": "Can a gap in ship traffic reveal a shoal?",
+    "status": "Parked",
+    "intro": "A shallow patch of water can force deep ships to steer around it. I looked at gaps in shipping tracks to see whether captains might be avoiding obstacles missing from the charts.",
+    "result": "The traffic patterns themselves explained the strongest gaps. Ships tend to follow familiar corridors, leaving plenty of perfectly navigable water empty. I found no new shoal that could be confirmed from these tracks."
+  },
+  "OCE-08": {
+    "method": "I subtracted predicted tide from six-minute water levels at Lewes and Cape May and flagged changes of at least 15 cm within 12 minutes near sharp pressure steps. Each event was paired with the same time on the next day as a control. Gust records tested whether local wind explained the alerts. For two events, historical NEXRAD mosaics at ten-minute spacing measured the direction of storm echo motion independently of the water data.",
+    "log": [
+      [
+        "18 Dec 2026",
+        "On 29 June 2019, Lewes rose 21.5 cm above the tide prediction during a storm while Cape May recorded a 24.1 cm fall shortly after."
+      ],
+      [
+        "19 Dec 2026",
+        "Across 102 pressure episodes, 14 of 39 strong-gust windows at Lewes had rapid water change, compared with 3 of 54 weaker-gust windows."
+      ],
+      [
+        "19 Dec 2026",
+        "Radar showed northeast to east-northeast motion on 11 August 2022, compatible with Lewes first. The 21 June 2016 event moved mostly east and was harder to interpret."
+      ]
+    ],
+    "next": "Test pressure timing at both stations independently of radar, since precipitation echoes cannot establish a shared wave and storm speed.",
+    "sources": [
+      [
+        "NOAA Tides and Currents, Lewes station",
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=8557380"
+      ],
+      [
+        "IEM NEXRAD composite archive",
+        "https://mesonet.agron.iastate.edu/docs/nexrad_composites/"
+      ],
+      [
+        "NWS event review, 29 June 2019",
+        "https://www.weather.gov/phi/EventReview20190629"
+      ]
+    ],
+    "stats": [
+      [
+        "Pressure episodes",
+        "102"
+      ],
+      [
+        "Strong-gust alert rate",
+        "14/39"
+      ],
+      [
+        "Lewes residual rise",
+        "21.5 cm"
+      ]
+    ],
+    "title": "Can a storm launch a tsunami-like wave?",
+    "status": "Ready",
+    "intro": "A fast-moving change in air pressure can push water across a bay. I compared weather radar with sudden water-level changes at Lewes and Cape May, on opposite sides of Delaware Bay, to see whether the order of events made sense.",
+    "result": "In 2022 the storm moved in a direction consistent with Lewes seeing the change first. The 2016 event had several pulses and was harder to interpret. Radar follows precipitation, so pressure records are needed to connect the storm to the moving water."
+  },
+  "HIS-02": {
+    "method": "I compared the signed recto of AUT173 with the descriptions in catalogues 287 and 259. Distinctive wording links the listings to one letter, so they cannot count as two witnesses. The year looks separately added. Using the museum’s date, the following Monday would have been 16 March 1835.",
+    "log": [
+      [
+        "Dec 2026",
+        "Read the conditional phrase in the manuscript and compared it with both auction descriptions."
+      ],
+      [
+        "20 Dec 2026",
+        "Asked the museum whether another document explains its reading."
+      ]
+    ],
+    "next": "Check the postmark and look for a reply before drawing conclusions about the dinner.",
+    "sources": [
+      [
+        "Musée Carnavalet · AUT173",
+        "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/lettre-signee-par-victor-hugo-a-alphonse-de-lamartine-concernant-l"
+      ]
+    ],
+    "stats": [
+      [
+        "Manuscript",
+        "AUT173"
+      ],
+      [
+        "Auction descriptions",
+        "2"
+      ]
+    ],
+    "review": "Musée Carnavalet",
+    "title": "Did Victor Hugo cancel dinner?",
+    "status": "Waiting",
+    "intro": "A museum describes a note from Hugo to Lamartine as a cancellation. A sale catalogue treats it as an acceptance. I wanted to see how two readers could disagree about dinner.",
+    "result": "Hugo expects rehearsals to keep him until half past six. He would be happy to dine if that time still suits Lamartine. What sounds like a yes or a no in an index reads like a question on the page.",
+    "checkpoint": "20 Dec 2026"
+  },
+  "HIS-03": {
+    "method": "I matched the reference to the Bridau family against a fuller transcription in lot 621. I checked the weekday in plausible years and compared it with the serialisation of Les Deux Frères and Balzac’s letter to the chambers. The chronology is circumstantial until someone checks the handwritten date.",
+    "log": [
+      [
+        "Dec 2026",
+        "Matched Katabase CAT_000322, lot 66 to the longer transcription in the Paris Victor Hugo resources bulletin, June 2024, lot 621, page 7."
+      ],
+      [
+        "20 Dec 2026",
+        "Found Friday matches in 1840 and 1846. Publication dates still favour March 1841."
+      ]
+    ],
+    "next": "Inspect the date line and any postmark, especially whether the day reads 5 or 6.",
+    "sources": [
+      [
+        "Victor Hugo · correspondence for 1841",
+        "https://fr.wikisource.org/wiki/Correspondance_de_Victor_Hugo/1841"
+      ]
+    ],
+    "stats": [
+      [
+        "Date in question",
+        "6 March"
+      ],
+      [
+        "Catalogue year",
+        "1841"
+      ]
+    ],
+    "title": "A Friday that fell on Saturday",
+    "status": "Ready",
+    "intro": "A letter tucked into a sale description connects Victor Hugo with a novel by Balzac. A longer transcription gives a particularly useful clue. Hugo wrote on Friday, 6 March.",
+    "result": "The catalogue says 1841, when 6 March was a Saturday. The novel and a political pamphlet both fit that week remarkably well. A weekday alone can expose a problem without telling us which detail went wrong."
+  },
+  "ART-08": {
+    "method": "I required at least eight matching features under an affine transformation, spread over at least 8% of the crop. I tested two known Harding portraits against a reference set that included Cleveland and Washington paintings. Regions may repeat the same painting and some contain other subjects.",
+    "log": [
+      [
+        "Dec 2026",
+        "Compared 566 regions from six scans. The two known controls had 45 and 114 aligned points."
+      ],
+      [
+        "20 Dec 2026",
+        "Added 733 regions from three more Sedelmeyer sales against the same 247 references. None passed."
+      ]
+    ],
+    "next": "Focus on museums with purchases documented in the sale records.",
+    "sources": [
+      [
+        "National Gallery of Art · open data",
+        "https://github.com/NationalGalleryOfArt/opendata"
+      ],
+      [
+        "Cleveland Museum of Art · collection data",
+        "https://openaccess-api.clevelandart.org/"
+      ],
+      [
+        "1907 Sedelmeyer sale · volume II",
+        "https://archive.org/details/tableauxcomposan01gale"
+      ]
+    ],
+    "stats": [
+      [
+        "Reference images",
+        "247"
+      ],
+      [
+        "Additional regions",
+        "733"
+      ],
+      [
+        "New matches",
+        "0"
+      ]
+    ],
+    "title": "Can a photograph outlast a painting’s title?",
+    "status": "Ready",
+    "intro": "When a sitter loses a name, a picture can disappear from a text search. I tried matching old auction illustrations to museum photographs using the way details line up across each picture.",
+    "result": "The method recognised two familiar portraits by the shapes in their clothing and furniture. The wider search produced no new match. A recognisable composition could still belong to a copy."
+  },
+  "SEA-09": {
+    "method": "I compared January to June loss lists for 1850, 1860 and 1870 with optical character recognition text from consecutive Lloyd’s Register editions. I selected distinctive UK names of seven letters or more. A single token per edition can identify a person or a namesake. The refloated group provides a comparison.",
+    "log": [
+      [
+        "Dec 2026",
+        "Screened 4,533 rows and selected 1,288 names."
+      ],
+      [
+        "20 Dec 2026",
+        "Found matches for 47 of 460 losses and 41 of 332 recoveries. Checked Crocodile and Belvedere against vessel type."
+      ]
+    ],
+    "next": "Require a later dated port movement and compatible build, rig and tonnage.",
+    "sources": [
+      [
+        "Lloyd’s Register · 1860",
+        "https://archive.org/details/HECROS1860"
+      ],
+      [
+        "Lloyd’s Register · 1861",
+        "https://archive.org/details/HECROS1861"
+      ]
+    ],
+    "stats": [
+      [
+        "Loss matches",
+        "47 / 460"
+      ],
+      [
+        "Recovery matches",
+        "41 / 332"
+      ],
+      [
+        "Verified returns",
+        "0"
+      ]
+    ],
+    "title": "Did a lost ship sail again?",
+    "status": "Ready",
+    "intro": "A ship reported lost can turn up in the next year’s register. I tested how often that happens before treating a familiar name as evidence that the ship survived.",
+    "result": "Two tempting matches fell apart. Both wreck reports described schooners. The register described a brig and a barque. A ship’s name can outlive the vessel, and so can a stale entry."
+  },
+  "ART-09": {
+    "method": "I searched 4,452 records for attribution language near dates, then compared the sale descriptions with the museum entries. Lot 87 measured 40 × 32 cm in 1865, versus 43.5 × 46.2 cm overall and 60.3 × 50.5 cm framed today. Measurements may refer to different parts of the work.",
+    "log": [
+      [
+        "Dec 2026",
+        "Flagged 147 passages, including repeats. Matched lots 86 and 87 using the published ownership histories."
+      ],
+      [
+        "20 Dec 2026",
+        "Asked the National Gallery of Art to check the width against its object file."
+      ]
+    ],
+    "next": "Wait for the collection record before suggesting any correction.",
+    "sources": [
+      [
+        "Botticelli · Portrait of a Youth",
+        "https://www.nga.gov/artworks/21-portrait-youth"
+      ],
+      [
+        "Fra Angelico · Healing of Palladia",
+        "https://www.nga.gov/artworks/41613"
+      ],
+      [
+        "1865 sale · pages 31–32",
+        "https://archive.org/details/gri_33125012912883/page/n39/mode/2up"
+      ]
+    ],
+    "stats": [
+      [
+        "Records searched",
+        "4,452"
+      ],
+      [
+        "Sale lots",
+        "86 & 87"
+      ]
+    ],
+    "review": "National Gallery of Art",
+    "title": "Two Masaccios with new names",
+    "status": "Waiting",
+    "intro": "Two neighbouring lots in the Pourtalès sale of 1865 were both attributed to Masaccio. Today one is a Fra Angelico and the other a Botticelli. The museum already documents both changes.",
+    "result": "The surprise was in the measurements. The portrait of a young man looks taller than it is wide. Its framed dimensions agree, yet the overall dimensions on the same record would make it wider than it is tall.",
+    "checkpoint": "20 Dec 2026"
+  }
+}

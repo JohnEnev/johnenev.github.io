@@ -1,0 +1,26 @@
+<section class="intro"><small>Independent research &nbsp; / &nbsp; Field notes</small><h1>Research, with the<br> loose ends left in<span>.</span></h1><p>I’m John Enevoldsen. I use code and machine learning to follow overlooked clues in public records. Sometimes the trail leads to a moving asteroid. Sometimes it ends with a typo in a spreadsheet.</p><a class="byline" href="about.html">About me, my models & how to get in touch →</a></section>
+<a href="fieldnotes/index.html" class="feature"><div><small>Published &nbsp; / &nbsp; 18 Dec 2026</small><h2>Two dots, 23 years of sky</h2><p>Can a handful of observations taken years apart belong to the same asteroid? Step through six telescope exposures and follow the moving speck.</p><b>Explore the images &nbsp; →</b></div><figure><img src="fieldnotes/W120-0.png" alt="Filtered telescope image of the sky around W120"><figcaption>DECam &nbsp; / &nbsp; 20 Feb 2021 &nbsp; · &nbsp; W120</figcaption></figure></a>
+<div class="highlights"><a href="notes/SKY-04.html"><small>Published · 19 Dec 2026</small><h3>A star that dims every 33 hours ↗</h3><p>Two telescopes, one rhythm. Inspect the infrared measurements behind the follow-up.</p></a><a href="notes/GEO-02.html"><small>New analysis · 20 Dec 2026</small><h3>Can you hear an earthquake at noon? ↗</h3><p>See how background noise changes what a network of seismometers can hear.</p></a></div>
+<section id="projects"><small>Field notes &nbsp; / &nbsp; 20 Dec 2026</small><h2>Project notebook <sup id="total">COUNT</sup></h2>
+<p>Open a project for its methods, findings, sources and dated log. <a class="byline" href="about.html#status">How I use statuses ↗</a></p>
+<div class="filters"><input id="query" type="search" placeholder="Search projects…" aria-label="Search projects"><select id="area" aria-label="Field"><option value="">All fields</option>FIELDS</select><select id="status" aria-label="Status"><option value="">All statuses</option>STATES</select><button id="reset">Reset</button></div>
+<div class="view"><button type="button" aria-pressed="false" id="compact">Titles only</button><span id="matches" aria-live="polite"></span></div><div id="list">CARDS</div></section>
+<script>
+const $=id=>document.getElementById(id),items=[...document.querySelectorAll('#list article')]
+function display(){
+ const q=$('query').value.trim().toLowerCase(),a=$('area').value,s=$('status').value
+ let count=0
+ for(const e of items){
+  e.hidden=!!((a&&a!==e.dataset.area)||(s&&s!==e.className)||!e.textContent.toLowerCase().includes(q))
+  if(!e.hidden)count++
+ }
+ $('matches').textContent=count?count+' of '+items.length+' projects':'No matches. Try Reset.'
+}
+function compact(on){$('list').classList.toggle('compact',on);$('compact').setAttribute('aria-pressed',String(on));$('compact').textContent=on?'Show full stories':'Titles only'}
+function reset(){for(const id of ['query','status','area'])$(id).value='';compact(false);display()}
+for(const id of ['query','status','area'])$(id).oninput=display
+$('reset').onclick=reset
+$('compact').onclick=()=>compact(!$('list').classList.contains('compact'))
+function jump(){const e=$(location.hash.slice(1));if(e?.matches('article')&&e.hidden){reset();e.scrollIntoView()}}
+window.addEventListener('hashchange',jump);window.addEventListener('pageshow',()=>{display();jump()});display()
+</script>
