@@ -17,7 +17,7 @@ def follow(i):
    fill='#b94219' if int(r['haze_or_mist']) else 'none'
    a.append(f'<circle cx="{x}" cy="{y}" r="5" fill="{fill}" stroke="#495e58"><title>Log {r["log"]} · {r["date"]}</title></circle>')
   a.append('<text x="21" y="198">8 Jun</text><text x="196" y="198">20 Jun</text><text x="373" y="198">2 Jul</text><path d="M388 173v10" stroke="#163936"/>')
-  return panel('Five ships on the same day','Each row follows one logbook after excluding entries that report rain. A solid dot means haze, mist or fog. A hollow dot means none of those words appeared. A gap means there was no qualifying comparison.','Five of five logs on 2 July mention poor visibility. In the full month 27 of 62 matched entries do.',a,f,'On 2 July all five logs with a match mention haze or mist. The two farthest ships were about 2,175 km apart. I picked this date after reading the results. Sailors could easily have been describing ordinary fog.')
+  return panel('Five ships on the same day','Each row follows one logbook after excluding entries that report rain. A solid dot means haze, mist or fog. A hollow dot means none of those words appeared. A gap means there was no qualifying comparison.','Five of five logs on 2 July mention poor visibility. In the full month 27 of 62 matched entries do.',a,f,'On 2 July all five logs with a match mention haze or mist. The two farthest ships were about 2,175 km apart. Only 30 days in the other 20 summers had at least five eligible logs before matching. None had five mentions on one day. I picked this date after reading the results. Sailors could easily have been describing ordinary fog.')
  if i=='SKY-04':
   f='infrared-seasons.csv'
   a=['<text x="0" y="16">Dimming in thousandths of a magnitude</text>']
@@ -45,10 +45,11 @@ def teniers():
  good=sum(r['located']=='True' for r in art)
  other=[r for r in data if r['role']=='decoy']
  false=sum(r['located']=='True' for r in other)
- art.sort(key=lambda r:(r['located']=='True',float(r['ncc_gain'])),reverse=True)
+ art.sort(key=lambda r:(r['q']=='Q23922',r['located']=='True',float(r['ncc_gain'])),reverse=True)
  options=''.join(f"""<option data-q="{r['q']}" value="{r['ncc_box']}">{escape(r['label'])} · {'passed' if r['located']=='True' else 'below threshold'}</option>""" for r in art)
  return f"""<div class="atlas"><h3>Try a second wall</h3>
  <p>David Teniers the Younger painted the Archduke’s collection in miniature. Could the same two tests locate paintings here? They agreed on {good} of {len(art)} listed works. The strongest proposal had six matching features. It needed eight before the overlap test could matter. None of the {len(other)} comparison pictures passed.</p>
+ <p>Start with Titian’s <em>Woman with a Mirror</em>. The two rectangles overlap by 73%, but only six features line up. This is one of four plausible locations in a visual review. I kept the original threshold so the comparison with Morse stays fair.</p>
  <label for="ten-work">Inspect a proposed location</label>
  <select id="ten-work" data-gallery="ten-" style="display:block;width:100%;margin:12px 0;font:inherit;padding:8px">{options}</select>
  <div style="position:relative"><img style="position:static;display:block;width:100%;height:auto" src="../plates/teniers.jpg" alt="The archduke and his guests in a room lined with framed paintings"><span id="ten-outline" style="position:absolute;border:2px solid white;box-shadow:0 0 0 2px #e94807"></span></div>
