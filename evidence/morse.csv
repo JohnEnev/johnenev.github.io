@@ -1,0 +1,47 @@
+q,role,label,sift_inliers,sift_spread,sift_box,ncc,ncc_mirror,ncc_gain,ncc_box,iou,located
+Q12418,depicted,Mona Lisa,10,0.15,"[1474.0, 1153.0, 1564.0, 1277.0]",0.93,0.823,0.106,"[1478, 1152, 1562, 1276]",0.92,True
+Q185255,depicted,The Wedding at Cana,0,0.0,,0.939,0.945,-0.006,"[1878, 1226, 1928, 1260]",0.0,False
+Q5659824,depicted,The Young Beggar,13,0.16,"[1326.0, 906.0, 1483.0, 1101.0]",0.891,0.874,0.018,"[1330, 914, 1482, 1098]",0.91,True
+Q18573255,depicted,Portrait of Francis I,0,0.0,,0.912,0.761,0.151,"[1338, 678, 1477, 848]",0.0,False
+Q2343778,depicted,La Belle Jardinière,28,0.243,"[1925.0, 389.0, 2080.0, 625.0]",0.901,0.841,0.06,"[1928, 388, 2080, 624]",0.97,True
+Q2610675,depicted,The Fortune Teller,3,0.006,"[468.0, 602.0, 658.0, 779.0]",0.83,0.804,0.026,"[474, 1094, 524, 1132]",0.0,False
+Q25445132,depicted,Winter,3,0.031,"[178.0, 1519.0, 158.0, 1350.0]",0.824,0.836,-0.012,"[234, 1304, 293, 1348]",0.0,False
+Q24090,depicted,The Crowning with Thorns,9,0.079,"[447.0, 817.0, 648.0, 1089.0]",0.661,0.674,-0.014,"[2024, 836, 2074, 920]",0.0,False
+Q11091772,depicted,Pilgrims at Emmaus,12,0.368,"[957.0, 490.0, 1263.0, 692.0]",0.857,0.821,0.036,"[960, 490, 1261, 690]",0.97,True
+Q19820184,depicted,Cleopatra Disembarking at Tarsus,0,0.0,,0.925,0.916,0.009,"[676, 560, 909, 740]",0.0,False
+Q24939883,depicted,Sea Port at Sunset,0,0.0,,0.946,0.954,-0.008,"[1894, 1364, 1944, 1400]",0.0,False
+Q18573258,depicted,Self-Portrait,0,0.0,,0.857,0.873,-0.016,"[1962, 698, 2046, 800]",0.0,False
+Q27576644,depicted,Portrait of a Lady with her Daughter,15,0.159,"[1317.0, 360.0, 1494.0, 632.0]",0.89,0.842,0.048,"[1324, 364, 1490, 622]",0.89,True
+Q19264688,depicted,The Immaculate Conception,0,0.0,,0.819,0.787,0.032,"[2444, 168, 2494, 238]",0.0,False
+Q19943841,depicted,The Deposition,0,0.0,,0.753,0.763,-0.01,"[602, 1236, 656, 1312]",0.0,False
+Q18939557,depicted,Venus Asks Vulcan to Cast Arms for her Son Aeneas,8,0.125,"[677.0, 173.0, 855.0, 522.0]",0.77,0.746,0.024,"[664, 202, 860, 500]",0.79,True
+Q18916064,depicted,The Holy Family,18,0.176,"[649.0, 806.0, 899.0, 1112.0]",0.84,0.792,0.049,"[660, 812, 893, 1104]",0.89,True
+Q9158957,depicted,The Archangel Leaves Tobias and his Family,0,0.0,,0.853,0.842,0.01,"[804, 1154, 881, 1254]",0.0,False
+Q19944031,depicted,Landscape with Diogenes,4,0.06,"[940.0, 184.0, 1271.0, 425.0]",0.947,0.916,0.031,"[1874, 1228, 1924, 1264]",0.0,False
+Q18573219,depicted,The Carrying of the Cross,3,0.05,"[1317.0, 1143.0, 1440.0, 1244.0]",0.92,0.899,0.021,"[958, 1202, 1008, 1242]",0.0,False
+Q3851966,depicted,Mystic Marriage of Saint Catherine of Alexandria with Saint ,21,0.313,"[1606.0, 138.0, 1801.0, 343.0]",0.919,0.733,0.186,"[1604, 138, 1800, 340]",0.97,True
+Q18573406,depicted,Rocky Landscape with a Hunter,0,0.0,,0.85,0.85,-0.001,"[1950, 1272, 2000, 1308]",0.0,False
+Q18572422,depicted,The Union of Drawing and Color,9,0.079,"[1921.0, 928.0, 2115.0, 1111.0]",0.846,0.826,0.02,"[2172, 774, 2222, 824]",0.0,False
+Q18573525,depicted,The Rest on the Flight into Egypt,5,0.014,"[1986.0, 1157.0, 2102.0, 1253.0]",0.794,0.778,0.017,"[2004, 972, 2054, 1008]",0.0,False
+Q21669424,depicted,Old Man,7,0.066,"[2183.0, 390.0, 2240.0, 465.0]",0.901,0.834,0.067,"[2182, 386, 2241, 472]",0.84,False
+Q18572425,depicted,Abduction of Deianira,0,0.0,,0.679,0.658,0.021,"[398, 66, 448, 132]",0.0,False
+Q19942777,depicted,"Tomyris, Queen of the Scythes, Plunges the Head of the Dead ",0,0.0,,0.728,0.699,0.029,"[732, 826, 782, 880]",0.0,False
+Q531329,depicted,The Embarkation for Cythera,0,0.0,,0.932,0.932,0.0,"[1888, 1226, 1938, 1258]",0.0,False
+Q19005531,depicted,Seaport by Moonlight,0,0.0,,0.866,0.869,-0.003,"[1468, 508, 1518, 538]",0.0,False
+Q3705716,depicted,The Entombment of Christ,23,0.226,"[1546.0, 902.0, 1867.0, 1097.0]",0.793,0.76,0.033,"[1542, 898, 1870, 1100]",0.94,True
+Q29655388,depicted,Lot and His Family Leaving Sodom,30,0.177,"[1552.0, 384.0, 1840.0, 579.0]",0.853,0.862,-0.009,"[908, 422, 958, 454]",0.0,False
+Q29655309,depicted,"Portrait of Isabella Brant (1591-1626), after 1625",3,0.009,"[1852.0, 1151.0, 1948.0, 1286.0]",0.92,0.782,0.138,"[1856, 1154, 1947, 1280]",0.88,False
+Q29646490,depicted,The Virgin of the Grapes,0,0.0,,0.714,0.736,-0.022,"[1348, 456, 1398, 520]",0.0,False
+Q29656730,depicted,Portrait of a Man with a Sword (Paul de Vos),6,0.032,"[1920.0, 695.0, 2084.0, 875.0]",0.819,0.802,0.016,"[1932, 696, 2071, 864]",0.79,False
+Q28924071,depicted,The Knife-grinder,0,0.0,,0.915,0.919,-0.004,"[2264, 1592, 2314, 1662]",0.0,False
+Q96190377,depicted,Pharisees bring a woman accused of adultery before Christ (J,0,0.0,,0.836,0.849,-0.013,"[1138, 1412, 1188, 1452]",0.0,False
+Q212616,decoy,The Raft of the Medusa,0,0.0,,0.745,0.718,0.026,"[2002, 756, 2052, 790]",0.0,False
+Q29530,decoy,Liberty Leading the People,0,0.0,,0.885,0.911,-0.026,"[1380, 858, 1430, 898]",0.0,False
+Q1978815,decoy,Grande Odalisque,0,0.0,,0.879,0.89,-0.011,"[1498, 1234, 1548, 1262]",0.0,False
+Q1193312,decoy,The Cheat with the Ace of Diamonds,0,0.0,,0.728,0.774,-0.046,"[1228, 468, 1278, 504]",0.0,False
+Q476458,decoy,The Oath of the Horatii,0,0.0,,0.905,0.882,0.023,"[1438, 580, 1488, 618]",0.0,False
+Q1231009,decoy,The Coronation of Napoleon,0,0.0,,0.784,0.767,0.017,"[1430, 462, 1480, 494]",0.0,False
+Q546977,decoy,Portrait of Baldassare Castiglione,0,0.0,,0.786,0.781,0.005,"[1656, 1014, 1706, 1076]",0.0,False
+Q110880583,decoy,The Money Changer and His Wife or The Banker and His Wife,0,0.0,,0.802,0.802,-0.0,"[1976, 526, 2026, 560]",0.0,False
+Q542066,decoy,Gabrielle d'Estrées et une de ses sœurs,0,0.0,,0.812,0.823,-0.012,"[2400, 796, 2450, 834]",0.0,False
+Q1133821,decoy,Death of Sardanapalus,3,0.0,"[1314.0, 1689.0, 1061.0, 1588.0]",0.773,0.77,0.003,"[1500, 1312, 1554, 1354]",0.0,False

@@ -801,9 +801,13 @@
       [
         "20 Dec 2026",
         "A twenty-year sweep passed for 8 of 12 X flares and 6 of 11 M flares with complete data."
+      ],
+      [
+        "20 Dec 2026",
+        "Added comparisons two weeks either side and checked global magnetic activity. Eleven of 17 flare windows passed the quieter-day test, alongside five of 58 comparisons."
       ]
     ],
-    "next": "Expand the control dates and check geomagnetic storm activity around each event.",
+    "next": "Repeat on fresh flare dates. Activity can persist for weeks and nearby comparison days can contain other flares.",
     "sources": [
       [
         "USGS · Geomagnetism program",
@@ -855,9 +859,13 @@
       [
         "20 Dec 2026",
         "Sent the infrared results to Villanova for review. These measurements extend the original TESS note."
+      ],
+      [
+        "20 Dec 2026",
+        "Pan-STARRS separated the faint neighbour 2.85 arcseconds away. A brightness check and the TESS position both favour the brighter source. A still closer companion could remain hidden."
       ]
     ],
-    "next": "Villanova has the timing results for review. Resolved photometry could identify the star. Spectroscopy could distinguish a 1.356-day orbit from one twice as long.",
+    "next": "Check the system with sharper imaging and spectra taken at different points in the cycle. We still need to distinguish the interval between dips from the orbital period.",
     "sources": [
       [
         "Zenodo technical note on TIC 39698878",
@@ -870,6 +878,10 @@
       [
         "AAVSO Variable Star Index",
         "https://vsx.aavso.org/"
+      ],
+      [
+        "Pan-STARRS image service",
+        "https://ps1images.stsci.edu/cgi-bin/ps1filenames.py?ra=121.13181687&dec=45.65741055&type=stack,warp"
       ]
     ],
     "stats": [
@@ -894,7 +906,7 @@
     "title": "A star that dims every 33 hours",
     "status": "Published",
     "intro": "In two sets of images from NASA’s TESS telescope, the light near a star called TIC 39698878 falls by roughly 4% every 1.356 days. One explanation is a pair of stars passing in front of each other. If both eclipses look alike, one orbit could take twice as long.",
-    "result": "A second telescope picked up the same rhythm in infrared light. Across 16 observing seasons with measurements during the predicted dips, the field dimmed every time. Sharper images could tell us which star is changing."
+    "result": "An infrared telescope caught the same rhythm in 16 observing seasons. A sharper image now shows that the nearest known neighbour looks too faint to account for the dip. Another star could still hide in the glare of the brighter one."
   },
   "SKY-05": {
     "method": "Observed dispersion measures were compared with the YMW16 electron model evaluated at independent parallax distances. Pulsars with a large excess were compared with WHAM hydrogen-alpha intensity and with Gaia hot-star proxies near each sightline. The whole set was rotated in Galactic longitude 1,000 times to estimate how often similar alignments occur by chance.",
@@ -1553,9 +1565,13 @@
       [
         "20 Dec 2026",
         "Fixed the 2–8 Hz band before testing fresh Washington dates. Night recovery averaged 17.01 percentage points higher. Night won on 14 of 15 dates (p = 0.00220)."
+      ],
+      [
+        "20 Dec 2026",
+        "Southern California favoured nighttime on 12 of 15 dates. The average difference of 7.05 percentage points was inconclusive. Correcting for instrument response gave 7.95 points."
       ]
     ],
-    "next": "Repeat with new source earthquakes on a different network, adding instrument response and a full locator.",
+    "next": "Test how the detector handles closely spaced events on a fresh set of dates. Keep nights with real earthquakes in the comparison.",
     "sources": [
       [
         "USGS event page, 2023 template earthquake",
@@ -2379,9 +2395,13 @@
       [
         "20 Dec 2026",
         "Found H. Turner on Argo in the 1787 register at 400 tons, so the vessel was active before the 1788 passage. The tonnage gap is unresolved."
+      ],
+      [
+        "20 Dec 2026",
+        "Checked sailing directions for two possible ship identifications. The October 1788 crossing restores a missing outward leg for Turner. Crow’s first name remains inconsistent."
       ]
     ],
-    "next": "Look for dated Hull and Yarmouth port notices for Argo and Ann, and have a person check the 16 proposed toll-register dates against the scans.",
+    "next": "Look for dated port notices naming both ship and master.",
     "sources": [
       [
         "Sound Toll Registers Online",
@@ -2466,7 +2486,7 @@
     "checkpoint": "18 Dec 2026"
   },
   "SEA-05": {
-    "method": "Two public USGS marine magnetic surveys were parsed into individual readings, one off the US Atlantic margin and one off Oceanside, California. Sampling spacing, towfish layback and sensor depth came from the survey metadata. I then queried NOAA wreck inventories and electronic chart layers inside each survey footprint expanded by 5 km. Distances were measured to both individual readings and connected track segments, so a known wreck could serve as a calibration crossing.",
+    "method": "Two public USGS marine magnetic surveys were parsed into individual readings, one off the US Atlantic margin and one off Oceanside, California. Sampling spacing, towfish layback and sensor depth came from the survey metadata. I then queried NOAA wreck inventories and electronic chart layers inside each survey footprint expanded by 5 km. Distances were measured to both individual readings and connected track segments, so a known wreck could serve as a calibration crossing. For the third survey I subtracted the magnetic observatory reading and a running median. I compared the largest absolute departure within 60 metres either side of the nearest approach with 120-metre windows on the same line.",
     "log": [
       [
         "Dec 2026",
@@ -2475,9 +2495,13 @@
       [
         "Dec 2026",
         "Ran a reverse search over all 24 region and layer combinations and retrieved 1,870 chart features. The closest was 1,143 m from a track, and none came within 1 km."
+      ],
+      [
+        "20 Dec 2026",
+        "Compared eight chart positions with magnetic readings near San Francisco. Seven gave no unusual peak and one flat section was inconclusive."
       ]
     ],
-    "next": "Find a survey that passes over a documented iron wreck. Interpreting unknown anomalies is not justified until such a crossing shows what the instrument records.",
+    "next": "Find a documented steel or iron hull with trustworthy positions for both the wreck and the towed sensor.",
     "sources": [
       [
         "USGS Atlantic margin magnetic survey 2014-011-FA",
@@ -2490,26 +2514,30 @@
       [
         "NOAA wrecks and obstructions",
         "https://nauticalcharts.noaa.gov/data/wrecks-and-obstructions.html"
+      ],
+      [
+        "USGS · San Francisco magnetic survey",
+        "https://doi.org/10.5066/P9LBG9H5"
       ]
     ],
     "stats": [
       [
-        "Magnetic readings parsed",
-        "188,184"
+        "New readings",
+        "366,907"
       ],
       [
-        "Chart features checked",
-        "1,870"
+        "Nearby chart features",
+        "8"
       ],
       [
-        "Closest feature to a track",
-        "1,143 m"
+        "Closest pass",
+        "11.7 m"
       ]
     ],
     "title": "Can a magnetometer find a shipwreck?",
     "status": "Parked",
     "intro": "A large iron hull can leave a small disturbance in the Earth’s magnetic field. Before looking for unknown wrecks, I wanted to see how a known one appeared in readings taken by a survey vessel passing overhead.",
-    "result": "I compared the survey tracks with 1,870 chart and inventory features. None came within a kilometre of a measurement. The next useful survey would cross a documented wreck closely enough to show what the instrument can actually pick up."
+    "result": "The first two surveys missed every charted wreck by over a kilometre. A third passed within twelve metres of a chart position. Its magnetic signal was ordinary, and I couldn’t verify the hull material. That leaves the sensitivity of the search open."
   },
   "SEA-01": {
     "method": "I reconstructed South Atlantic winds and currents from 14 December 1928 to 31 January 1929 and advanced a sailing ship or drifting hull in three-hour steps. Starting points were taken around the reported position east of Montevideo. Cases varied when the ship stopped sailing and how it drifted afterwards. Each case is a deterministic sensitivity run with no probability weight. Minimum great-circle distances to the Tristan da Cunha anchorage were compared for 20 to 22 January.",
@@ -3177,9 +3205,13 @@
       [
         "20 Dec 2026",
         "Added 733 regions from three more Sedelmeyer sales against the same 247 references. None passed."
+      ],
+      [
+        "20 Dec 2026",
+        "Adding the museum photograph of Mrs Blair recovered a 1906 dealer catalogue illustration with 43 aligned points."
       ]
     ],
-    "next": "Focus on museums with purchases documented in the sale records.",
+    "next": "Test another documented purchase against catalogues selected before seeing the picture.",
     "sources": [
       [
         "National Gallery of Art · open data",
@@ -3211,7 +3243,7 @@
     "title": "Can a photograph outlast a painting’s title?",
     "status": "Ready",
     "intro": "When a sitter loses a name, a picture can disappear from a text search. I tried matching old auction illustrations to museum photographs using the way details line up across each picture.",
-    "result": "The method recognised two familiar portraits by the shapes in their clothing and furniture. The wider search produced no new match. A recognisable composition could still belong to a copy."
+    "result": "The software recognised two familiar portraits by the folds in their clothes and the shapes of their chairs. In a follow-up test, it also matched a museum portrait of Mrs Blair to a 1906 illustration. A copy could share those details, so I still need the paperwork to follow a change of ownership."
   },
   "SEA-09": {
     "method": "I compared January to June loss lists for 1850, 1860 and 1870 with optical character recognition text from consecutive Lloyd’s Register editions. I selected distinctive UK names of seven letters or more. A single token per edition can identify a person or a namesake. The refloated group provides a comparison.",
@@ -3298,5 +3330,135 @@
     "intro": "Two neighbouring lots in the Pourtalès sale of 1865 were both attributed to Masaccio. Today one is a Fra Angelico and the other a Botticelli. The museum already documents both changes.",
     "result": "The surprise was in the measurements. The portrait of a young man looks taller than it is wide. Its framed dimensions agree, yet the overall dimensions on the same record would make it wider than it is tall.",
     "checkpoint": "20 Dec 2026"
+  },
+  "HIS-04": {
+    "title": "Why was Alexandre Dumas annoyed with Apt?",
+    "intro": "An auction catalogue describes a five-and-a-half-page letter to the proprietor of a small newspaper in Provence. Apparently a writer had congratulated the people of Apt on keeping Alexandre Dumas’s books out of their library.",
+    "result": "According to the catalogue, Dumas reminded the writer that Apt had once thought differently of him. He also took a swipe at the way the paper was put together. The catalogue assigns the letter to 1864. I haven’t found the newspaper column or seen the original letter.",
+    "stats": [
+      [
+        "Catalogue items",
+        "82,902"
+      ],
+      [
+        "Possible matches",
+        "31"
+      ],
+      [
+        "Lot",
+        "37"
+      ]
+    ],
+    "sources": [
+      [
+        "Katabase · catalogue 4, item 37",
+        "https://github.com/katabase/Application/blob/fce4b78b59dacc691df6265c296f97f6f2525ee0/APP/data/CAT_000004.xml"
+      ],
+      [
+        "BnF · Le Mercure aptésien",
+        "https://presselocaleancienne.bnf.fr/ark%3A/12148/cb32814302q"
+      ]
+    ],
+    "method": "I searched auction descriptions for named writers alongside newspaper terms and editorial roles. I ignored accents and grouped results with similar openings. The word “journal” caught this entry even though Mercure was missing from my search terms. The catalogue paraphrases a disagreement and cannot establish what the library actually decided.",
+    "log": [
+      [
+        "20 Dec 2026",
+        "Found 32 matches across national and local papers. Grouping by the opening words left 31 leads."
+      ],
+      [
+        "20 Dec 2026",
+        "Checked the national library’s holdings. The run includes 1864, but I couldn’t retrieve the issues."
+      ]
+    ],
+    "next": "Find the original column and check editions of Dumas’s correspondence for his reply.",
+    "status": "Ready"
+  },
+  "SEA-10": {
+    "title": "Did sailors see the haze from Iceland?",
+    "intro": "In June 1783 a volcanic fissure opened in Iceland. Accounts from across Europe describe a strange haze. I wanted to know whether ships’ logs at sea also looked unusual that summer.",
+    "result": "They did. In a month of entries within 3,000 km of Laki, 29 of 75 mention haze, fog or mist. That was the highest share for the same month in 21 years. None of those entries explicitly identifies volcanic ash or sulphur.",
+    "stats": [
+      [
+        "Logbooks in 1783",
+        "8"
+      ],
+      [
+        "Haze or mist",
+        "29 of 75"
+      ],
+      [
+        "Comparison years",
+        "20"
+      ]
+    ],
+    "sources": [
+      [
+        "CLIWOC 2.1 · ZIP",
+        "https://www.historicalclimatology.com/downloads/cliwoc21-data.zip"
+      ],
+      [
+        "Smithsonian · Laki eruption",
+        "https://volcano.si.edu/volcano.cfm?vn=373010"
+      ],
+      [
+        "Historical accounts of the haze",
+        "https://doi.org/10.1029/2001JD002042"
+      ]
+    ],
+    "method": "I searched seven fields in ships’ logs for weather and volcanic terms in four languages. For each 1783 position I compared the same season in other years, requiring three other logbooks in the same language within 500 km. I averaged within books to keep long voyages from dominating. Routes, missing descriptions and ordinary sea fog can still distort the comparison.",
+    "log": [
+      [
+        "20 Dec 2026",
+        "Found no positioned entries in the first 30 days of the Tambora and Cosigüina searches within the same radius. Laki had eight logbooks."
+      ],
+      [
+        "20 Dec 2026",
+        "Expanded the Laki comparison to 1773–93 after seeing the initial result. The excess persisted at three matching distances."
+      ]
+    ],
+    "next": "Check original logbook pages for dry haze, rain and wind direction. Historical research already documents haze over the Atlantic.",
+    "status": "Ready"
+  },
+  "ART-10": {
+    "title": "A gallery inside a painting",
+    "intro": "Samuel Morse put dozens of paintings on a single wall in his Gallery of the Louvre. Could a computer take a picture of the Mona Lisa and point to the tiny copy Morse painted?",
+    "result": "It found her, and eight other likely matches. Two different ways of comparing pictures agreed on where to look for nine of 36 listed works. None of ten comparison pictures passed. That leaves plenty of paintings the software missed.",
+    "stats": [
+      [
+        "Works tested",
+        "36"
+      ],
+      [
+        "Locations suggested",
+        "9"
+      ],
+      [
+        "Comparison hits",
+        "0 of 10"
+      ]
+    ],
+    "sources": [
+      [
+        "Gallery of the Louvre · work list",
+        "https://www.wikidata.org/wiki/Q28778382"
+      ],
+      [
+        "Morse · painting in detail",
+        "https://commons.wikimedia.org/wiki/File:Gallery_of_the_Louvre_1831-33_Samuel_Morse.jpg"
+      ]
+    ],
+    "method": "One method lines up distinctive points, such as a fold in a sleeve. The other slides a blurred copy across the scene at different sizes. I required eight matching points consistent with one transformation and at least 50% overlap between the two boxes, measured against their combined area. Both methods see the same pixels, so their errors can overlap.",
+    "log": [
+      [
+        "20 Dec 2026",
+        "Compared available reproductions of works listed in the scene with ten pictures outside that list."
+      ],
+      [
+        "20 Dec 2026",
+        "Saved the suggested rectangles for visual inspection. A catalogue listing alone doesn’t verify the exact position."
+      ]
+    ],
+    "next": "Try the same rules on a different gallery picture with independently marked locations.",
+    "status": "Ready"
   }
 }

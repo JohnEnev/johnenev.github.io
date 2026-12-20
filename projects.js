@@ -130,7 +130,7 @@ const rows = [
     "A star that dims every 33 hours",
     "Published",
     "In two sets of images from NASA’s TESS telescope, the light near a star called TIC 39698878 falls by roughly 4% every 1.356 days. One explanation is a pair of stars passing in front of each other. If both eclipses look alike, one orbit could take twice as long.",
-    "A second telescope picked up the same rhythm in infrared light. Across 16 observing seasons with measurements during the predicted dips, the field dimmed every time. Sharper images could tell us which star is changing."
+    "An infrared telescope caught the same rhythm in 16 observing seasons. A sharper image now shows that the nearest known neighbour looks too faint to account for the dip. Another star could still hide in the glare of the brighter one."
   ],
   [
     "SKY-05",
@@ -382,7 +382,7 @@ const rows = [
     "Can a magnetometer find a shipwreck?",
     "Parked",
     "A large iron hull can leave a small disturbance in the Earth’s magnetic field. Before looking for unknown wrecks, I wanted to see how a known one appeared in readings taken by a survey vessel passing overhead.",
-    "I compared the survey tracks with 1,870 chart and inventory features. None came within a kilometre of a measurement. The next useful survey would cross a documented wreck closely enough to show what the instrument can actually pick up."
+    "The first two surveys missed every charted wreck by over a kilometre. A third passed within twelve metres of a chart position. Its magnetic signal was ordinary, and I couldn’t verify the hull material. That leaves the sensitivity of the search open."
   ],
   [
     "SEA-01",
@@ -494,7 +494,7 @@ const rows = [
     "Can a photograph outlast a painting’s title?",
     "Ready",
     "When a sitter loses a name, a picture can disappear from a text search. I tried matching old auction illustrations to museum photographs using the way details line up across each picture.",
-    "The method recognised two familiar portraits by the shapes in their clothing and furniture. The wider search produced no new match. A recognisable composition could still belong to a copy."
+    "The software recognised two familiar portraits by the folds in their clothes and the shapes of their chairs. In a follow-up test, it also matched a museum portrait of Mrs Blair to a 1906 illustration. A copy could share those details, so I still need the paperwork to follow a change of ownership."
   ],
   [
     "SEA-09",
@@ -509,5 +509,26 @@ const rows = [
     "Waiting",
     "Two neighbouring lots in the Pourtalès sale of 1865 were both attributed to Masaccio. Today one is a Fra Angelico and the other a Botticelli. The museum already documents both changes.",
     "The surprise was in the measurements. The portrait of a young man looks taller than it is wide. Its framed dimensions agree, yet the overall dimensions on the same record would make it wider than it is tall."
+  ],
+  [
+    "HIS-04",
+    "Why was Alexandre Dumas annoyed with Apt?",
+    "Ready",
+    "An auction catalogue describes a five-and-a-half-page letter to the proprietor of a small newspaper in Provence. Apparently a writer had congratulated the people of Apt on keeping Alexandre Dumas’s books out of their library.",
+    "According to the catalogue, Dumas reminded the writer that Apt had once thought differently of him. He also took a swipe at the way the paper was put together. The catalogue assigns the letter to 1864. I haven’t found the newspaper column or seen the original letter."
+  ],
+  [
+    "SEA-10",
+    "Did sailors see the haze from Iceland?",
+    "Ready",
+    "In June 1783 a volcanic fissure opened in Iceland. Accounts from across Europe describe a strange haze. I wanted to know whether ships’ logs at sea also looked unusual that summer.",
+    "They did. In a month of entries within 3,000 km of Laki, 29 of 75 mention haze, fog or mist. That was the highest share for the same month in 21 years. None of those entries explicitly identifies volcanic ash or sulphur."
+  ],
+  [
+    "ART-10",
+    "A gallery inside a painting",
+    "Ready",
+    "Samuel Morse put dozens of paintings on a single wall in his Gallery of the Louvre. Could a computer take a picture of the Mona Lisa and point to the tiny copy Morse painted?",
+    "It found her, and eight other likely matches. Two different ways of comparing pictures agreed on where to look for nine of 36 listed works. None of ten comparison pictures passed. That leaves plenty of paintings the software missed."
   ]
 ];
