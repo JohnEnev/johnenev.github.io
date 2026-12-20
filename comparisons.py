@@ -17,6 +17,7 @@ def plot(vals,labels,unit,alt):
   if j in (0,len(vals)//2,len(vals)-1):s+=f'<text x="{x+step*.39}" y="248" text-anchor="middle">{labels[j]}</text>'
  return s+f'<path d="M75 {zero}h555" stroke="#354e4a"/></svg>'
 def comparison(i):
+ if i=='AST-02':return paths()
  if i=='ARC-05':return villages()
  if i=='SKY-06':return glass()
  if i=='SEA-05':
@@ -63,3 +64,10 @@ def villages():
    s+=f'<rect x="162" y="{y+t*16}" height="13" width="{width}" fill="{("#12655c" if t==0 else "#bd461c")}"/>'
   s+=f'<text x="631" y="{y+12}" text-anchor="end">{r["historical_percent"]}%</text><text x="631" y="{y+32}" text-anchor="end" fill="#ad390b">{r["current_percent"]}%</text>'
  return s+'</svg><p>The older maps use more dark ink in every pair. Changing how a road or a label is drawn can overwhelm any change in the houses themselves.</p><p class="credit">Historical Ordnance Survey mapping via the National Library of Scotland. Modern mapping © OpenStreetMap contributors.</p>'+link('villages.csv')
+
+def paths():
+ s='<h3>Would the closest orbit be right?</h3><p>I tried the search on a known asteroid, 2019 AK127. I let each object slide along its orbit to see how closely its path could follow the measurements. The correct object came 81st.</p><p>Each bar counts catalogue orbits whose largest miss was at most 60 arcseconds, or one sixtieth of a degree. Shorter bars still leave several possibilities.</p><svg style="width:100%;font-size:21px" role="img" aria-label="83 catalogue orbits passed the example cutoff on a known asteroid, compared with six to 21 for each group." viewBox="0 0 640 256">'
+ for j,r in enumerate(rows('path-screen.csv')):
+  y=j*42;n=int(r['within_60_arcsec'])
+  s+=f'<text x="0" y="{y+25}">{r["example"]}</text><rect x="108" y="{y+5}" width="{n*5.5}" height="22" fill="{("#b84219" if j==0 else "#12655c")}"/><text x="{119+n*5.5}" y="{y+25}">{n}</text>'
+ return s+'</svg><p>The control has two nights of measurements. The five groups each have four. I chose the example cutoff after seeing the results. This simplified calculation leaves out the pull of the planets and the time light takes to reach the telescope.</p>'+link('path-screen.csv')

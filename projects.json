@@ -61,9 +61,13 @@
       [
         "20 Dec 2026",
         "A joint fit with the leading known-object alternative converged to an RMS of 591.54 arcseconds, which weakens that identification."
+      ],
+      [
+        "20 Dec 2026",
+        "A fresh check returned all 90 observations with unchanged identifiers. A broad catalogue screen ranked the known answer 81st on a control."
       ]
     ],
-    "next": "Finish the known-object comparison and confirm the current submission inventory before deciding whether any of the five links should go to the MPC.",
+    "next": "Test competing objects against their original observations with a more precise orbit model. Confirm the submission history before any new upload.",
     "sources": [
       [
         "NOIRLab Astro Data Archive",
