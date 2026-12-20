@@ -71,6 +71,7 @@ def chart(i):
  if i=='SEA-09':return '<h3>Follow the names back to the reports</h3><p>These are the names that matched in both register editions. The group describes the original report. A repeated name alone tells us little about survival.</p>'+download(['ship-names.csv'])
  return ''
 ids=sorted(data)
+illustrated=set()
 for i,v in data.items():
  s=v['status']
  prev,nxt=ids[ids.index(i)-1],ids[(ids.index(i)+1)%len(ids)]
@@ -82,13 +83,14 @@ for i,v in data.items():
  links=''.join(f'<li><a href="{h(u)}">{h(name)} ↗</a></li>' for name,u in v['sources'])
  extra=chart(i)
  plate=gallery(i)
+ if re.search(r'<(?:svg|canvas|img)\b',plate+extra) or i=='SKY-03':illustrated.add(i)
  if plate:plate='<section id="evidence" class="plate"><small>Examine the evidence</small>'+plate+'</section><script src="../gallery.js" defer></script>'
  more=pub(v,True) if 'pub' in v else ''
  title=h(v['title'])
  shtml=f"""<section class="intro note {s}"><a class="number" href="../index.html#{i}">← All projects</a><div class="kicker"><small>{i} &nbsp; / &nbsp; {h(area(i))}</small><em>{labels[s]}</em></div><h1>{title}</h1><div class="stamp">{meta}</div>{more}</section>
 <div class="layout"><div><section><small>In plain English</small><p class="lead">{h(v['intro'])}</p><p>{h(v['result'])}</p></section>
 {plate}
-{('<section class="exhibit">'+extra+'</section>') if extra else ''}
+{('<section class="exhibit" id="chart">'+extra+'</section>') if extra else ''}
 <section id="method"><h2>How I tested it</h2><p>{h(v['method'])}</p></section>
 <section id="log"><h2>Research log</h2><ol>{logs}</ol></section>
 <section class="limit"><small>{'Why I stopped' if s=='Closed' else 'What remains open'}</small><p>{h(v['next'])}</p></section></div>
@@ -98,8 +100,12 @@ for i,v in data.items():
 cards=''
 for i,v in sorted(data.items(),key=lambda x: (x[1]['status']!='Published',x[0])):
  s=v['status'];u='notes/'+i+'.html'
- cards+=f"""<article id="{i}" data-area="{h(area(i))}" class="{s}"><a class="number" href="{u}">{i}</a><h3><a href="{u}">{h(v['title'])}</a></h3><em>{labels[s]}</em>
-<div class="story"><p>{h(v['intro'])}</p><p>{h(v['result'])}</p><a href="{u}">Methods, log & sources →</a>{pub(v,False) if 'pub' in v else ''}</div></article>"""
+ view=''
+ if i in illustrated:
+  anchor='evidence' if gallery(i) else 'chart'
+  view=f'<a style="margin-right:1.5em" href="{u}#{anchor}">View figures ↓</a>'
+ cards+=f"""<article data-visual="{int(i in illustrated)}" id="{i}" data-area="{h(area(i))}" class="{s}"><a class="number" href="{u}">{i}</a><h3><a href="{u}">{h(v['title'])}</a></h3><em>{labels[s]}</em>
+<div class="story"><p>{h(v['intro'])}</p><p>{h(v['result'])}</p>{view}<a href="{u}">Methods, log & sources →</a>{pub(v,False) if 'pub' in v else ''}</div></article>"""
 save('index.html',shell('Field notes',read('home.template').replace('CARDS',cards).replace('COUNT',str(len(data))).replace('FIELDS',''.join(f'<option>{h(a)}</option>' for a in fields)).replace('STATES',''.join(f'<option value="{a}">{b}</option>' for a,b in labels.items()))))
 save('projects.js','const rows = '+json.dumps([[i,v['title'],v['status'],v['intro'],v['result']] for i,v in data.items()],ensure_ascii=False,indent=2)+';')
 save('about.html',shell('About',read('about.template')))

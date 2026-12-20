@@ -17,6 +17,8 @@ def plot(vals,labels,unit,alt):
   if j in (0,len(vals)//2,len(vals)-1):s+=f'<text x="{x+step*.39}" y="248" text-anchor="middle">{labels[j]}</text>'
  return s+f'<path d="M75 {zero}h555" stroke="#354e4a"/></svg>'
 def comparison(i):
+ if i=='ARC-05':return villages()
+ if i=='SKY-06':return glass()
  if i=='SEA-05':
   pts=' '.join(f"{320+float(r['along_m']):.1f},{163-float(r['local_nT'])*19:.1f}" for r in rows('magnetometer.csv'))
   return '<h3>Passing within twelve metres</h3><p>This is the closest pass in a San Francisco survey. The vertical line marks the nearest approach to the chart position. The shaded band covers the 120 metres used for the test.</p><svg viewBox="0 0 640 275" role="img" aria-label="Local magnetic field residual along a 600 metre survey section. The largest deviation is 6.41 nanoteslas."><rect x="260" y="12" width="120" height="222" fill="#efe1cf"/><path d="M320 12v222M20 163h600" stroke="#985336"/><polyline points="'+pts+'" fill="none" stroke="#12655c" stroke-width="3"/><g font-size="21"><text x="20" y="28">+7 nT</text><text x="20" y="258">−300 m</text><text x="320" y="258" text-anchor="middle">0</text><text x="620" y="258" text-anchor="end">+300 m</text></g></svg><p>The peak was 6.41 nanoteslas above the local baseline. About a quarter of the comparison windows along this line had a deviation at least that large. The distance is measured from the survey track to a chart symbol. The sensor and hull positions may differ.</p>'+link('magnetometer.csv')
@@ -40,3 +42,24 @@ def comparison(i):
  if i=='HIS-04':
   return """<h3>A phrase worth searching</h3><blockquote lang="fr">les élucubrations du grand Alexandre</blockquote><p>Roughly, “the ramblings of the great Alexandre”. This phrase comes from the auction description. It gives us a search term more distinctive than the writer’s surname.</p><p>In the 1864 issues of <em>Le Mercure aptésien</em>, I’d start with <em>élucubrations</em>, then try <em>bibliothèque</em> and <em>Dumas</em>. The national library lists the paper under JO-1106. A dated column could narrow down when he wrote back.</p>"""
  return ''
+
+def glass():
+ from datetime import date
+ pts=''
+ for r in rows('nova.csv'):
+  day=date.fromisoformat(r['day'])
+  x=45+570*(day-date(1917,1,1)).days/2191
+  y=18+(float(r['median_magnitude'])-5)*27
+  pts+=f"""<circle cx="{x:.2f}" cy="{y:.2f}" r="3.3" opacity=".7" fill="{('#be481e' if day.year==1918 else '#10675e')}"><title>{day} · {r['median_magnitude']}</title></circle>"""
+ return '<h3>A star flares up in 1918</h3><p>This is the known nova in Aquila. Each dot shows the middle brightness recorded that day. Brighter observations sit higher on the chart. The orange dots are from 1918.</p><svg style="width:100%;font-size:20px" role="img" aria-label="The star jumps from magnitude 11 to near magnitude 6 in 1918 and gradually fades." viewBox="0 0 640 274"><path d="M45 45H615M45 126H615M45 207H615" stroke="#cbc7bb"/><text x="8" y="51">6</text><text x="8" y="132">9</text><text x="8" y="213">12</text><text x="46" y="256">1917</text><text x="143" y="256">1918</text><text x="330" y="256">1920</text><text x="520" y="256">1922</text>'+pts+'</svg><p>The plates caught the outburst and its slow fade. Very bright light can overwhelm the photographic emulsion. I kept flagged measurements in this illustration, so the brightest point is a poor guide to the true peak.</p><p class="credit">Daily medians from 382 measurements on 266 dates, Harvard College Observatory, DASCH DR7. The field table also counts repeated plate identifiers across searches.</p>'+link('nova.csv')+link('glass.csv')
+
+def villages():
+ s='<h3>Does less ink mean fewer houses?</h3><p>Each row represents one village. The bars measure the percentage of dark pixels on the old map in green and the modern map in orange. Both use a scale from zero to 15%.</p><svg style="width:100%;font-size:20px" role="img" aria-label="All seven modern maps have far fewer dark pixels, including all four inhabited villages." viewBox="0 0 640 346">'
+ for j,r in enumerate(rows('villages.csv')):
+  y=46*j+6
+  s+=f'<text x="0" y="{y+22}">{j+1} · {r["group"]}</text>'
+  for t,key in enumerate(['historical_percent','current_percent']):
+   width=float(r[key])*25
+   s+=f'<rect x="162" y="{y+t*16}" height="13" width="{width}" fill="{("#12655c" if t==0 else "#bd461c")}"/>'
+  s+=f'<text x="631" y="{y+12}" text-anchor="end">{r["historical_percent"]}%</text><text x="631" y="{y+32}" text-anchor="end" fill="#ad390b">{r["current_percent"]}%</text>'
+ return s+'</svg><p>The older maps use more dark ink in every pair. Changing how a road or a label is drawn can overwhelm any change in the houses themselves.</p><p class="credit">Historical Ordnance Survey mapping via the National Library of Scotland. Modern mapping © OpenStreetMap contributors.</p>'+link('villages.csv')

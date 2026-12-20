@@ -305,7 +305,7 @@ const rows = [
     "Picking burial mounds out of a landscape",
     "Ready",
     "I hid the centres of known Dutch burial mounds and asked a computer to pick the most promising bumps in each patch of terrain. Looking at just three peaks in each patch recovered 17 of the 20 known targets.",
-    "In the latest Dutch test, reviewing the top three peaks located 21 of 24 known mounds. Five picks found one more. On nearby background tiles in an earlier test, the detector also flagged plenty of hills. The best use so far is to narrow a search in an area already known to contain a mound."
+    "Three picks per tile located 21 of 24 known mounds in the latest Dutch test. Five picks found one more. Plenty of nearby hills passed the same height checks, so the method works best when we already have a reason to search a particular field."
   ],
   [
     "FAM-01",
@@ -530,5 +530,19 @@ const rows = [
     "Ready",
     "Samuel Morse put dozens of paintings on a single wall in his Gallery of the Louvre. Could a computer take a picture of the Mona Lisa and point to the tiny copy Morse painted?",
     "It found her, and eight other likely matches. Two different ways of comparing pictures agreed on where to look for nine of 36 listed works. None of ten comparison pictures passed. That leaves plenty of paintings the software missed."
+  ],
+  [
+    "SKY-06",
+    "Could a forgotten explosion be on glass?",
+    "Ready",
+    "A star explodes and leaves a shell of expanding gas. If someone photographed that patch of sky at the right moment, an old glass plate might preserve the flash. I searched four fields where astronomers have identified possible remnants.",
+    "The plates recovered two familiar outbursts used to check the method. I found no convincing new explosion in the other four fields. In some years there was no usable photograph. Even where one survives, dust and the glow of a galaxy can hide a star."
+  ],
+  [
+    "ARC-05",
+    "When a village disappears from the map",
+    "Ready",
+    "What would a village look like on a map after its residents left? I compared three deserted English settlements with four inhabited villages, using an Ordnance Survey map from around 1900 and a modern street map.",
+    "One settlement showed a church and a group of buildings on the older map. Today the map highlights heritage features. Another village was already deserted centuries before either map. Even in inhabited villages, a single map square could miss the houses."
   ]
 ];

@@ -5,21 +5,22 @@
 <section id="projects"><small>Field notes &nbsp; / &nbsp; 20 Dec 2026</small><h2>Project notebook <sup id="total">COUNT</sup></h2>
 <p>Open a project for its methods, findings, sources and dated log. <a class="byline" href="about.html#status">How I use statuses ↗</a></p>
 <div class="filters"><input id="query" type="search" placeholder="Search projects…" aria-label="Search projects"><select id="area" aria-label="Field"><option value="">All fields</option>FIELDS</select><select id="status" aria-label="Status"><option value="">All statuses</option>STATES</select><button id="reset">Reset</button></div>
-<div class="view"><button type="button" aria-pressed="false" id="compact">Titles only</button><span id="matches" aria-live="polite"></span></div><div id="list">CARDS</div></section>
+<div class="view"><button id="visual" type="button" aria-pressed="false">With figures</button><button type="button" aria-pressed="false" id="compact">Titles only</button><span id="matches" aria-live="polite"></span></div><div id="list">CARDS</div></section>
 <script>
 const $=id=>document.getElementById(id),items=[...document.querySelectorAll('#list article')]
 function display(){
  const q=$('query').value.trim().toLowerCase(),a=$('area').value,s=$('status').value
  let count=0
  for(const e of items){
-  e.hidden=!!((a&&a!==e.dataset.area)||(s&&s!==e.className)||!e.textContent.toLowerCase().includes(q))
+  e.hidden=!!(($('visual').ariaPressed==='true'&&e.dataset.visual!='1')||(a&&a!==e.dataset.area)||(s&&s!==e.className)||!e.textContent.toLowerCase().includes(q))
   if(!e.hidden)count++
  }
  $('matches').textContent=count?count+' of '+items.length+' projects':'No matches. Try Reset.'
 }
 function compact(on){$('list').classList.toggle('compact',on);$('compact').setAttribute('aria-pressed',String(on));$('compact').textContent=on?'Show full stories':'Titles only'}
-function reset(){for(const id of ['query','status','area'])$(id).value='';compact(false);display()}
+function reset(){$('visual').ariaPressed='false';for(const id of ['query','status','area'])$(id).value='';compact(false);display()}
 for(const id of ['query','status','area'])$(id).oninput=display
+$('visual').onclick=()=>{$('visual').ariaPressed=String($('visual').ariaPressed!=='true');display()}
 $('reset').onclick=reset
 $('compact').onclick=()=>compact(!$('list').classList.contains('compact'))
 function jump(){const e=$(location.hash.slice(1));if(e?.matches('article')&&e.hidden){reset();e.scrollIntoView()}}

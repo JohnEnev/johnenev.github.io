@@ -319,9 +319,13 @@
       [
         "20 Dec 2026",
         "A revised background model on five OmegaCAM frames ranked the correct image order first among 120 assignments. It could not retroactively pass the original test."
+      ],
+      [
+        "20 Dec 2026",
+        "A second search of image headers found seven possible exposures across two later nights. Their predicted positions fall on working detector areas. The actual pixels still need checking."
       ]
     ],
-    "next": "Keep the extra night out of the orbit and look for independently calibrated imagery deep enough to reach the expected brightness.",
+    "next": "Measure the image depth and search for motion with artificial moving sources as controls.",
     "sources": [
       [
         "NOIRLab Astro Data Archive",
@@ -415,9 +419,13 @@
       [
         "18 Dec 2026",
         "The best distance evidence came from one field where a source estimate of 0.72 lay well behind the cluster at 0.367."
+      ],
+      [
+        "20 Dec 2026",
+        "Located the spectrum of the southern knot in field 194. All 531 wavelength samples carry flags. Nearby sources have 227 to 476 samples that pass the strict screen."
       ]
     ],
-    "next": "Seek spectroscopy of the southern knot in the strongest field before any lens claim.",
+    "next": "Inspect the flagged wavelengths in separate exposures or obtain another spectrum before treating the distance as secure.",
     "sources": [
       [
         "Euclid archive at IRSA",
@@ -553,9 +561,13 @@
       [
         "20 Dec 2026",
         "Four more strips covering 5.37 square kilometres produced 48 top-ranked thumbnails with no convincing opening."
+      ],
+      [
+        "20 Dec 2026",
+        "Added two camera views of the strongest flag. Neither shows a dark opening like the known pit."
       ]
     ],
-    "next": "Require an independent viewing geometry for any candidate before promoting it.",
+    "next": "Use stereo measurements to estimate depth before interpreting any new opening.",
     "sources": [
       [
         "LROC lunar pit atlas, Marius Hills",
@@ -1787,9 +1799,13 @@
       [
         "20 Dec 2026",
         "Reviewed six paired descriptions. A second catalogue shows Gautier asking for first-night tickets while Nerval supplies shorter pieces."
+      ],
+      [
+        "20 Dec 2026",
+        "The last dated item among 131 Zanth catalogue records is from 1853. The two letters filed as Zauth fall in the gap that follows. The catalogue cannot resolve the spelling."
       ]
     ],
-    "next": "Check both edited correspondences and the Palais-Royal entry register before making any claim of novelty or fixing a date.",
+    "next": "Compare the original letters and wait for the archive replies.",
     "sources": [
       [
         "Annotated index of La Presse, PDF p. 114",
@@ -1975,9 +1991,13 @@
       [
         "20 Dec 2026",
         "Ranked peaks on 24 separately drawn tiles. Randomly reassigning the hidden offsets produced a mean of 3.32 hits in three picks over 5,000 shuffles. Earlier sample membership could not be fully reconstructed."
+      ],
+      [
+        "20 Dec 2026",
+        "Found nearby comparison tiles for 23 of the 24 sites. At 75 cm of relief, 22 known sites and 16 comparison tiles triggered alerts."
       ]
     ],
-    "next": "Test how often a fixed threshold triggers on an independent set of empty and modern earthwork tiles before widening the search.",
+    "next": "Test whether the shape of a hill can separate mounds from banks and roadworks on a fresh sample.",
     "sources": [
       [
         "Archaeoscape benchmark repository",
@@ -2009,7 +2029,7 @@
     "title": "Picking burial mounds out of a landscape",
     "status": "Ready",
     "intro": "I hid the centres of known Dutch burial mounds and asked a computer to pick the most promising bumps in each patch of terrain. Looking at just three peaks in each patch recovered 17 of the 20 known targets.",
-    "result": "In the latest Dutch test, reviewing the top three peaks located 21 of 24 known mounds. Five picks found one more. On nearby background tiles in an earlier test, the detector also flagged plenty of hills. The best use so far is to narrow a search in an area already known to contain a mound."
+    "result": "Three picks per tile located 21 of 24 known mounds in the latest Dutch test. Five picks found one more. Plenty of nearby hills passed the same height checks, so the method works best when we already have a reason to search a particular field."
   },
   "FAM-01": {
     "method": "The test asks whether archival indexes alone can carry a single person from a rank to a unit and a campaign. A national naturalisation inventory supplied the dated rank, and officer indexes from the French army historical service were checked for matching service files. A second route through Saint Helena medal applications was assessed, since those require proof of service in the period ending in 1815.",
@@ -3171,9 +3191,13 @@
       [
         "20 Dec 2026",
         "Found Friday matches in 1840 and 1846. Publication dates still favour March 1841."
+      ],
+      [
+        "20 Dec 2026",
+        "An independent bibliography confirms the serial ended on 4 March 1841 and lists La famille Bridau as a chapter heading. The weekday on the letter still conflicts."
       ]
     ],
-    "next": "Inspect the date line and any postmark, especially whether the day reads 5 or 6.",
+    "next": "Compare the original date line with the printed edition. Check the possibility of 1846.",
     "sources": [
       [
         "Victor Hugo · correspondence for 1841",
@@ -3459,6 +3483,98 @@
       ]
     ],
     "next": "Try the same rules on a different gallery picture with independently marked locations.",
+    "status": "Ready"
+  },
+  "SKY-06": {
+    "title": "Could a forgotten explosion be on glass?",
+    "intro": "A star explodes and leaves a shell of expanding gas. If someone photographed that patch of sky at the right moment, an old glass plate might preserve the flash. I searched four fields where astronomers have identified possible remnants.",
+    "result": "The plates recovered two familiar outbursts used to check the method. I found no convincing new explosion in the other four fields. In some years there was no usable photograph. Even where one survives, dust and the glow of a galaxy can hide a star.",
+    "stats": [
+      [
+        "Fields searched",
+        "4"
+      ],
+      [
+        "Known events recovered",
+        "2 of 2"
+      ],
+      [
+        "Distinct plate identifiers",
+        "55,697"
+      ]
+    ],
+    "sources": [
+      [
+        "Harvard · DASCH DR7",
+        "https://dasch.cfa.harvard.edu/dr7/"
+      ],
+      [
+        "Harvard · plate A02735",
+        "https://starglass.cfa.harvard.edu/plate/a02735"
+      ],
+      [
+        "Digitized Sky Survey",
+        "https://archive.stsci.edu/cgi-bin/dss_search"
+      ]
+    ],
+    "method": "I checked exposure lists, brightness measurements and selected scans from six fields. I counted a usable brightness limit only when the image had a coordinate solution, the target lay away from the edge and a plausible limiting magnitude was available. A plate can span more than one field. Grouping by series and plate number reduced 80,090 archive rows to 55,697 identifiers.",
+    "log": [
+      [
+        "20 Dec 2026",
+        "Recovered the 1918 nova in Aquila and the supernova known as SN 1937C on old photographs."
+      ],
+      [
+        "20 Dec 2026",
+        "Separated missing coverage from exposures with measurable depth. Of 80,090 rows, 61 lacked a date and one fell outside 1885–1992."
+      ]
+    ],
+    "next": "Look for plates from other observatories during gaps in Harvard’s coverage. Test how bright a source must be against each galaxy’s own light.",
+    "status": "Ready"
+  },
+  "ARC-05": {
+    "title": "When a village disappears from the map",
+    "intro": "What would a village look like on a map after its residents left? I compared three deserted English settlements with four inhabited villages, using an Ordnance Survey map from around 1900 and a modern street map.",
+    "result": "One settlement showed a church and a group of buildings on the older map. Today the map highlights heritage features. Another village was already deserted centuries before either map. Even in inhabited villages, a single map square could miss the houses.",
+    "stats": [
+      [
+        "Deserted sites",
+        "3"
+      ],
+      [
+        "Inhabited sites",
+        "4"
+      ],
+      [
+        "Map pairs",
+        "7"
+      ]
+    ],
+    "sources": [
+      [
+        "National Library of Scotland · historical maps",
+        "https://maps.nls.uk/"
+      ],
+      [
+        "OpenStreetMap contributors · attribution",
+        "https://www.openstreetmap.org/copyright"
+      ],
+      [
+        "Wikidata · catalogue",
+        "https://www.wikidata.org/"
+      ]
+    ],
+    "method": "I compared one map tile per site at the same scale, then counted pixels darker than a fixed threshold. A single reviewer inspected each pair knowing which villages were deserted. I also checked three OpenStreetMap snapshots for one site. Its building count grew from one to thirteen, showing how map coverage can change long after residents leave.",
+    "log": [
+      [
+        "20 Dec 2026",
+        "Compared two twentieth-century evacuations and a medieval desertion with inhabited villages."
+      ],
+      [
+        "20 Dec 2026",
+        "The simple pixel count failed to distinguish the groups. Only one village yielded the full series of dated digital maps."
+      ]
+    ],
+    "next": "Compare larger areas on maps with similar symbols printed before and after the evacuations. Have a second reader classify them without knowing which villages were deserted.",
     "status": "Ready"
   }
 }
