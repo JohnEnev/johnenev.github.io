@@ -130,7 +130,7 @@ const rows = [
     "A star that dims every 33 hours",
     "Published",
     "In two sets of images from NASA’s TESS telescope, the light near a star called TIC 39698878 falls by roughly 4% every 1.356 days. One explanation is a pair of stars passing in front of each other. If both eclipses look alike, one orbit could take twice as long.",
-    "An infrared telescope caught the same rhythm in 16 observing seasons. A sharper image now shows that the nearest known neighbour looks too faint to account for the dip. Another star could still hide in the glare of the brighter one."
+    "Separate ground-based observations recover the same rhythm. The strongest explanation so far is two similar stars grazing each other twice per 2.712-day orbit. That depends on assumptions about the orbit and the light in the aperture. A closer unresolved source could still be responsible."
   ],
   [
     "SKY-05",
@@ -526,10 +526,10 @@ const rows = [
   ],
   [
     "ART-10",
-    "A gallery inside a painting",
+    "Can we find a painting inside a painting?",
     "Ready",
     "Samuel Morse put dozens of paintings on a single wall in his Gallery of the Louvre. Could a computer take a picture of the Mona Lisa and point to the tiny copy Morse painted?",
-    "It found her, and eight other likely matches. Two different ways of comparing pictures agreed on where to look for nine of 36 listed works. None of ten comparison pictures passed. That leaves plenty of paintings the software missed."
+    "The first test located nine of 36 listed works in Morse. When I took the same rule to a second gallery, it found none. After revising the match test, I tested four more galleries and located 30 of 42 listed appearances. Two of the most interesting pictures already have a place in a published guide."
   ],
   [
     "SKY-06",
@@ -544,5 +544,19 @@ const rows = [
     "Ready",
     "What would a village look like on a map after its residents left? I compared three deserted English settlements with four inhabited villages, using an Ordnance Survey map from around 1900 and a modern street map.",
     "One settlement showed a church and a group of buildings on the older map. Today the map highlights heritage features. Another village was already deserted centuries before either map. Even in inhabited villages, a single map square could miss the houses."
+  ],
+  [
+    "HIS-05",
+    "Can a reply lead us to a missing letter?",
+    "Ready",
+    "In April 1848 Victor Hugo told the composer Pauline Duchambge that he had given his last six louis to his brother. What had she asked him for? A sale catalogue suggests she needed money. Her request is the letter I want to find.",
+    "A library in Douai holds an undated note thanking Hugo. It could belong to this exchange or to a different favour. So far I can describe eight possible incoming letters from the replies they prompted. Some may already sit in a collection under a different name."
+  ],
+  [
+    "ART-11",
+    "Whose pictures are on the wall?",
+    "Ready",
+    "In May 1907 someone photographed two sides of an exhibition in Rotterdam. The same upholstered seat sits in the middle of both views. Look past it and there are dozens of possible clues to where individual works by Odilon Redon once hung.",
+    "A contemporary review confirms the exhibition. Finding the exact pictures is harder. A print might have several impressions, and a match to a design would tell us little about which sheet was in the frame. A separate museum test recovered a documented Rembrandt and exposed a convincing-looking numerical mistake."
   ]
 ];
