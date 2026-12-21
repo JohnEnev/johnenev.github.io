@@ -97,7 +97,7 @@ for i,v in data.items():
  shtml=f"""<section class="intro note {s}"><a class="number" href="../index.html#{i}">← All projects</a><div class="kicker"><small>{i} &nbsp; / &nbsp; {h(area(i))}</small><em>{labels[s]}</em></div><h1>{title}</h1><div class="stamp">{meta}</div>{more}<nav class="note-nav" aria-label="On this page"><a href="#{anchor}">See the evidence</a><a href="#method">Method</a><a href="#log">Research log</a><a href="#sources">Sources</a></nav></section>
 <div class="layout"><div><section><small>In plain English</small><p class="lead">{h(v['intro'])}</p><p>{h(v['result'])}</p></section>
 {plate}
-{('<section class="exhibit" id="chart">'+extra+'</section>') if extra else ''}
+{read('evidence/'+i.lower()+'-followup.html') if (root/'evidence'/(i.lower()+'-followup.html')).exists() else ''}{('<section class="exhibit" id="chart">'+extra+'</section>') if extra else ''}
 <section id="method"><h2>How I tested it</h2><p>{h(v['method'])}</p></section>
 <section id="log"><h2>Research log</h2><ol>{logs}</ol></section>
 <section class="limit"><small>{'Why I stopped' if s=='Closed' else 'What remains open'}</small><p>{h(v['next'])}</p></section></div>

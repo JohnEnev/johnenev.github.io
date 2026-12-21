@@ -130,7 +130,7 @@ const rows = [
     "A star that dims every 33 hours",
     "Published",
     "In two sets of images from NASA’s TESS telescope, the light near a star called TIC 39698878 falls by roughly 4% every 1.356 days. One explanation is a pair of stars passing in front of each other. If both eclipses look alike, one orbit could take twice as long.",
-    "Separate ground-based observations recover the same rhythm. The strongest explanation so far is two similar stars grazing each other twice per 2.712-day orbit. That depends on assumptions about the orbit and the light in the aperture. A closer unresolved source could still be responsible."
+    "Two ground-based searches recover the same rhythm in different colours. Two similar stars grazing each other every half orbit would explain the dips and the slow brightness wave. That would give a 2.712-day orbit. A shorter oval orbit can also reproduce the dips, and a closer unresolved source remains possible."
   ],
   [
     "SKY-05",
@@ -550,13 +550,13 @@ const rows = [
     "Can a reply lead us to a missing letter?",
     "Ready",
     "In April 1848 Victor Hugo told the composer Pauline Duchambge that he had given his last six louis to his brother. What had she asked him for? A sale catalogue suggests she needed money. Her request is the letter I want to find.",
-    "A library in Douai holds an undated note thanking Hugo. It could belong to this exchange or to a different favour. So far I can describe eight possible incoming letters from the replies they prompted. Some may already sit in a collection under a different name."
+    "Eight replies gave clues about possible earlier letters. An undated thank-you in Douai supports one relationship. In another case, Dumas’s own travel story calls a royal invitation into question. None of the eight supposed letters has been located in this search."
   ],
   [
     "ART-11",
     "Whose pictures are on the wall?",
     "Ready",
     "In May 1907 someone photographed two sides of an exhibition in Rotterdam. The same upholstered seat sits in the middle of both views. Look past it and there are dozens of possible clues to where individual works by Odilon Redon once hung.",
-    "A contemporary review confirms the exhibition. Finding the exact pictures is harder. A print might have several impressions, and a match to a design would tell us little about which sheet was in the frame. A separate museum test recovered a documented Rembrandt and exposed a convincing-looking numerical mistake."
+    "Two works documented in the Van Gogh Museum catalogue can be picked out in the same photograph. One drawing stood on the floor. The exercise also revealed how easily an empty wall could fool an image search."
   ]
 ];

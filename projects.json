@@ -899,9 +899,13 @@
       [
         "21 Dec 2026",
         "The ASAS-SN V and g searches both recovered a period near 1.3562 days. SuperWASP adds weaker support. Archival photographic plates gave no clear detection."
+      ],
+      [
+        "21 Dec 2026",
+        "An eccentric 1.356-day example reproduced the main dip and missed the second eclipse. I checked the projected separation throughout each of 205 trial orbits."
       ]
     ],
-    "next": "Test the double period with spectra at successive brightness maxima. A closer blend or an eccentric orbit could change the interpretation.",
+    "next": "Take spectra between dips, near a dip and at intermediate phases. A time series can distinguish the orbits better than two spectra of nearly identical stars.",
     "sources": [
       [
         "Zenodo technical note on TIC 39698878",
@@ -950,7 +954,7 @@
     "title": "A star that dims every 33 hours",
     "status": "Published",
     "intro": "In two sets of images from NASA’s TESS telescope, the light near a star called TIC 39698878 falls by roughly 4% every 1.356 days. One explanation is a pair of stars passing in front of each other. If both eclipses look alike, one orbit could take twice as long.",
-    "result": "Separate ground-based observations recover the same rhythm. The strongest explanation so far is two similar stars grazing each other twice per 2.712-day orbit. That depends on assumptions about the orbit and the light in the aperture. A closer unresolved source could still be responsible."
+    "result": "Two ground-based searches recover the same rhythm in different colours. Two similar stars grazing each other every half orbit would explain the dips and the slow brightness wave. That would give a 2.712-day orbit. A shorter oval orbit can also reproduce the dips, and a closer unresolved source remains possible."
   },
   "SKY-05": {
     "method": "Observed dispersion measures were compared with the YMW16 electron model evaluated at independent parallax distances. Pulsars with a large excess were compared with WHAM hydrogen-alpha intensity and with Gaia hot-star proxies near each sightline. The whole set was rotated in Galactic longitude 1,000 times to estimate how often similar alignments occur by chance.",
@@ -3498,9 +3502,13 @@
       [
         "21 Dec 2026",
         "Mapped 424 ship-days from May through July. After the eruption began, haze or fog stood out in the eastern Atlantic. Local winds did not separate those observations from ordinary fog."
+      ],
+      [
+        "21 Dec 2026",
+        "I compared two surviving Arend logs with the Ceres log and recorded 19 readings. The Arend writers describe fair weather during the late June haze and rain during later mist."
       ]
     ],
-    "next": "Check the original log pages for descriptions of a red sun, smell or dryness. Verify the North American diary entries in the original manuscripts.",
+    "next": "Ask a Dutch reader to check the faint captain’s entries and look for the Amphitrite log from the same squadron. Verify the North American diary entries against the manuscripts.",
     "status": "Ready"
   },
   "ART-10": {
@@ -3576,9 +3584,13 @@
       [
         "21 Dec 2026",
         "The Zoffany test added 13 of 18 listed works. Pannini’s Modern Rome supplied a further 38 negative comparisons. In two Francken galleries none of the five lost-work references beat the best comparison image."
+      ],
+      [
+        "21 Dec 2026",
+        "Requiring four aligned details kept 29 of 30 original matches. Requiring eight kept 26. The four gallery images were reused."
       ]
     ],
-    "next": "Check the portrait copies and historic inventories. Use repeat runs and curatorial sources before claiming any new identification.",
+    "next": "Test the stricter rule on a fresh gallery with an independent inventory and more lookalike decoys.",
     "status": "Ready"
   },
   "SKY-06": {
@@ -3677,7 +3689,7 @@
     "title": "Can a reply lead us to a missing letter?",
     "status": "Ready",
     "intro": "In April 1848 Victor Hugo told the composer Pauline Duchambge that he had given his last six louis to his brother. What had she asked him for? A sale catalogue suggests she needed money. Her request is the letter I want to find.",
-    "result": "A library in Douai holds an undated note thanking Hugo. It could belong to this exchange or to a different favour. So far I can describe eight possible incoming letters from the replies they prompted. Some may already sit in a collection under a different name.",
+    "result": "Eight replies gave clues about possible earlier letters. An undated thank-you in Douai supports one relationship. In another case, Dumas’s own travel story calls a royal invitation into question. None of the eight supposed letters has been located in this search.",
     "method": "I screened 979 auction entries and compared six-word phrases from catalogue quotations with a published edition of Hugo’s letters. To test how useful a reply phrase really is, I checked letters between George Sand and Gustave Flaubert for a letter travelling the other way within 14 days. Gaps in the editions limit both tests.",
     "log": [
       [
@@ -3691,6 +3703,10 @@
       [
         "21 Dec 2026",
         "Eight incoming letters remain unlocated in this search. Published editions helped resolve four other cases, including a Balzac correspondent identified as the marquise de Barol."
+      ],
+      [
+        "21 Dec 2026",
+        "I rechecked all eight leads. The Douai catalogue describes a thank-you. Dumas’s travel account casts doubt on a direct invitation. All eight remain unresolved."
       ]
     ],
     "stats": [
@@ -3721,13 +3737,13 @@
         "https://github.com/katabase/Application"
       ]
     ],
-    "next": "Check the undated thank-you in Douai, Ms 1843-5. Its paper, postmark or references might connect it to one of Duchambge’s requests."
+    "next": "Compare the original manuscripts at Douai, Ms 1843-5 and 1843-16, for dated references, paper and postmarks."
   },
   "ART-11": {
     "title": "Whose pictures are on the wall?",
     "status": "Ready",
     "intro": "In May 1907 someone photographed two sides of an exhibition in Rotterdam. The same upholstered seat sits in the middle of both views. Look past it and there are dozens of possible clues to where individual works by Odilon Redon once hung.",
-    "result": "A contemporary review confirms the exhibition. Finding the exact pictures is harder. A print might have several impressions, and a match to a design would tell us little about which sheet was in the frame. A separate museum test recovered a documented Rembrandt and exposed a convincing-looking numerical mistake.",
+    "result": "Two works documented in the Van Gogh Museum catalogue can be picked out in the same photograph. One drawing stood on the floor. The exercise also revealed how easily an empty wall could fool an image search.",
     "method": "I compared local patterns of light and dark in each photograph with 70 Cleveland Museum of Art images. I required eight matching points spread across at least 8% of the reference picture. Two works dated after the exhibition provided checks for accidental matches. I also inserted small, faint copies into part of a photograph to test recovery. For the separate Rijksmuseum test, I compared four room photographs with 175 paintings each. I corrected the angles of the frames and checked whether other pictures fit the same spot almost as well.",
     "log": [
       [
@@ -3745,6 +3761,10 @@
       [
         "21 Dec 2026",
         "Compared four Rijksmuseum photographs with 175 paintings each. The two suggestions were a documented Rembrandt and a false match to part of a room. None established a new owner."
+      ],
+      [
+        "21 Dec 2026",
+        "The four-point test retained two documented Redons in the 1907 room and rejected two false matches."
       ]
     ],
     "stats": [
@@ -3795,6 +3815,6 @@
         "https://id.rijksmuseum.nl/200107950"
       ]
     ],
-    "next": "Test more precisely dated rooms and check the dealer files for the Redon exhibition. Require several distinct matching details in a fresh test."
+    "next": "Test the rule on another independently dated room. Check the three visually plausible misses against catalogue illustrations."
   }
 }

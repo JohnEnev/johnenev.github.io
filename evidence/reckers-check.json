@@ -1,0 +1,98 @@
+[
+ {
+  "photo": "RP-F-00-1441",
+  "by_role": {
+   "reckers": {
+    "n": 11,
+    "primary": 2,
+    "strict": 2
+   },
+   "bonger_not_listed": {
+    "n": 27,
+    "primary": 1,
+    "strict": 0
+   },
+   "redon": {
+    "n": 30,
+    "primary": 0,
+    "strict": 0
+   },
+   "late": {
+    "n": 2,
+    "primary": 0,
+    "strict": 0
+   },
+   "other": {
+    "n": 40,
+    "primary": 0,
+    "strict": 0
+   }
+  },
+  "accepted": [
+   {
+    "id": "vgm_d1050n1996",
+    "title": "Profile against a Tapestry - Van Gogh Museum",
+    "role": "bonger_not_listed",
+    "points": 3,
+    "zncc": 0.536,
+    "margin": 0.226
+   },
+   {
+    "id": "vgm_d1056n1996",
+    "title": "The Girl in the Woods - Van Gogh Museum",
+    "role": "reckers",
+    "points": 30,
+    "zncc": 0.909,
+    "margin": 0.406
+   },
+   {
+    "id": "vgm_d1057n1996",
+    "title": "Concern for the Absolute - Van Gogh Museum",
+    "role": "reckers",
+    "points": 7,
+    "zncc": 0.615,
+    "margin": 0.162
+   }
+  ]
+ },
+ {
+  "photo": "RP-F-00-1442",
+  "by_role": {
+   "reckers": {
+    "n": 11,
+    "primary": 0,
+    "strict": 0
+   },
+   "bonger_not_listed": {
+    "n": 27,
+    "primary": 1,
+    "strict": 0
+   },
+   "redon": {
+    "n": 30,
+    "primary": 0,
+    "strict": 0
+   },
+   "late": {
+    "n": 2,
+    "primary": 0,
+    "strict": 0
+   },
+   "other": {
+    "n": 40,
+    "primary": 0,
+    "strict": 0
+   }
+  },
+  "accepted": [
+   {
+    "id": "vgm_d1080n1996",
+    "title": "Pensive Figure with Butterfly Wings - Van Gogh Museum",
+    "role": "bonger_not_listed",
+    "points": 3,
+    "zncc": 0.508,
+    "margin": 0.122
+   }
+  ]
+ }
+]
