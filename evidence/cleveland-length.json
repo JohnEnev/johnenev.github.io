@@ -1,0 +1,17 @@
+{
+  "source": "https://openaccess-api.clevelandart.org/api/artworks/104738",
+  "before": {
+    "id": 104738,
+    "accession_number": "1923.1069",
+    "measurements": "Overall: 70.5 cm (27 3/4 in.)",
+    "updated_at": "2026-05-29 05:39:08.054000",
+    "share_license_status": "CC0"
+  },
+  "after": {
+    "id": 104738,
+    "accession_number": "1923.1069",
+    "measurements": "Overall: 78.1 cm (30 3/4 in.)",
+    "updated_at": "2026-12-21 19:00:31.289000",
+    "share_license_status": "CC0"
+  }
+}

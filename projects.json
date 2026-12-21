@@ -1874,18 +1874,22 @@
     "checkpoint": "19 Dec 2026"
   },
   "ART-07": {
-    "method": "The 1924 Severance collection catalogue was compared field by field with the current Cleveland Museum of Art open-access API record for the same accession. Blade proportion was then estimated from museum photographs by measuring pixel positions of the top, guard base and tip. These are projected ratios without a physical scale, so they test consistency between the two recorded lengths rather than giving a measurement.",
+    "method": "I compared entry E115 in the 1924 Severance catalogue with the museum’s record for accession 1923.1069. I estimated the blade’s share of the length from the tip, guard and hilt in the photograph. Perspective and the choice of where the guard ends limit that estimate. The museum’s measurements put the blade at about 78% of the total length, compared with about 82% in the photograph.",
     "log": [
       [
         "18 Dec 2026",
-        "Compared catalogue E115 with accession 1923.1069. The 1924 blade length of 27¾ inches reappears as today's overall length."
+        "Found the same length listed for the blade in 1924 and for the whole sword online. Asked Cleveland to check."
       ],
       [
         "19 Dec 2026",
         "Measured three museum photographs. The blade fills about 82% of 1923.1069 and 80% of 1923.1070, and a 10-pixel guard shift cannot reconcile the figures."
+      ],
+      [
+        "21 Dec 2026",
+        "Received the measurements and verified the corrected overall length on both the museum website and its open data service. The reason for the old discrepancy remains unknown."
       ]
     ],
-    "next": "Await the museum's own measurements, which could show whether a number was copied or the object changed.",
+    "next": "The length correction is complete. A separate question remains about what “stainless steel” refers to in the records for this sword and 1923.1070. The museum has referred it to its curator and conservator.",
     "sources": [
       [
         "Cleveland Museum of Art, 1923.1069",
@@ -1894,24 +1898,40 @@
       [
         "Severance collection catalogue 1924, p. 136",
         "https://archive.org/details/SeveranceCollection1924/page/n203/mode/1up"
+      ],
+      [
+        "Museum data before and after the correction",
+        "../evidence/cleveland-length.json"
+      ],
+      [
+        "Live museum data for the sword",
+        "https://openaccess-api.clevelandart.org/api/artworks/104738"
+      ],
+      [
+        "Second sword, 1923.1070",
+        "https://www.clevelandart.org/art/1923.1070"
       ]
     ],
     "stats": [
       [
-        "Recorded length",
-        "27¾ in"
+        "Previous overall length",
+        "70.5 cm"
       ],
       [
-        "Blade share in photo",
-        "82%"
+        "Corrected length",
+        "78.1 cm"
+      ],
+      [
+        "Difference",
+        "3 inches"
       ]
     ],
-    "review": "Cleveland Museum of Art",
+    "review": "Cleveland Museum of Art on materials",
     "title": "How long is a child’s sword?",
     "status": "Waiting",
-    "intro": "A Cleveland museum record gives a French sword’s full length as 27¾ inches. A 1924 catalogue gives exactly the same figure for the blade alone. Where did the handle go?",
-    "result": "In the photograph, the blade takes up about 82% of the sword. If the modern figure is right, that would make the blade roughly 23 inches long. The museum’s own measurements could help distinguish a copied number from a change to the object or its identification.",
-    "checkpoint": "18 Dec 2026"
+    "intro": "How could a sword and its blade both measure 27¾ inches? That was the length of the blade in a 1924 catalogue and of the entire sword in Cleveland’s online record. The photograph showed a substantial handle.",
+    "result": "After I asked the Cleveland Museum of Art to check, the museum confirmed a length of 30¾ inches overall and 23 15/16 inches for the blade. The public record now gives 78.1 cm overall, up from 70.5 cm. The old figure matches neither measurement.",
+    "checkpoint": "21 Dec 2026"
   },
   "ART-04": {
     "method": "Getty Provenance Index sale records were matched to Metropolitan Museum objects by subject, support and dimensions converted from Paris pouces. The candidate lot was then checked against the annotated library copy, reading the marginal price and name and comparing them with Getty buyer and seller fields for neighbouring lots. A later 1801 sale entry was tested as an intermediate step using width, height and descriptive details.",

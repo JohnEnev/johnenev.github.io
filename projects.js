@@ -283,8 +283,8 @@ const rows = [
     "ART-07",
     "How long is a child’s sword?",
     "Waiting",
-    "A Cleveland museum record gives a French sword’s full length as 27¾ inches. A 1924 catalogue gives exactly the same figure for the blade alone. Where did the handle go?",
-    "In the photograph, the blade takes up about 82% of the sword. If the modern figure is right, that would make the blade roughly 23 inches long. The museum’s own measurements could help distinguish a copied number from a change to the object or its identification."
+    "How could a sword and its blade both measure 27¾ inches? That was the length of the blade in a 1924 catalogue and of the entire sword in Cleveland’s online record. The photograph showed a substantial handle.",
+    "After I asked the Cleveland Museum of Art to check, the museum confirmed a length of 30¾ inches overall and 23 15/16 inches for the blade. The public record now gives 78.1 cm overall, up from 70.5 cm. The old figure matches neither measurement."
   ],
   [
     "ART-04",
