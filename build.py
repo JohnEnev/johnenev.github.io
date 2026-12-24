@@ -111,6 +111,7 @@ for i,v in sorted(data.items(),key=lambda x: (x[1]['status']!='Published',x[0]))
  if i in illustrated:
   anchor='evidence' if gallery(i) else 'chart'
   view=f'<a style="margin-right:1.5em" href="{u}#{anchor}">View figures ↓</a>'
+ if i=='SEA-01':view='<a style="margin-right:1.5em" href="kobenhavn/">Sail in 3D · EN / DA →</a>'+view
  cards+=f"""<article data-visual="{int(i in photos)}" id="{i}" data-area="{h(area(i))}" class="{s}"><a class="number" href="{u}">{i}</a><h3><a href="{u}">{h(v['title'])}</a></h3><em>{labels[s]}</em>
 <div class="story"><p>{h(v['intro'])}</p><p>{h(v['result'])}</p>{view}<a href="{u}">Methods, log & sources →</a>{pub(v,False) if 'pub' in v else ''}</div></article>"""
 assert set(ids)==illustrated, set(ids)-illustrated
