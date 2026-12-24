@@ -216,12 +216,32 @@ $('cases').onclick=()=>{
  $('tristan').querySelectorAll('[data-az]').forEach(el=>el.onclick=()=>{$('bearing').value=el.dataset.az;rotate()})
  rotate()
  $('info').querySelectorAll('[data-r]').forEach(el=>el.onclick=()=>{rte=+el.dataset.r;$('route').value=rte;$('refs').close();jump(4.98)})
+ const share=document.createElement('p'),a=document.createElement('a')
+ a.textContent=tx('Link to this moment','Link til dette øjeblik')
+ a.href=voyageLink()
+ share.append(a,document.createTextNode(tx(' · Opens at the same point with this course, speed and language.',' · Åbner samme sted med den valgte kurs, hastighed og det valgte sprog.')))
+ $('info').prepend(share)
  $('refs').showModal()
 }
 let signature="",prev=0,lastPaint=0
 function loop(now){let delta=min(.1,(now-prev)/1000);prev=now;if(!still)time+=delta
  if(running){step=min(6,step+delta*Number($("speed").value)/(Math.floor(step)===4?17:11));if(step===6)running=false;update()}
  if(now-lastPaint>39&&(!still||signature!==[step,yaw,innerWidth,innerHeight].join())){sea();signature=[step,yaw,innerWidth,innerHeight].join();lastPaint=now}requestAnimationFrame(loop)}
+// Restore the public link without starting playback on arrival.
+const query=new URLSearchParams(location.search)
+if(/^[A-E]$/.test(query.get('course')||''))rte=query.get('course').charCodeAt(0)-65
+let begin=Number(query.get('at'))
+if(Number.isFinite(begin)&&begin>=0&&begin<=6)step=begin
+if([...$('speed').options].some(o=>o.value===query.get('speed')))$('speed').value=query.get('speed')
+$('route').value=rte
+function voyageLink(){
+ const u=new URL('https://johnenev.github.io/kobenhavn/')
+ if(rte)u.searchParams.set('course','ABCDE'[rte])
+ if(step)u.searchParams.set('at',String(Math.floor(100000*step)/100000))
+ if($('speed').value!=='1')u.searchParams.set('speed',$('speed').value)
+ u.hash=da?'da':'en'
+ return u.href
+}
 window.onresize=update;update();requestAnimationFrame(loop)
 if(new URLSearchParams(location.search).has('tristan')){
  $('cases').click();$('info').querySelector('details').open=false;$('tristan').open=true
